@@ -1,0 +1,28 @@
+COMMERCIAL INVOICE
+
+| aa.
+ay,
+Invoice Date: 17-Jul-2021
+Address:05866 Velazquez Mount PO Number :90
+
+North Diane, NJ 20651 US
+Due Date : 13-Aug-1994
+
+Bill to:Scott Martinez
+32657 Christopher Row Apt. 827
+East Angelaberg, SC 15633 US
+Tel:+(161)641-4838,
+Email:mdavis@example.org
+Site:https://henderson.com/
+
+TENS QUANTITY, PRICE
+Maintain stop. 6.00 36.49
+Defense agency. 6.00 S172,
+‘Sit own payer 2.00 $44.02
+
+SUB_TOTAL : 137.30 EUR
+
+TAX:VAT (3.26%): 4.47 EUR
+
+DUE_AMOUNT : 138.56 EUR
+

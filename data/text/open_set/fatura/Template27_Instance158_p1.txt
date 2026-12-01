@@ -1,0 +1,35 @@
+BILL_To:
+Christina Johnson
+
+163386 Green Lodge
+Monicaville, VA 73877 US
+Tel:+(449)628-3018
+Emaikiwalton@example.net
+
+INVOICE
+
+Date: 09-Aug-2010
+
+INVOICE # INVI21-77/326
+
+SHIP_TO:
+
+Trovor Collins
+
+75832 Catherine Ridge Apt. 057
+
+Joshuafurt, AL 05121 US
+
+Tel:+(699)029-6892
+ollins@example.net
+
+ips:llwww.duncan.com/
+
+GSTIN Code
+‘T2ABCDEI24322E4
+LID Description. Unit price | Amount
+2.00 |029735 | Season. 871 17.42
+3.00 | 895709 | Move cup. 22.20 66.60
+3.00 | 490558 | Whole nearly trade. 62.10 186.30
+016799 _| Mr letter little, 60.51 4181.74
+

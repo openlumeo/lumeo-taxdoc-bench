@@ -1,0 +1,33 @@
+COMMERCIAL INVOICE
+
+Berg, Ward and Wright
+71468 Cabrera Mount Apt. 199
+East Ashleyton, LA 14425 US
+Tel:+(448)385-5571
+Email:batesjohn@example.com
+Site:https://odonnell.info!
+
+Address:5776 Whitney Meadow
+West Adriennebury, ID 40049 US
+
+Due Date : 11-Apr-2013
+GSTIN O4AROPO98743125, GSTINO4ARCPD98743125,
+
+Invoice Date: 30-Nov-2004
+
+INVOICE ID 4453-485
+
+‘QUANTITY PRICE
+2.00 $40.14
+5.00
+
+2.00 $18.16
+
+‘SUB_TOTAL : 583.15 USD
+
+TAX:VAT (4.44%): 25.91 USD
+
+TOTAL : $83.87 USD
+
+Total in words: five hundred and eighty-
+-three point eight seven

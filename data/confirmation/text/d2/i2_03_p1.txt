@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN AZDZB4584O | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           AZDZB4584O                                         Name                      Vivaan Banerjee
+
+  Date of birth                 01/07/1975                                         Mobile number             ******1349
+
+  E-mail address                a*****@example.in                                  Address                   Plot 14, Sector 7, Kolkata, West Bengal 700091
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                      COUNT       AMOUNT               STATUS
+
+  1               TDS-192                                                            Brahmaputra Logistics Private Limited         12          22,25,018.00   Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ44128R)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                       4             30,756.00   Active
+                                        securities                                   (ZZZZ92998Y)
+
+
+
+

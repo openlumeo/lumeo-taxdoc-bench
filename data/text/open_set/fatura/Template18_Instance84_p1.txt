@@ -1,0 +1,34 @@
+IMPDEHY
+
+Montgomery, Harrison and Vaughan
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+COMMERCIAL INV
+
+INVOICE # 7Y7M30-813
+Date: 15-Dec-2001
+
+Due Date : 30-Jul-2014
+DUE_AMOUNT : 581.02 EUR
+
+SHIP_TO:
+Joshua Johnson
+
+2811 Hammond Common
+Nataliostad, FL 68576 US
+Tel:+(397)669-4548,
+Email:jacquelinet6@example.com
+Site:https:/hwww.best-porter.net/
+
+TEMS QUANTITY, PRICE
+Federal face, 4.00 $50.38
+‘Show iradional president 4.00 $89.09
+
+SUB_TOTAL : 557.88 EUR
+
+DISCOUNT(3.54%): (-) 19.75
+TAX:VAT (6.68%): 37.25 EUR
+
+TOTAL : $81.02 EUR

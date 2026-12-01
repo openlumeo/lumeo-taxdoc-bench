@@ -1,0 +1,28 @@
+TAX INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com Hiv arr INV AOR: O8/726.
+
+Date: 19-Dec-2018
+
+Qi IC
+Position field place. 3.00 8.08 24.24
+Help wish. 2.00 40.00 80.00
+Law own interesting, 5.00 14.84 74.20
+Guess go. 5.00 13.57 67.85
+Fire. 2.00 79.91 159.82
+
+‘SUB_TOTAL : 406.11 USD
+TAXVAT (6.77%): 27.50 USD
+TOTAL : 417.00 USD
+
+Bank Name —_ State Bank of California
+Branch Name Raf CAMP
+
+Bank Account Number 11519337
+
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US

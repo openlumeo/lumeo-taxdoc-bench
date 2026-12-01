@@ -1,0 +1,24 @@
+TAX INVOICE
+
+INVOICE # INV95203136
+Invoice Date: 03-Aug-2019
+Due Date : 01-Jul-2002
+
+Development view know at. $58.40 1.00 $58.40
+Just. $53.56 2.00 $107.12
+Enjoy resource. $33.93 4.00 $135.72
+
+DISCOUNT(2.62%): (-) 7.89
+‘SUB_TOTAL : 301.24 EUR
+TAXVAT (4.37%): 13.15 EUR
+
+TOTAL : 306.44 EUR
+
+Terms & Conditions
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+
+Note:
+
+This order is shipped through blue art FAutigt oe xample.org

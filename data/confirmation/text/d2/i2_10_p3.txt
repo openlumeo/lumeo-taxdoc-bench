@@ -1,0 +1,19 @@
+  AIS | PAN YRBZR9386H | FY 2025-26
+
+
+  Feedback status legend
+  Status                                                                 Meaning
+
+  Active                                                                 Information is active and considered
+
+  Information is correct                                                 Taxpayer confirmed the information
+
+  Information is not fully correct                                       Taxpayer modified the value
+
+  Information relates to other PAN/Year                                  Taxpayer reported a mismatch
+
+  Information is duplicate                                               Taxpayer marked a duplicate entry
+
+
+
+

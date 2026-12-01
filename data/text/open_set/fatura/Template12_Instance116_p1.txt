@@ -1,0 +1,42 @@
+INVOICE
+
+INVOICE ID INV57261887
+Invoice Date: 13-Feb-2000
+Due Date : 23-Sep-1997
+
+Richardson-Davis
+‘Address:6479 Smith Causeway
+East Camerontown, AS 38212 US
+
+Willieland, VT 48364 US
+Tel:+(379)173-9815
+Email:aylorcross@example.org
+Site:http:/izavala.infol
+
+ay 0 Description Unit price [Amount
+4.00 182888 __| Groen simple. 1128 4496
+4.00 130129__| Foot north 9568) 38272
+300) 309468 | Direction. 38.59 1157
+1100) 1828472 __| Til sound garden. 1428 1428
+
+BankName _ State Bank of Europe
+Branch Name Raf CAMP.
+
+Bank Account Number 15547869
+Bank Swift Code SBININBB250
+
+‘Thank you for your business!
+
+rms and Conditions
+
+will bo charged if payment is not made within the due date.
+
+‘SUB_TOTAL : 557.68 USD
+DISCOUNT(3.29%): (-) 18.35
+TAX:VAT (5.69%): 31.73 USD
+
+TOTAL : 563.25 USD
+
+Total in words: five hundred and
+y-three point two five
+

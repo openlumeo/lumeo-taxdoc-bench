@@ -1,0 +1,82 @@
+b Employer identification number (EIN)
+12-3456789
+
+OMB No. 1545-0029 FAST! Use
+
+1 Wages, tips, other compensation
+41,500
+
+Safe, accurate,
+
+¢ Employer's name, address, and ZIP code
+
+UNIVERSITY OF TREES
+200 SPRUCE WAY
+ATLANTA, GA 30325
+
+3 Social security wages
+41,500
+
+Visit the IRS website at |
+
+2. Federal income tax withheld
+2,100
+
+4 Social security tax withheld
+2,573
+
+5 Medicare wages and tips
+41,500
+
+6 Medicare tax withheld
+602
+
+7 Social security tips
+0
+
+d Control number
+
+e Employee's first name and initial Last name
+PONDEROSA PINE
+
+100 EVERGREEN LANE
+Juneau, NY 12601
+
+f Employee's address and ZIP code
+
+11, Nonqualified plans
+
+8 Allocated tips
+0
+10 Dependent care benefits
+
+12a See instructions for box 12
+
+0
+
+13 Staion Retrenent —Thrapary | 49m
+‘employee plan sick pay
+
+14 Other
+
+IRC125/NYC_125_TAXABLE 1,515
+NYC125/NYC_125_NOT_TAXABLE 1
+
+15 State Employer's state ID number
+
+41,500
+
+16 State wages, tips, etc.] 17 State income tax
+
+18 Local wages, tips, etc.] 19 Local income tax
+
+20 Locality name|
+
+Form W 2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee’s FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+e0e5
+
+Department of the Treasury—Internal Revenue Service

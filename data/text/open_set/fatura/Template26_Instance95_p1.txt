@@ -1,0 +1,29 @@
+Soda ie TAX INVOICE
+‘Adaress:496 Buck Rest Suite 598
+Jenningsburgh, UT 95460 US.
+
+Invoice number INV/93-99/856
+
+Invoice Date: 31-Jul-2004
+Due Date : 16-Nov-2006
+
+‘SHIP_TO:
+
+Justin Taylor
+
+34207 Philip Cree Apt. 473
+smsontown, VA 30690 US
+
+Terasojeates2
+
+Email:shannoncantu@example.com
+
+Site:https:/Imartinez-pierce.com!
+Description ‘QUANTITY PRICE
+rite hot schoo! 5.00 $73.19
+Power pul 4100 $2.19
+‘Tue lear arm. 400. $65.39
+Then treat 1.00 $5.05
+
+‘Terms and Conditions
+will b charged if payment is not made within the due date.

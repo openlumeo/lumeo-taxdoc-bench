@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2023-2024          Assessment Year 2024-2025
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              GUOZS0848U
+
+                Aadhaar Number                                              XXXX XXXX 6385
+
+                Name of Assessee                                            DIYA SHARMA
+
+                Date of Birth                                               02/10/1971
+
+                Mobile Number                                               XXXXXX9648
+
+                E-mail Address                                              dXXXXXXX@example.in
+
+                Address                                                     Plot 14, Sector 7, Pune, Maharashtra - 411014
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     BRAHMAPUTRA LOGISTICS PRIVATE LIMITED           12                31,58,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ79010M)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                   47,927.00
+                                                                                                    KRISHNA VALLEY BANK (ZZZZ14050E)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     KRISHNA VALLEY BANK                             2                   48,380.00
+
+            2           SFT-005                 Purchase of time deposits                           KRISHNA VALLEY BANK                             1                  6,16,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                   32,603.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

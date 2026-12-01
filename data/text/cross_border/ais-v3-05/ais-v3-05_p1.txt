@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    OPXZI4389B                                 FY                                   2023-2024
+
+                        2       Name                              POOJA IYER
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              ASHOKA PRECISION COMPONENTS LIMITE   12          2863000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   GODAVARI URBAN BANK (ZZZZ80096Y)     4           29272.00
+
+                        6       SFT Information                   SFT-016                Interest income                            GODAVARI URBAN BANK                  2           29667.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  GODAVARI URBAN BANK                  1           873000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

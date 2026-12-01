@@ -1,0 +1,30 @@
+Duran, Morgan and Lopez INVOICE
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+INVOICE # 9861-221
+GSTIN 336SPTNO37LG120
+
+Bill to:Edwin Garcia
+12060 Maxwell Pine
+
+West Kristy, NC 17452 US
+‘Tel:+(644)177-0711
+Email:evelasquez@example.com
+Site:http:/www.perry.infol
+
+GSTIN 22AAAAADOO0A125,
+Invoice Date: 10-Aug-2012 Due Date : 23-Nov-2022
+TEMS (QUANTITY, PRICE:
+Pm consumer, 300 $55.14
+‘Start speak say raining, 6.00 $637
+ble own, 5.00 $0724
+
+‘SUB_TOTAL : 689.84 USD
+
+GST(18%) : 124.17
+
+BALANCE DUE :
+
+104.39 USD

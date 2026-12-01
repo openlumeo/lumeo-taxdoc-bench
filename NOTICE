@@ -1,0 +1,59 @@
+lumeo-taxdoc-bench
+Copyright 2026 OpenLumeo
+
+This product includes or is derived from the following third-party material.
+
+-------------------------------------------------------------------------------
+TaxCalcBench (column-tax/tax-calc-bench, pinned commit b933af157480fa690d018a5b47020da009dbb825)
+Page text in the clean, id_masked and degraded tiers, data/households.json and the confirmation set's part A
+(TaxCalcBench TY24 values rendered on official IRS forms) are derived from TaxCalcBench test cases, used under the
+MIT License:
+
+MIT License
+
+Copyright (c) 2025 Column Tax, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+FATURA invoice dataset (Limam, M., Dhiaf, M., Kessentini, Y. FATURA Dataset. Zenodo, 2023.
+https://doi.org/10.5281/zenodo.8261508). The open_set FATURA pages and the confirmation set's part B are OCR text of
+FATURA invoice images, used under the Creative Commons Attribution 4.0 International licence (CC-BY-4.0). Changes:
+images were converted to text with Tesseract; a subset of instances was selected.
+
+-------------------------------------------------------------------------------
+kyotofin/tax-doc-classifier (https://github.com/kyotofin/tax-doc-classifier), Apache License 2.0.
+Not included in this repository. The kyotofin baseline (src/baselines/kyotofin_runner.mts) imports a local clone
+pinned at commit 3e95a77f763c6becb78472f8b2ce2f54237f9214 at run time; its first-list form ids define the 231-option
+request used by the Jev, pplx-decider, Clef and Clef-flash baselines.
+
+-------------------------------------------------------------------------------
+Internal Revenue Service forms and publications (irs.gov) are works of the United States Government and are not
+subject to copyright (17 U.S.C. 105): revision_split pages, vita_samples (Form 6744) and the IRS pages of the
+confirmation set's part D1.
+
+-------------------------------------------------------------------------------
+Not redistributed (fetched from their publishers by scripts/restricted_pages.py and scripts/fetch_state_forms.py):
+state tax agency forms (CA, IL, NY, VA, PA, NJ, GA, OH, NC, CO, MN), university payroll sample W-2 guides (University
+of Pittsburgh, University of California, University of Arizona, University of South Florida) and Form 16 / 16A / 16D
+sample pages from e-tutorials published by the Income Tax Department, Government of India (TRACES).
+
+-------------------------------------------------------------------------------
+Third-party software used at run time and not included: Laya (NandhaKishorM/laya, Apache-2.0); the provider SDKs
+listed in requirements.txt.

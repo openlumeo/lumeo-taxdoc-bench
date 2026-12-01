@@ -1,0 +1,44 @@
+TAX INVOICE
+
+‘Address:03449 Andrade Hill Suite 722
+‘Campbeliville, PW 02320 US
+
+Email:
+
+Bill to:Todd Randall
+
+6755 Johnson Union
+
+North Garyton, WA 62542 US
+Tel:+(271)806-1244
+Email:jmorgan@example.net
+Site:https:/iwww-holden-nelson.org/
+
+joieric@example.net
+
+Date: 15-Mar-2011
+Invoice number INV33148301
+
+ty lip Description Unit price | Amount
+[2.00 | 072611_| Town plan determine. 3.19 406.38
+12.00 _| 852602 _| Laugh prove bit, ____________| _ 99.48. 198.96
+6.00 _| 459784 | Attorney think sort, 29.1 474.7:
+
+Bank Namé State Bank of Texas,
+Branch Name Raf CAMP.
+
+Bank Account Number 11481257
+Bank Swift Code SBININBB250
+
+Total in words: five hundred p-
+int eight two
+
+Note:
+This order is shipped through blue dart courier
+
+‘SUB_TOTAL : 480.06 USD
+GST(18%) : 86.41
+
+TAX:VAT (6.35%): 30.51 USD
+
+TOTAL : $00.82 USD

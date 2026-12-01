@@ -1,0 +1,17 @@
+                                                                      Juniper Ridge Securities
+  2025 Consolidated Form 1099 Tax Statement                               Account 9839-6392
+  Recipient: Married Withholdingtest          Recipient TIN: XXX-XX-4070
+
+
+  Summary of reportable income
+     Form                                Description                                             Amount
+
+     Form 1099-INT                       Interest Income                                                   9.00
+
+     Form 1099-DIV                       Dividends and Distributions                                      12.00
+
+     Form 1099-B                         Proceeds From Broker and Barter Exchange Transactions            19.00
+
+
+
+

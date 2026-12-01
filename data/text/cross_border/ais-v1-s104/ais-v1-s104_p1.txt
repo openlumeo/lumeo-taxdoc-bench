@@ -1,0 +1,55 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              AUZZG3105U
+
+                Aadhaar Number                                              XXXX XXXX 6704
+
+                Name of Assessee                                            RIYA GUPTA
+
+                Date of Birth                                               01/07/2000
+
+                Mobile Number                                               XXXXXX5236
+
+                E-mail Address                                              rXXXXXXX@example.in
+
+                Address                                                     Flat 302, Lotus Residency, Kochi, Kerala - 682030
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     SAHYADRI MEDISYS PRIVATE LIMITED                12                22,97,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ28251J)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                   54,353.00
+                                                                                                    KRISHNA VALLEY BANK (ZZZZ07929U)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     KRISHNA VALLEY BANK                             2                   55,127.00
+
+            2           SFT-005                 Purchase of time deposits                           KRISHNA VALLEY BANK                             1                  8,54,000.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

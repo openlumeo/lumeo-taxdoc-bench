@@ -1,0 +1,23 @@
+COMMERCIAL INVOICE INVOICE # INV/S7-64/059
+
+Buyer :Lisa Marshall
+94135 Christy Plain Suite 582
+Bonnieside, DC 96714 US
+
+Address:19021 Christopher Estate Tel:+(131)307-2264
+‘South Williammouth, NH 22397 US Email:mary57@example.net
+Site:https://wolf.infol
+
+Invoice Date: 25-Jan-1999 Due Date : 26-Sep-2003
+
+Nor amount. 6.00 $12.37 $74.22
+Lay development serve. 5.00 $74.19 $370.95
+
+SUB_TOTAL : 445.17 USD
+TAX:VAT (3.25%): 14.49 USD
+DISCOUNT(1.65%): (-) 7.35
+
+‘Thank you for your business!
+
+‘Terms and Conditions
+will bo charged if payment is not made within the due date.

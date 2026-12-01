@@ -1,0 +1,45 @@
+Instructions for Employee (continued from back of Copy C)                   Y—Deferrals under a section 409A nonqualified deferred compensation
+                                                                            plan
+Box 12 (continued)
+                                                                            Z—Income under a nonqualified deferred compensation plan that fails
+F—Elective deferrals under a section 408(k)(6) salary reduction SEP (this   to satisfy section 409A. This amount is also included in box 1. It is
+includes elective deferrals made to a Roth SEP IRA)                         subject to an additional 20% tax plus interest. See the Form 1040
+G—Elective deferrals and employer contributions (including nonelective      instructions.
+deferrals) to a section 457(b) deferred compensation plan                   AA—Designated Roth contributions under a section 401(k) plan
+H—Elective deferrals to a section 501(c)(18)(D) tax-exempt organization     BB—Designated Roth contributions under a section 403(b) plan
+plan. See the Form 1040 instructions for how to deduct.
+                                                                            DD—Cost of employer-sponsored health coverage. The amount
+J—Nontaxable sick pay (information only, not included in box 1, 3, or 5)    reported with code DD is not taxable.
+K—20% excise tax on excess golden parachute payments. See the               EE—Designated Roth contributions under a governmental section
+Form 1040 instructions.                                                     457(b) plan. This amount does not apply to contributions under a tax-
+L—Substantiated employee business expense reimbursements                    exempt organization section 457(b) plan.
+(nontaxable)                                                                FF—Permitted benefits under a qualified small employer health
+M—Uncollected social security or RRTA tax on taxable cost of group-         reimbursement arrangement
+term life insurance over $50,000 (former employees only). See the Form      GG—Income from qualified equity grants under section 83(i)
+1040 instructions.
+                                                                            HH—Aggregate deferrals under section 83(i) elections as of the close of
+N—Uncollected Medicare tax on taxable cost of group-term life               the calendar year
+insurance over $50,000 (former employees only). See the Form 1040
+instructions.                                                               II—Medicaid waiver payments excluded from gross income under
+                                                                            Notice 2014-7
+P—Excludable moving expense reimbursements paid directly to a
+member of the U.S. Armed Forces (not included in box 1, 3, or 5)            Box 13. If the “Retirement plan” box is checked, special limits may
+                                                                            apply to the amount of traditional IRA contributions you may deduct.
+Q—Nontaxable combat pay. See the Form 1040 instructions for details         See Pub. 590-A.
+on reporting this amount.
+                                                                            Box 14. Employers may use this box to report information such as state
+R—Employer contributions to your Archer MSA. Report on Form 8853.           disability insurance taxes withheld, union dues, uniform payments,
+S—Employee salary reduction contributions under a section 408(p)            health insurance premiums deducted, nontaxable income, educational
+SIMPLE plan (this includes salary reduction contributions made to a         assistance payments, or a member of the clergy’s parsonage allowance
+Roth SIMPLE IRA)                                                            and utilities. Railroad employers use this box to report railroad
+T—Adoption benefits (not included in box 1). Complete Form 8839 to          retirement (RRTA) compensation, Tier 1 tax, Tier 2 tax, Medicare tax,
+figure any taxable and nontaxable amounts.                                  and Additional Medicare Tax. Include tips reported by the employee to
+                                                                            the employer in railroad retirement (RRTA) compensation.
+V—Income from exercise of nonstatutory stock option(s) (included in
+boxes 1, 3 (up to the social security wage base), and 5). See Pub. 525      Note: Keep Copy C of Form W-2 for at least 3 years after the due date
+for reporting requirements.                                                 for filing your income tax return. However, to help protect your social
+                                                                            security benefits, keep Copy C until you begin receiving social security
+W—Employer contributions (including amounts the employee elected to         benefits, just in case there is a question about your work record and/or
+contribute using a section 125 (cafeteria) plan) to your health savings     earnings in a particular year.
+account. Report on Form 8889.
+

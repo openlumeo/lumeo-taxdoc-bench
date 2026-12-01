@@ -1,0 +1,62 @@
+{
+  "pages": 314,
+  "files": 264,
+  "pages_with_footer_region": 314,
+  "conditions": {
+    "full: footer>header | last": {
+      "correct": 314,
+      "wrong_label": 0,
+      "no_match": 0
+    },
+    "no_footer: header | last": {
+      "correct": 256,
+      "wrong_label": 0,
+      "no_match": 58
+    },
+    "no_footer: header>body | last": {
+      "correct": 257,
+      "wrong_label": 0,
+      "no_match": 57
+    },
+    "body_only (kyotofin 2500-char body) | last": {
+      "correct": 1,
+      "wrong_label": 60,
+      "no_match": 253
+    },
+    "body_only (full body) | last": {
+      "correct": 1,
+      "wrong_label": 110,
+      "no_match": 203
+    },
+    "full: footer>header | first": {
+      "correct": 264,
+      "wrong_label": 50,
+      "no_match": 0
+    },
+    "no_footer: header | first": {
+      "correct": 235,
+      "wrong_label": 21,
+      "no_match": 58
+    },
+    "no_footer: header>body | first": {
+      "correct": 236,
+      "wrong_label": 21,
+      "no_match": 57
+    },
+    "body_only (kyotofin 2500-char body) | first": {
+      "correct": 1,
+      "wrong_label": 60,
+      "no_match": 253
+    },
+    "body_only (full body) | first": {
+      "correct": 1,
+      "wrong_label": 110,
+      "no_match": 203
+    }
+  },
+  "sensitivity_footer_removed_range": [
+    202,
+    312
+  ],
+  "sensitivity_any_cell_equals_207": false
+}

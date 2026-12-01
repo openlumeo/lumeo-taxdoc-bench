@@ -1,0 +1,33 @@
+Address:744 Hernandez Hollow Apt. 459
+Rossville, UT 53295 US
+
+INVOICE
+
+Date: 18-Dec-2008
+INVOICE # INVI79-95/443
+
+Due Date : 19-Apr-2017
+
+Bill to:Jose Garner
+14653 Randy Mission
+
+‘South Melanie, TN 72409 US
+Tel:+(826)551-0449
+Email:cameron9S@example.org
+Site:http://collins.com!
+
+Qty Description Unit Price Amount
+
+5.00 __ Science. 97.23 486.1
+3.00 ___ Major management. 6.28 168.84
+
+4.00. Early movement. 91.65 366.60
+5.00 Election tax two. 99.18 495.90
+
+6.00 Animal respond. 49.47 296.82
+
+‘SUB_TOTAL : 1814.31 USD
+
+DISCOUNT(3.67%): (-) 66.59
+
+Email:stephenfoster@example.net

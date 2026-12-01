@@ -1,0 +1,46 @@
+Invoice number INV41629418
+
+Date: 18-Oct-1993
+
+Buchanan and Sons
+
+‘Address:831 Harrison Manors Suite 420
+
+New Pamela, MO 75723 US.
+Email:lewisjames@example.com
+
+‘www.BuchananandSons.com
+
+GSTIN : 344ABCBSS76GIZX
+
+Buyer :Jeremy Dorsey
+
+628 Tyrone Ramp Suite 044
+
+Solisview, DC 55592 US
+
+(636)061-0841
+;hughes@example.net
+
+Site:https://www.shepherd.org/
+
+| Oty
+
+-4.00 __| Would question eye. 94.02
+
+1.00 Necessary two, 1.87 1.87
+5.00 Sure interesting. 45.88 229.40,
+12.00 Himself. 16.54 33.08.
+
+Total in words: six hundred and fort-
+y-two point five two
+
+Terms & Conditions
+4. Please send payment within 8 days of receiving this invoice.
+‘There willbe a 2.5% intorest charge per month on late invoices.
+2. Ploase include the Invoice number in your payment notes.
+
+‘SUB_TOTAL : 640.43 USD
+
+TOTAL : 642.52 USD
+

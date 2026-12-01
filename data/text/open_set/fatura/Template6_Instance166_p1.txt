@@ -1,0 +1,28 @@
+INVOICE
+
+Phillips, Thomas and Malone
+
+Buyer :Carlos Burke
+23930 Krista Loaf
+
+‘South Jason, NH 30146 US
+Tel:+(309)071-4854
+
+INVOICE # INV47896174
+Invoice Date: 10-Sep-2015
+
+Email:jodi95@example.net PO Number :30
+Site:http:/www.anderson.com!
+ay 0 Description Unitprice | Amount
+4.00 133520 | Decide strategy. 794 376
+6.00 252849 | Ready fal 15.74 aaa
+4.00 75627 | Occur cultural impact air 326.96
+
+Note:Total payment due in 14 days.
+
+‘SUB_TOTAL : 453.16 EUR
+
+TAX:VAT (4.09%): 18.54 EUR
+
+TOTAL : 464.09 EUR
+

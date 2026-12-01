@@ -1,0 +1,55 @@
+a Employee's social security number
+
+900-45-6789
+b Employer identification number (EIN)
+12-3456789
+© Employer's name, address, and ZIP code
+
+Employer name
+1032 main street
+City, NY 10003
+
+d Control number
+
+Last name|
+Sandy Smith
+
+@ Employee's first name and initial
+
+111 Main Street
+New Smyrna Beach, FL 32701
+
+1 Employee's address and ZIP code
+16 State Employer's state ID number
+FL [123456709
+
+160,368
+
+16 State wages, tips, etc.[17 State Income tax
+6,794
+
+Safe, accurate, Visit the IRS website at
+
++ file
+
+OMB No. 1545-0029 FAST! Use www.irs.gov/efile.
+1 Wages, tis, other compensation [2 Federal income tax withheld
+160,368 28,026
+3 Social security wages 4 Social security tax withheld
+164,72 10,216
+5 Medicare wages and tips 6 Medicare tax withheld
+164,72 2,389
+
+7 Social security tips 8 Allocated tips
+9 10 Dependent care benefits
+
+Suff.| 11 Nonqualified plans 12a See instructions for box 12
+
+3D 4,403
+3 = EET Tap
+14 Other 2c
+
+12d
+
+18 Local wages, tips, etc.] 19 Local income tax | 20 Locality name]
+

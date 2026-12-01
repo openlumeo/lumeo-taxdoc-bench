@@ -1,0 +1,31 @@
+TAX INVOICE
+INVOICE # 9820-284
+
+Date: 30-Dec-2018
+IMPDEHY
+Due Date : 18-Dec-2012
+
+Montgomery; Harrtson and Vaughan AMOUNT_DUE : 1054.04 EUR
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+SHIP_TO:
+‘Amy Martin
+
+449406 Brenda Lake Apt. 671
+Lake Richard, FL 80961 US
+Tel:+(467)199-1450
+Email:joyce40@example.
+Site:https:/icole.com!
+
+TEMS QUANTITY, PRICE
+Modem arm return 5.00 $96.17
+Lose because at 1100 $75.70
+Offical. 6.00 $10.60
+Including no. 6.00 $68.99
+
+‘SUB_TOTAL : 1033.73 EUR
+DISCOUNT(4.6%): (-) 47.55
+TAX:VAT (6.29%): 65.07 EUR
+

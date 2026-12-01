@@ -1,0 +1,38 @@
+Instructions for Recipient (continued)                                       Box 6. If you received a lump-sum distribution from a qualified plan
+   If this is a total distribution from a qualified plan and you were born   that includes securities of the employer’s company, the net unrealized
+before January 2, 1936 (or you’re the beneficiary of someone born            appreciation (NUA) (any increase in value of such securities while in
+before January 2, 1936), you may be eligible for the 10-year tax             the trust) is taxed only when you sell the securities unless you choose
+option. See the Form 4972 instructions for more information.                 to include it in your gross income this year. See Pub. 575 and
+   If you’re an eligible retired public safety officer who elected to        Form 4972. If you roll over the distribution to a designated Roth
+exclude from income distributions from your eligible plan used to pay        account in the same plan or to a Roth IRA or Roth SIMPLE IRA, see
+certain insurance premiums, the amount shown in box 2a hasn’t been           the instructions for box 2a. For a direct rollover to a designated Roth
+reduced by the exclusion amount. See the instructions for your tax           account in the same plan or to a Roth IRA or Roth SIMPLE IRA, the
+return for more information.                                                 NUA is included in box 2a. If you didn’t receive a lump-sum
+Box 2b. If the first box is checked, the payer was unable to determine       distribution, the amount shown is the NUA attributable to employee
+the taxable amount and box 2a should be blank, except for a                  contributions, which isn’t taxed until you sell the securities.
+traditional IRA or traditional SIMPLE IRA. It’s your responsibility to       Box 7. The following codes identify the distribution you received. For
+determine the taxable amount. If the second box is checked, the              more information on these distributions, see the instructions for your
+distribution was a total distribution that closed out your account.          tax return. Also, certain distributions may be subject to an additional
+Box 3. If you received a lump-sum distribution from a qualified plan         10% tax. See the Instructions for Form 5329.
+and were born before January 2, 1936 (or you’re the beneficiary of           1—Early distribution, no known exception (in most cases, under age
+someone born before January 2, 1936), you may be able to elect to                59½).
+treat this amount as a capital gain on Form 4972 (not on Schedule D          2—Early distribution, exception applies (under age 59½).
+(Form 1040)). See the Form 4972 instructions. For a charitable gift          3—Disability.
+annuity, report as a long-term capital gain as explained in the              4—Death.
+Instructions for Form 8949.                                                  5—Prohibited transaction.
+Box 4. Shows federal income tax withheld. Include this amount on             6—Section 1035 exchange (a tax-free exchange of life insurance,
+your income tax return as tax withheld. Generally, if you receive                annuity, qualified long-term care insurance, or endowment
+payments that aren’t eligible rollover distributions, you can change             contracts).
+your withholding or elect not to have income tax withheld by giving          7—Normal distribution.
+the payer Form W-4P or Form W-4R, as applicable.                             8—Excess contributions plus earnings/excess deferrals (and/or
+Box 5. Generally, this shows the employee’s investment in the                    earnings) taxable in 2025.
+contract (after-tax contributions), if any, recovered tax free this year;    9—Cost of current life insurance protection.
+the portion that’s your basis in a designated Roth account; the part of      A—May be eligible for 10-year tax option (see Form 4972).
+premiums paid on commercial annuities or insurance contracts                 B—Designated Roth account distribution.
+recovered tax free; the nontaxable part of a charitable gift annuity; or       Note: If code B is in box 7 and an amount is reported in box 10,
+the investment in a life insurance contract reportable under section         see the Instructions for Form 5329.
+6050Y. This box doesn’t show any IRA contributions. If the amount            C—Reportable death benefits under section 6050Y.
+shown is your basis in a designated Roth account, the year you first         D—Annuity payments from nonqualified annuities that may be subject
+made contributions to that account may be entered in box 11.                      to tax under section 1411.
+                                                                                                                    (Continued on the back of Copy 2)
+

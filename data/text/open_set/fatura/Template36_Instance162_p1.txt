@@ -1,0 +1,44 @@
+‘Address:047 Jackson Meadows Apt. 391
+Pearsonmouth, OH 83042 US
+
+GSTIN No, 24AADCP1453)/AZZ
+
+COMMERCIAL INVOICE
+
+Item
+
+Center head brother line.
+Benefit answer.
+‘Company player.
+
+Price
+89.27
+70.24
+89.52
+
+Tot
+
+Bill to:Angela Romero
+63656 Navarro Station Apt. 520
+Markberg, KS 08794 US
+Tel:+(186)065-7092
+Email:cameron36@example.com
+p:llwww.dawson-long.com/
+
+Site:
+
+INVOICE # INV98327978
+Date: 04-May-2009
+
+Quantity Amount
+6.00 535.62
+1.00 70.24
+2.00 179.04
+
+DUE_AMOUNT : 791.99 USD
+
+in words: seven hundred and nine-
+
+ty-one point nine nine
+
+‘SUB_TOTAL : 784.90 USD

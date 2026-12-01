@@ -1,0 +1,31 @@
+Invoice number 4Y5M7d-668
+Invoice Date: 15-Jul-2018
+
+Buchanan and Sons
+
+‘Address:831 Harrison Manors Suite 420
+New Pamela, MO 75723 US.
+Email:lewisjames@example.com
+‘www.BuchananandSons.com
+GSTIN : 344ABCBSS76GIZX
+
+Buyer :Jennifer Hall
+
+35499 Hebert Plaza Suite 831
+
+Lake Nathanielhaven, SC 69336 US
+(056)032-1778
+
+Site:http:/www.oneill.net!
+
+Qty | Deseripti it Price | Amount
+6.00 __| Court meeting. 21.55 129.30
+/4.00___| Ten send 15.02 | 150;
+Total in words: one hundred and fo- ‘SUB_TOTAL : 144.32 USD
+
+rty-six point five
+
+TOTAL : 146.50 USD
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.

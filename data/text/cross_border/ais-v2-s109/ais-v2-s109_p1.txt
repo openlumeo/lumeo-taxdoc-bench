@@ -1,0 +1,58 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          SIDDHARTH DESAI | PAN LQKZD3113F | Aadhaar XXXX XXXX 5768
+
+          TDS-192 Salary received (Section 192)
+          Information source: BRAHMAPUTRA LOGISTICS PRIVATE LIMITED (ZZZZ13723L)                  Reported on: 04/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           09/07/2023                                     2,94,500.00            29,450.00         29,450.00   Active        2,94,500.00          2,94,500.00     -
+
+2           Q2           04/10/2023                                     2,94,500.00            29,450.00         29,450.00   Active        2,94,500.00          2,94,500.00     -
+
+3           Q3           24/01/2023                                     2,94,500.00            29,450.00         29,450.00   Active        2,94,500.00          2,94,500.00     -
+
+4           Q4           10/04/2024                                     2,94,500.00            29,450.00         29,450.00   Active        2,94,500.00          2,94,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: GODAVARI URBAN BANK (ZZZZ73726Z)             Reported on: 24/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           09/07/2023                                       16,156.00             1,616.00          1,616.00   Active          16,156.00           16,156.00      -
+
+2           Q2           10/10/2023                                       16,156.00             1,616.00          1,616.00   Active          16,156.00           16,156.00      -
+
+3           Q3           09/01/2023                                       16,156.00             1,616.00          1,616.00   Active          16,156.00           16,156.00      -
+
+4           Q4           13/04/2024                                       16,156.00             1,616.00          1,616.00   Active          16,156.00           16,156.00      -
+
+
+          SFT-016 Interest income
+          Information source: GODAVARI URBAN BANK          Reported on: 14/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           17/07/2023                                       32,628.00                 0.00              0.00   Active          32,628.00           32,628.00      -
+
+2           Q2           08/10/2023                                       32,628.00                 0.00              0.00   Active          32,628.00           32,628.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: GODAVARI URBAN BANK          Reported on: 22/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           20/07/2023                                     4,10,000.00                 0.00              0.00   Active        4,10,000.00          4,10,000.00     -
+
+
+          SFT-015 Dividend income
+          Information source: REGISTRAR AND TRANSFER AGENT              Reported on: 15/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           25/07/2023                                        2,908.00                 0.00              0.00   Active           2,908.00            2,908.00      -
+
+2           Q2           17/10/2023                                        2,908.00                 0.00              0.00   Active           2,908.00            2,908.00      -
+
+3           Q3           11/01/2023                                        2,908.00                 0.00              0.00   Active           2,908.00            2,908.00      -
+
+
+
+

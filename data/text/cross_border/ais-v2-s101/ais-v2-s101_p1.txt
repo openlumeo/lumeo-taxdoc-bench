@@ -1,0 +1,47 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          ADITI CHATTERJEE | PAN QZUZC2386G | Aadhaar XXXX XXXX 9407
+
+          TDS-192 Salary received (Section 192)
+          Information source: NILGIRI CLOUDWORKS PRIVATE LIMITED (ZZZZ42106R)                  Reported on: 25/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           22/07/2023                                     7,73,750.00             77,375.00         77,375.00     Active        7,73,750.00          7,73,750.00     -
+
+2           Q2           22/10/2023                                     7,73,750.00             77,375.00         77,375.00     Active        7,73,750.00          7,73,750.00     -
+
+3           Q3           11/01/2023                                     7,73,750.00             77,375.00         77,375.00     Active        7,73,750.00          7,73,750.00     -
+
+4           Q4           07/04/2024                                     7,73,750.00             77,375.00         77,375.00     Active        7,73,750.00          7,73,750.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: NARMADA SAHAKARI BANK (ZZZZ86265W)               Reported on: 01/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           05/07/2023                                       12,349.00              1,235.00          1,235.00     Active          12,349.00           12,349.00      -
+
+2           Q2           15/10/2023                                       12,349.00              1,235.00          1,235.00     Active          12,349.00           12,349.00      -
+
+3           Q3           23/01/2023                                       12,349.00              1,235.00          1,235.00     Active          12,349.00           12,349.00      -
+
+4           Q4           12/04/2024                                       12,349.00              1,235.00          1,235.00     Active          12,349.00           12,349.00      -
+
+
+          SFT-016 Interest income
+          Information source: NARMADA SAHAKARI BANK           Reported on: 03/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           23/07/2023                                       24,794.00                  0.00                0.00   Active          24,794.00           24,794.00      -
+
+2           Q2           25/10/2023                                       24,794.00                  0.00                0.00   Active          24,794.00           24,794.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: NARMADA SAHAKARI BANK           Reported on: 25/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           26/07/2023                                     4,92,000.00                  0.00                0.00   Active        4,92,000.00          4,92,000.00     -
+
+
+
+

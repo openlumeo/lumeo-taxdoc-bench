@@ -1,0 +1,42 @@
+Instructions for Recipient (continued)
+Box 11. For a taxable covered security (other than a U.S. Treasury         Box 13. For a tax-exempt covered security, shows the amount of
+obligation), shows the amount of premium amortization allocable to         premium amortization allocable to the interest payment(s). If an
+the interest payment(s), unless you notified the payer in writing in       amount is reported in this box, see Pub. 550 to determine the net
+accordance with Regulations section 1.6045-1(n)(5) that you did not        amount of tax-exempt interest reportable on Form 1040 or 1040-SR.
+want to amortize bond premium under section 171. If an amount is           If an amount is not reported in this box for a tax-exempt covered
+reported in this box, see the Instructions for Schedule B (Form 1040)      security acquired at a premium, the payer has reported a net amount
+to determine the net amount of interest includible in income on Form       of interest in box 8 or 9, whichever is applicable. If the amount in box
+1040 or 1040-SR with respect to the security. If an amount is not          13 is greater than the amount of interest paid on the tax-exempt
+reported in this box for a taxable covered security acquired at a          covered security, the excess is a nondeductible loss. See Regulations
+premium and the payer is reporting premium amortization, the payer         section 1.171-2(a)(4)(ii).
+has reported a net amount of interest in box 1. If the amount in box 11    Box 14. Shows CUSIP number(s) for tax-exempt bond(s) on which
+is greater than the amount of interest paid on the covered security,       tax-exempt interest was paid, or tax credit bond(s) on which taxable
+see Regulations section 1.171-2(a)(4).                                     interest was paid or tax credit was allowed, to you during the calendar
+Box 12. For a U.S. Treasury obligation that is a covered security,         year. If blank, no CUSIP number was issued for the bond(s).
+shows the amount of premium amortization allocable to the interest         Boxes 15–17. State tax withheld reporting boxes.
+payment(s), unless you notified the payer in writing in accordance with
+                                                                           Nominees. If this form includes amounts belonging to another
+Regulations section 1.6045-1(n)(5) that you did not want to amortize
+                                                                           person(s), you are considered a nominee recipient. Complete a
+bond premium under section 171. If an amount is reported in this box,
+                                                                           Form 1099-INT for each of the other owners showing the income
+see the Instructions for Schedule B (Form 1040) to determine the net
+                                                                           allocable to each. File Copy A of the form with the IRS. Furnish Copy
+amount of interest includible in income on Form 1040 or 1040-SR with
+                                                                           B to each owner. List yourself as the “payer” and the other owner(s)
+respect to the U.S. Treasury obligation. If an amount is not reported in
+                                                                           as the “recipient.” File Form(s) 1099-INT with Form 1096 with the
+this box for a U.S. Treasury obligation that is a covered security
+                                                                           Internal Revenue Service Center for your area. On Form 1096, list
+acquired at a premium and the payer is reporting premium
+                                                                           yourself as the “filer.” A spouse is not required to file a nominee return
+amortization, the payer has reported a net amount of interest in box 3.
+                                                                           to show amounts owned by the other spouse.
+If the amount in box 12 is greater than the amount of interest paid on
+the U.S. Treasury obligation, see Regulations section 1.171-2(a)(4).       Future developments. For the latest information about developments
+                                                                           related to Form 1099-INT and its instructions, such as legislation
+                                                                           enacted after they were published, go to www.irs.gov/Form1099INT.
+                                                                           Free File Program. Go to www.irs.gov/FreeFile to see if you qualify
+                                                                           for no-cost online federal tax preparation, e-filing, and direct deposit
+                                                                           or payment options.
+

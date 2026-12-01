@@ -1,0 +1,55 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2023-2024          Assessment Year 2024-2025
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              YJBZD9461Z
+
+                Aadhaar Number                                              XXXX XXXX 7330
+
+                Name of Assessee                                            NEEL DESAI
+
+                Date of Birth                                               24/11/1968
+
+                Mobile Number                                               XXXXXX4204
+
+                E-mail Address                                              nXXXXXXX@example.in
+
+                Address                                                     Unit 5B, Tech Park Road, Noida, Uttar Pradesh - 201301
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     NILGIRI CLOUDWORKS PRIVATE LIMITED              12                9,82,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ90594B)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                  34,053.00
+                                                                                                    KAVERI CO-OPERATIVE BANK (ZZZZ32130F)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     KAVERI CO-OPERATIVE BANK                        2                  34,293.00
+
+            2           SFT-005                 Purchase of time deposits                           KAVERI CO-OPERATIVE BANK                        1                 5,75,000.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT   CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

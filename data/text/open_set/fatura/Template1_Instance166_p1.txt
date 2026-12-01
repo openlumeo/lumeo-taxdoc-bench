@@ -1,0 +1,44 @@
+Address:16424 Timothy Mission
+Markville, AK 58294 US
+
+Email:melvindo@example.net
+‘www.ThompsonandSons.org
+(GSTIN: 12345670 00070007
+
+INVOICE
+
+Date: 21-Sep-1999
+Due Date : 03-Feb-1999
+PO Number :34
+
+Buyer ‘Jessica Paul
+629 John Isle Suite 508
+Lindaberg, MS 56380 US
+Tol:+(182)419.3761
+Email:smithrichard@example.org
+Site:http:/www.stone.com!
+
+GSTIN: OG@AAMFCO376K124
+
+TEMS (QUANTITY, PRICE
+Gost none 500 $32.40
+{Group a8 109, 4.00 $39.02
+
+Total in words: three hundred and th-
+irty point one eight
+
+BankName State Bank of Texas.
+Branch Name Raf CAMP.
+
+Bank Account Number 10936049
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+‘SUB_TOTAL : 318.08 USD
+
+DISCOUNT(4.15%): (-) 13.2.
+TAX:VAT (6.24%): 19.83 USD
+
+TOTAL : 330.18 USD
+

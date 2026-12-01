@@ -1,0 +1,39 @@
+                                                                  CORRECTED (if checked)
+PAYER’S name, street address, city or town, state or province, country, ZIP    1 Rents                                         
+or foreign postal code, and telephone no.
+                                                                                                                                               Miscellaneous
+Misc Income                                                                    $ 0
+                                                                                                                                                 Information
+add
+City, AK 99999                                                                 2 Royalties                                       
+                                                                                                                For calendar year
+                                                                               $    0                               2025
+
+                                                                               3 Other income                  4 Federal income tax withheld                      
+                                                                               $ 0                            $ 4                                   For Recipient
+PAYER’S TIN                            RECIPIENT’S TIN                         5 Fishing boat proceeds         6 Medical and health care
+                                                                                                                 payments
+12-3456789                            900-45-6789
+
+                                                                               $ 100                          $ 0
+RECIPIENT’S name                                                               7 Payer made direct sales       8 Substitute payments in lieu
+                                                                                 totaling $5,000 or more of      of dividends or interest       This is important tax
+State Married                                                                    consumer products to                                              information and is
+                                                                                 recipient for resale         $ 0                                  being furnished to
+Street address (including apt. no.)                                            9 Crop insurance proceeds      10 Gross proceeds paid to an         the IRS. If you are
+                                                                                                                 attorney                            required to file a
+1111 Grove Park Rd                                                                                                                              return, a negligence
+                                                                               $ 0                            $ 0                                     penalty or other
+City or town, state or province, country, and ZIP or foreign postal code      11 Fish purchased for resale    12 Section 409A deferrals              sanction may be
+                                                                                                                                                   imposed on you if
+Los Angeles, CA 90210                                                                                                                                   this income is
+                                                                               $ 0                            $ 0                                taxable and the IRS
+                                                               13 FATCA filing 14                             15 Nonqualified deferred              determines that it
+                                                                  requirement                                    compensation                            has not been
+                                                                                                                                                              reported.
+                                                                                                              $ 0
+Account number (see instructions)                                             16 State tax withheld           17 State/Payer’s state no.       18 State income
+                                                                               $                                                                $
+                                                                               $                                                                $
+                                           (keep for your records)                                              Department of the Treasury - Internal Revenue Service
+

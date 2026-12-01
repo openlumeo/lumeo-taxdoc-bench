@@ -1,0 +1,37 @@
+COMMERCIAL INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+Mattiow Kelly
+
+7516 Sarah Route Suite 577
+Williston, NC 68302 US
+Tel:+(340)002-0017
+Email:shannonelliott@example.org
+
+Site:http:/iwww.henderson-young.com/
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+INVOICE ID INVI83-37/221
+
+Invoice Date: 28-Jun-1994
+
+Due Date : 13-Apr-2022
+
+Lory lip Description. Unit price | Amount
+2.00 | 783693 | Wonder everybody. 2.62 5.24
+3.00 | 648774 | Meet for. 21.12 63.36
+4.00 | 868277 | Rest late effect. 12.33 49.32
+6.00 | 300705 _| The audience. 54.88 329.28
+4.00 388506 _| Long although scientist. 2. 10.88 |
+
+‘SUB_TOTAL : 658.08 $
+DISCOUNT(3.54%): (-) 23.3,
+TAX:VAT (6.15%): 40.45 $
+
+TOTAL : 686.68 §

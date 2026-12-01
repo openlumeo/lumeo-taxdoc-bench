@@ -1,0 +1,25 @@
+INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com INVOIGE # 2YEMSC:019,
+
+Invoice Date: 10-Oct-1994
+
+Picture agree fear. 6.00 40.99 245.94
+Perhaps goal. 2.00 92.62 185.24
+Kitchen region. 3.00 18.55 55.65
+
+‘SUB_TOTAL : 486.83 $
+TAX:VAT (5.10%): 24.81 $
+TOTAL : 490.95 §
+
+BankName Central Bank of USA
+Branch Name Raf CAMP
+
+Bank Account Number 15058630
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US
+

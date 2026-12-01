@@ -1,0 +1,45 @@
+TAX INVOICE
+
+‘Address:03449 Andrade Hill Suite 722
+‘Campbeliville, PW 02320 US
+
+Email:
+
+Bill to:Traci Baker
+
+11375 Cameron Loaf Apt. 300
+Woodmouth, NM 21712 US
+Tel:+(797)835-2645
+Email:sullivandavid@example.net
+Site:https:/iwww.kelly.com/
+
+joieric@example.net
+
+Invoice Date: 16-May-2006
+INVOICE ID 5751-670
+
+Qn 1D Description Unit price
+00 | 005807 _| Program tonight. 0.20.
+14.00 _| 473530 __| No understand security 64.31
+13.00 | 650693 _| Quite medical sit. 43,89
+13.00 _| 666378 _| Day region. 60.36
+oo 1472185 _| Say size follon 3.4:
+
+Bank Namé Central Bank of California
+Branch Name Raf CAMP.
+
+Bank Account Number 18756930
+
+Bank Swift Code SBININBB250
+
+Total in words: eight hundred and fifty-
+-eight point three nine
+
+‘Thank you for choosing us!
+
+‘SUB_TOTAL : 838.14 USD
+GST(18%) : 150.87
+
+TAX:VAT (4.88%): 40.87 USD
+
+TOTAL : 858.39 USD

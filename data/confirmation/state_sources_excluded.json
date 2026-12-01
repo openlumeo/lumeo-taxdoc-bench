@@ -1,0 +1,5 @@
+[
+ {"state": "MA", "form": "Form 1", "url": "https://www.mass.gov/doc/2025-form-1-massachusetts-resident-income-tax-return/download", "reason": "site returns HTTP 403 to automated requests; a download script cannot reproduce the file"},
+ {"state": "AZ", "form": "Form 140", "url": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2025_140_f.pdf", "reason": "Cloudflare bot protection returns HTTP 403; not circumvented"},
+ {"state": "MI", "form": "MI-1040", "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/IIT/TY2025/MI-1040.pdf", "reason": "michigan.gov policy: no copying without the State's prior written permission (search snippet; policy page returned 403)"}
+]

@@ -1,0 +1,31 @@
+{
+  "vendor_run_ts": {
+    "command": "tsx eval/run.ts --corpus=bench --dir=<TY25>",
+    "exit_code": 1,
+    "error": [
+      "      if (!truth) throw new Error(`no id for bench file ${f}`)",
+      "Error: no id for bench file 1099misc_1_schedule-c-2-accounting.pdf"
+    ],
+    "vendor_tree_clean_after_run": true
+  },
+  "files_total": 264,
+  "kyotofin_mapping_failures_files": 15,
+  "kyotofin_mapping_failures_distinct_names": 13,
+  "kyotofin_failing_names": [
+    "1099k_1_schedule-c-1-abc.pdf",
+    "1099k_2_schedule-c-1-abc.pdf",
+    "1099misc_1_schedule-c-1-abc.pdf",
+    "1099misc_1_schedule-c-1-mechanic.pdf",
+    "1099misc_1_schedule-c-2-accounting.pdf",
+    "1099misc_2_schedule-c-1-abc.pdf",
+    "1099misc_2_schedule-c-2-accounting.pdf",
+    "1099misc_3_schedule-c-2-accounting.pdf",
+    "1099misc_3_schedule-c-3-spoetzel-brew-distribution.pdf",
+    "1099misc_4_schedule-c-2-accounting.pdf",
+    "1099misc_5_schedule-c-3-spoetzel-brew-distribution.pdf",
+    "1099nec_1_schedule-c-1-abc.pdf",
+    "1099nec_2_schedule-c-1-abc.pdf"
+  ],
+  "fixed_mapper_failures": 0,
+  "fixed_vs_kyotofin_disagreements_where_both_map": 0
+}

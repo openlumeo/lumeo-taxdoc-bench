@@ -1,0 +1,167 @@
+[
+ {
+  "id": "irs_ut_w2_miller",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation W-2 (Miller)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod03/media/UT_Simulation_M3_Miller_W2.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_ut_w2_mailey",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation W-2 (Mailey)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod13/media/UT_Simulation_M13_W-2,%20Mailey.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_ut_w2_wentworth",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation W-2 (Albert Wentworth)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod09/media/UT_Simulation_M9_AlbertWentworth_W2.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_ut_1099int_bentley",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation 1099-INT (Bentley)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod14/media/UT_Simulation_M14_Form%201099-INT,%20Bentley.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_ut_1099int_miller",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation 1099-INT (Miller)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod03/media/UT_Simulation_M3_Miller_1099_INT.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_ut_1099int_russell",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation 1099-INT (Russell)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod07/media/UT_Simulation_M7_Russell_1099_INT.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_ut_1099int_hastings",
+  "publisher": "IRS (Understanding Taxes)",
+  "doc": "Simulation 1099-INT (Hastings)",
+  "url": "https://apps.irs.gov/app/understandingTaxes/hows/mod12/media/UT_Simulation_M12_1099-INT,%20Hastings.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "irs_f6744_2026",
+  "publisher": "IRS",
+  "doc": "Form 6744 VITA/TCE test, 2026 returns edition (facsimile pages only: pages carrying an OMB number)",
+  "url": "https://www.irs.gov/pub/irs-pdf/f6744.pdf",
+  "terms_status": "permitted",
+  "terms_url": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+  "terms": "not subject to copyright and may be freely copied",
+  "pages": "omb",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "pitt_sample_w2",
+  "publisher": "University of Pittsburgh Payroll",
+  "doc": "Sample W-2 and Earnings Summary 2025",
+  "url": "https://www.payroll.pitt.edu/sites/default/files/assets/Sample-W2.pdf",
+  "terms_status": "no_terms_found",
+  "terms_url": null,
+  "terms": "no terms found (flagged for review)",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "ucpath_w2_job_aid",
+  "publisher": "University of California (UCPath)",
+  "doc": "Job aid: Your UCPath W-2 (Sample W-2)",
+  "url": "https://ucnet.universityofcalifornia.edu/wp-content/uploads/news/2020/02/job-aid-how-to-understand-your-ucpath-w2.pdf",
+  "terms_status": "no_terms_found",
+  "terms_url": "https://ucnet.universityofcalifornia.edu/terms-of-use/",
+  "terms": "no reproduction clause found (flagged for review)",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "arizona_w2_1042s",
+  "publisher": "University of Arizona FSO",
+  "doc": "Understanding your Form W-2 and 1042-S",
+  "url": "https://finance.arizona.edu/sites/fso/files/2017-12/understand_taxforms.pdf",
+  "terms_status": "no_terms_found",
+  "terms_url": null,
+  "terms": "no terms found (flagged for review)",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "usf_w2_guide",
+  "publisher": "University of South Florida Controller",
+  "doc": "How to read your W-2",
+  "url": "https://www.usf.edu/business-finance/controller/documents/how-to-read-your-w2.pdf",
+  "terms_status": "no_terms_found",
+  "terms_url": null,
+  "terms": "no terms found (flagged for review)",
+  "pages": "all",
+  "jurisdiction": "US-federal"
+ },
+ {
+  "id": "traces_form16_tutorial",
+  "publisher": "Income Tax Department India (TRACES)",
+  "doc": "E-Tutorial: Download Form 16 Part A and B (sample pages)",
+  "url": "https://traces61contents.tdscpc.gov.in/docs/E-Tutorial%20-Download%20Form%2016%20(Part-A%20&%20Part-B).pdf",
+  "terms_status": "unclear",
+  "terms_url": "https://www.incometax.gov.in/iec/foportal/using-the-portal/webSitePolicies",
+  "terms": "portal policy: may be reproduced free of charge if accurate and credited; document marked All Rights Reserved (flagged for review)",
+  "pages": "sample",
+  "jurisdiction": "IN"
+ },
+ {
+  "id": "traces_form16a_tutorial",
+  "publisher": "Income Tax Department India (TRACES)",
+  "doc": "E-Tutorial: Download Form 16A (sample pages)",
+  "url": "https://traces61contents.tdscpc.gov.in/docs/E-Tutorial%20-%20Download%20Form%2016A.pdf",
+  "terms_status": "unclear",
+  "terms_url": "https://www.incometax.gov.in/iec/foportal/using-the-portal/webSitePolicies",
+  "terms": "as above (flagged for review)",
+  "pages": "sample",
+  "jurisdiction": "IN"
+ },
+ {
+  "id": "traces_form16d_tutorial",
+  "publisher": "Income Tax Department India (TRACES)",
+  "doc": "E-Tutorial: Download Form 16D (sample pages)",
+  "url": "https://traces61contents.tdscpc.gov.in/docs/E-Tutorial%20-Taxpayers-Download%20Form%2016D.pdf",
+  "terms_status": "unclear",
+  "terms_url": "https://www.incometax.gov.in/iec/foportal/using-the-portal/webSitePolicies",
+  "terms": "as above (flagged for review)",
+  "pages": "sample",
+  "jurisdiction": "IN"
+ }
+]

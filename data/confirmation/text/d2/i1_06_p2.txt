@@ -1,0 +1,33 @@
+  Tungabhadra Bank Limited | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+
+  PART-I (continued)
+  Sr        Section         Transaction date           Status of bookingDate of booking              Amount paid/credited      Tax deducted                TDS deposited
+
+  7         192             25-Dec-2025                F                    15-Jan-2026                         2,12,714.50                 24,495.02                24,495.02
+
+  8         194J            25-Mar-2026                F                    16-Apr-2026                         2,12,714.50                 24,495.02                24,495.02
+
+  9         194A            19-Jun-2025                F                    13-Jul-2025                         3,02,053.00                 25,176.54                25,176.54
+
+  10        194J            27-Sep-2025                F                    10-Oct-2025                         3,02,053.00                 25,176.54                25,176.54
+
+  11        194J            13-Dec-2025                F                    02-Jan-2026                         3,02,053.00                 25,176.54                25,176.54
+
+  12        194J            04-Mar-2026                F                    16-Apr-2026                         3,02,053.00                 25,176.54                25,176.54
+
+
+  PART-IV - Details of Tax Collected at Source
+  No Transactions Present
+
+  PART-V - Details of Tax Paid (other than TDS or TCS)
+  Sr      Major head        Minor head         Tax                   Surcharge           Total             BSR code           Date of deposit           Challan serial number
+
+  1       0021              300                6,450.00              0.00                74,415.00         5878808            20-Mar-2026               93088
+
+
+  Legend for status of booking: U - Unmatched, P - Provisional, F - Final, O - Overbooked, M - Matched
+
+
+
+

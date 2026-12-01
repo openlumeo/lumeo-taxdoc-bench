@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    MANZN4191I                                 FY                                   2023-2024
+
+                        2       Name                              VARUN NAIR
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              NILGIRI CLOUDWORKS PRIVATE LIMITED   12          2115000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   GODAVARI URBAN BANK (ZZZZ64668G)     4           55095.00
+
+                        6       SFT Information                   SFT-016                Interest income                            GODAVARI URBAN BANK                  2           55613.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  GODAVARI URBAN BANK                  1           765000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

@@ -1,0 +1,32 @@
+Duran, Morgan and Lopez
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+GSTIN 336SPTNO37LG120
+
+Bill to:Scott Ball
+38260 Lee Circle
+Williamsonchester, DC 61700 US
+Tel:+(488)046-9420
+Email:garciasharon@example.net
+Site:https://short-murphy.biz/
+
+GSTIN 22AAAAADOO0A125,
+
+Invoice Date: 02-Nov-2007
+
+TAX INVOICE
+
+Invoice number INV/33-01/730
+
+Due Date : 02-Sep-2005
+
+TEMS QUANTITY, PRICE
+Taction, 3.00 $1530
+aay pasting cortainy 2.00 $24.80
+‘SUB_TOTAL : 95.50 USD
+
+GST(18%) : 17.19
+
+BALANCE DUE : 100.14 USD

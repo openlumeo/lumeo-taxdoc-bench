@@ -1,0 +1,29 @@
+INVOICE
+
+Kirk, Murphy and Daniels
+
+Date: 18-Jun-2016
+INVOICE ID INV27623504
+PO Number :54
+
+BILL_To:
+‘Margaret Holmes
+
+‘58284 Emily Avenue Apt. 945,
+Brownview, RI 54350 US
+Tel:4(118)730-3679
+Email:hsmith@example.org
+Site:https:lIking.com/
+
+Due Date : 07-Feb-2016
+
+LOty | 1p Description. Unit price _|_ Amount
+
+00 643789 _| Nor even expert. 6 134.46
+oo 1132923 | Budget page. 45.14 90.28
+
+Note: TAXVAT (4.97%): 11.17 USD
+This order is shipped through blue dart courier TOTAL : 230.09 USD
+
+Total in words: two hundred and thi-
+rty point zero nine

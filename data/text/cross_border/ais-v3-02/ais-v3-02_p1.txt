@@ -1,0 +1,27 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    XLNZI1406J                                 FY                                   2023-2024
+
+                        2       Name                              VARUN IYER
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              VARUNODAYA SOFTLABS PRIVATE LIMITE   12          3137000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   GODAVARI URBAN BANK (ZZZZ35290U)     4           55438.00
+
+                        6       SFT Information                   SFT-016                Interest income                            GODAVARI URBAN BANK                  2           56011.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  GODAVARI URBAN BANK                  1           812000.00
+
+                        8       SFT Information                   SFT-015                Dividend income                            REGISTRAR AND TRANSFER AGENT         3           13364.00
+
+                        9       Payment of Taxes                                         No Transactions Present
+
+                        10      Demand and Refund                                        No Transactions Present
+
+                        11      Other Information                                        No Transactions Present
+
+
+
+

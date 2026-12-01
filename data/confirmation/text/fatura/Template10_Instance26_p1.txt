@@ -1,0 +1,30 @@
+Address:4894 Melanie Pass Apt. 742
+‘Tammyland, SD 42587 US
+
+Invoice Date: 09-Apr-2013
+INVOICE ID INVI48-34/488
+Mclean-Cochran
+
+Due Date : 29-Nov-2021
+
+North Brian, AK 10949 US
+Tel:+(261)626-2449
+Email:watsonnatasha@example.org
+Site:https://www.dixon.com/
+
+reas QUANTITY PRICE TAK AMOUNT
+‘Common pul bark 200 $1209 $0.00 $24.18
+General anything 600 $23.86 $0.00 $143.16
+‘Answer heavy 300 4877 $0.00 $146.31
+ont so sir $0.00 $88.10
+
+DISCOUNT(3.62%): (-) 14.54
+
+TOTAL: 412.45 §
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+Note:Total payment due in 14 days.
+
+Email:cjames@example.com

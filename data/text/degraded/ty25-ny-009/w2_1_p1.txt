@@ -1,0 +1,57 @@
+a Employee's social security number Safe, accurate, Visit the IRS website at
+
+‘900-45-6789 OMB No. 1545-0029 FAST! Use www.irs.gov/efile,
+b Employer identification number (EIN) 1 Wages, tips, other compensation | 2 Federal income tax withheld
+12-3456789 18,001 1,200
+¢ Employer's name, address, and ZIP code 3 Social security wages 4 Social security tax withheld
+Ha al 18,001 1,996
+Albany. NY 12207 5 Medicare wages and tips 6 Medicare tax withheld
+18,001 261
+7 Social security tips 8 Allocated tips
+10 0
+Control number 9
+
+@ Employee's first name and initial
+Income
+
+101 Boundary Test Lane
+Albany, NY 12207
+
+£ Employee's address and ZIP code
+15 State Employer's state ID number
+Ny __ | 123456789
+
+16 State wages, tips, etc.] 17 State income tax
+
+11 Nonqualified plans
+
+13 Suntoy fatrement—Thed-pary
+
+14 Other
+
+10 Dependent care benefits
+0
+
+ae
+z
+F
+i
+z
+z
+g
+
+g
+
+12d
+
+18 Local wages, tips, etc.[19 Local income tax | 20 Locality name
+lo
+
+Department of the Treasury—Internal Revenue Service
+
+Form W 2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+eOes

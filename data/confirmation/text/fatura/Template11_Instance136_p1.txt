@@ -1,0 +1,22 @@
+INVOICE
+
+INVOICE ID INVI27-2377
+Date: 04-Jun-2015
+Due Date : 02-Mar-2018
+
+Bill any various. $79.60 3.00 $238.80
+Safe every. $57.62 3.00 $172.86
+Ten citizen. $76.77 4.00 $307.08
+
+DISCOUNT(2.57%): (-) 18.47
+SUB_TOTAL: 718.74 $
+TAX:VAT (6.34%): 45.55 $
+
+TOTAL : 739.78 §
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+Note:
+
+This order is shipped through blue art FAutigt oe xample.org

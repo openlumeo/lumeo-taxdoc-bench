@@ -1,0 +1,43 @@
+Parker, Phillips and Thomas
+‘Address:8508 Morgan Forge Suite 534
+North Michaelchester, VT 71194 US
+
+Bill to:Pamela Hughes
+6185 Patterson Mews
+
+North Ronnie, NH 81591 US
+Tel:#(751)712-6057
+Email:watkinscharles@example.com
+Site:http:/ismith-berry.com!
+
+INVOICE ID INV66542066
+Invoice Date: 20-Mar-2008
+
+Item Price
+Sing. 83.01
+Hold scientist. 32.83
+See person. 90.65
+Loss new. 23.93
+Bank Name Central Bank of USA
+
+Branch Name Raf CAMP.
+Bank Account Number 15941956
+Bank Swift Code SBININBB250
+
+TOTAL : 619.66
+
+‘SUB_TOTAL : 628.12 §
+
+Due Date : 01-Jul-1994
+
+Quantity
+5.00
+3.00
+1.00
+1.00
+
+Amount
+415.05
+98.49
+90.65
+23.93

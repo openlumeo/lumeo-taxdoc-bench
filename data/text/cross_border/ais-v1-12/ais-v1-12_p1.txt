@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              PQLZB1020V
+
+                Aadhaar Number                                              XXXX XXXX 8192
+
+                Name of Assessee                                            VIVAAN BHAT
+
+                Date of Birth                                               26/04/1984
+
+                Mobile Number                                               XXXXXX9874
+
+                E-mail Address                                              vXXXXXXX@example.in
+
+                Address                                                     No. 9, Temple Street, Hyderabad, Telangana - 500081
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     TAMRAPARNI DIGITAL SERVICES PRIVATE             12                9,33,000.00
+                                                Salary received (Section 192)
+                                                                                                    LIMITED (ZZZZ48567H)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                  73,645.00
+                                                                                                    GODAVARI URBAN BANK (ZZZZ60820N)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     GODAVARI URBAN BANK                             2                  73,969.00
+
+            2           SFT-005                 Purchase of time deposits                           GODAVARI URBAN BANK                             1                 6,29,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                  12,191.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT   CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

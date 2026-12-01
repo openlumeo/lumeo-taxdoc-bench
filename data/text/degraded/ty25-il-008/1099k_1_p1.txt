@@ -1,0 +1,12 @@
+FILER'S TIN
+12-3456789
+PAYEE'S TIN
+
+Payment Card and
+Third Party
+Network
+Transactions
+
+Check to indicate if FILER is a (an):
+Payment settlement entity (PSE)
+

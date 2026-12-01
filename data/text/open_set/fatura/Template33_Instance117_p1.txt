@@ -1,0 +1,36 @@
+Duran, Morgan and Lopez
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+GSTIN 336SPTNO37LG120
+
+Bill to:Anthony Bennett
+2443 Tanner Ferry
+
+North Leahfort, VT 78637 US
+Tel:+(997)203-6200
+Email:vernonstewart@example.org
+Site:http:/iwww.craig.com!
+
+GSTIN 22AAAAADOO0A125,
+
+Invoice Date: 18-Nov-2000
+
+TAX INVOICE
+
+INVOICE # 8701-529
+
+Due Date : 02-Dec-1996
+
+TEMS QUANTITY PRICE
+‘Size return rug, 4.00 S175
+‘Recount ree debate, 100 S153)
+War student ue 5.00 $55.98
+Fold manager card 2.00 $7042
+
+‘SUB_TOTAL : 490.67 EUR
+
+GST(18%) : 88.32
+
+BALANCE DUE : 506.66 EUR

@@ -1,0 +1,42 @@
+INVOICE
+
+‘Address:03449 Andrade Hill Suite 722
+‘Campbeliville, PW 02320 US
+
+Email:
+
+Bill to:Beverly Richardson
+
+2471 Natalie Avenue
+Murraymouth, MT 87669 US
+Tel:+(939)350-6225
+Email:racheltaylor@example.net
+Site:http://davis-morris.com/
+
+joieric@example.net
+Date: 01-Jun-2005,
+Invoice number 3724-633,
+
+Ob 1D Description Unit price | Amount
+4.00 __|597850 _| Official but appl 14 20.44
+5.00 | 648251 | Bod 0.65 253.25 |
+14.00 1763151 _| Relate cultural 3.85. 385 |
+6.00 _|572330 | Social condition. 9.01 234.06
+
+oo 1513416 | Better article last. 98.65 | 493
+
+Bank Nami State Bank of England SUBTOTAL: (00685'9
+
+Branch Name Raf CAMP.
+Bank Account Number 14691220
+Bank Swift Code SBININBB250
+
+Total in words: one thousand and forty
+eight point three eight
+
+Note:Total payment due in 14 days.
+
+GST(18%) : 180.87
+
+TAX:VAT (6.50%): 65.34 $
+TOTAL : 1048.38 §

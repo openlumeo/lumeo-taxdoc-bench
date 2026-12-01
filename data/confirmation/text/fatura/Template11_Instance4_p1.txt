@@ -1,0 +1,21 @@
+TAX INVOICE
+
+INVOICE ID 1Y5Mad-766
+Date: 19-Apr-2000
+Due Date : 11-Feb-2011
+
+Much pattern. $67.12 6.00 $402.72
+Adult north left stop, $27.53 2.00 $55.06
+
+DISCOUNT(1.58%): (-) 7.23
+‘SUB_TOTAL : 457.78 EUR
+TAX:VAT (5.12%): 23.44 EUR
+
+TOTAL : 459.11 EUR
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+Note:
+
+This order is shipped through blue art FAutigt oe xample.org

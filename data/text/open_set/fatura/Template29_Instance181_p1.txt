@@ -1,0 +1,38 @@
+INVOICE
+
+‘Address:03449 Andrade Hill Suite 722
+‘Campbeliville, PW 02320 US
+
+Email:
+
+joieric@example.net
+
+Date: 23-Sep-2000
+Invoice number INV92769493
+
+‘450 Fleming Club Apt. 146
+Helenville, FM 23704 US
+
+Email:michael0S@example.com
+Site:https:/iwww.rivera.com/
+
+Ob 1D. Description Unit price Amount
+[4.00 [614824 | Position tough 4.40 4.40
+13.00  |081707 | Network cover. oat 238.23,
+15.00 | 154934 | Travel painting form, ‘| 83.02 415.10
+
+3.00 [909137 [within force happen 16.28 48.84
+
+Bank Namé ‘State Bank of California SUB TOTAL: 706-67: EUR
+Branch Name Raf CAMP. GST(18%) : 127.18
+
+Bank Account Number 13259836
+Bank Swift Code SBININBB250
+
+TAX:VAT (4.65%): 32.84 EUR
+TOTAL : 726.13 EUR
+
+Total in words: seven hundred and twen-
+ty-six point one three
+
+Note:Total payment due in 14 days.

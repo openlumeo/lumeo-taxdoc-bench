@@ -1,0 +1,56 @@
+                                       a Employee’s social security number                                 Safe, accurate,                                   Visit the IRS website at
+                                       900-45-6789                              OMB No. 1545-0029          FAST! Use                                         www.irs.gov/efile.
+
+ b Employer identification number (EIN)                                                          1 Wages, tips, other compensation               2 Federal income tax withheld
+12-3456789                                                                                      46,500                                       4,650
+ c Employer’s name, address, and ZIP code                                                        3 Social security wages                         4 Social security tax withheld
+University of Virginia                                                                          50,000                                       3,100
+PO Box 400132
+Charlottesville, VA 22904                                                                        5 Medicare wages and tips                       6 Medicare tax withheld
+                                                                                                50,000                                       725
+                                                                                                 7 Social security tips                          8 Allocated tips
+
+
+ d Control number                                                                                9                                           10 Dependent care benefits
+
+
+ e Employee’s first name and initial         Last name                                  Suff.   11 Nonqualified plans                        12a See instructions for box 12
+                                                                                                                                             C
+                                                                                                                                             o
+HeadHouse                                    LaunchFourTest                                                                                  d   D        3,450
+                                                                                                                                             e
+
+                                                                                                13    Statutory   Retirement   Third-party   12b
+101 Silver Springs Rd                                                                                 employee    plan         sick pay      C
+                                                                                                                                             o
+McLean, VA 22043
+                                                                                                                  X                          d
+                                                                                                                                             e
+                                                                                                                                                 DD       9,960
+                                                                                                14 Other                                     12c
+                                                                                                                                             C
+                                                                                                                                             o
+                                                                                                                                             d
+                                                                                                                                             e
+
+                                                                                                                                             12d
+                                                                                                                                             C
+                                                                                                                                             o
+                                                                                                                                             d
+                                                                                                                                             e
+
+ f Employee’s address and ZIP code
+15 State    Employer’s state ID number               16 State wages, tips, etc. 17 State income tax        18 Local wages, tips, etc. 19 Local income tax             20 Locality name
+VA         123456789                                 46,500                    1,350
+
+
+
+
+Form   W-2 Wage and Tax Statement
+Copy B—To Be Filed With Employee’s FEDERAL Tax Return.
+                                                                                 2025                                     Department of the Treasury—Internal Revenue Service
+
+
+
+This information is being furnished to the Internal Revenue Service.
+

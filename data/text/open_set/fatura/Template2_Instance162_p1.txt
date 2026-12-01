@@ -1,0 +1,43 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Bill to:Eric Ochoa
+147 Mortis Pass
+Josephberg, IA 33746 US
+Tel:+(470)190-9982
+Email:juliesS@example.net
+
+Site:https://www.t
+Description ‘QUANTITY
+Price si 4.00
+“Together sta. 3.00
+Relate scientist, 1.00
+‘Manage seem. 2.00
+Player somebody poor performance 5.00
+
+INVOICE
+
+Invoice number INV90014595
+Invoice Date: 13-Mar-2008
+
+PRICE
+$69.62
+41.20
+$66.44
+$604
+
+$97.39
+
+‘SUB_TOTAL : 1047.55 USD
+
+GST(7%) : 73.33,
+
+TOTAL : 1083.92 USD

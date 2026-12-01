@@ -1,0 +1,40 @@
+BILL_TO:
+‘Scott Smith
+
+£8937 Brandon Unions
+
+Edwardston, IL 36905 US
+Tel:+(824)535-8544
+Email:rittermichael@example.com
+Site:httpsiimww.powers-brown.info!
+
+TAX INVOICE
+
+Invoice Date: 21-Jan-1998,
+
+INVOICE ID INV/17-60/131
+
+SHIP_TO:
+
+Sarah Galloway
+
+1624 Alyssa Terrace
+
+Walkerfort, AZ 55234 US
+
+Tel:+(791)144-1323
+
+Emailsisa07@example.com
+wrw.bryant.com!
+
+GSTIN Code
+‘T2ABCDEI24322E4
+
+LOty |p. Description Unit price _|_ Amount
+2.00 | 461830 | Important. 57.23 114.46
+1.00 | 999383 | Task instead. 40.09 40.09
+4.00 | 294504 | Amount bit stand. 81.17 324.68
+2.00 | 414687 | Example moment during. 3.40 6.80
+
+15.00. 954808 _| Factor industry man. 10.39 51.95
+

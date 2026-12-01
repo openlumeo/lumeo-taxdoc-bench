@@ -1,0 +1,35 @@
+  AIS | PAN XCMZM5871A | FY 2025-26
+
+
+  Part B2 - SFT Information
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             SFT-005                 Time deposits                                Kaveri Co-operative Bank       2       8,66,652.00     Active
+
+  2             SFT-016                 Interest income                              Godavari Urban Bank            1            9,368.00   Active
+
+
+  Part B3 - Payment of Taxes
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             TAX-ADV                 Advance tax                                  Challan                        1        10,729.00      Active
+
+
+  Part B4 - Demand and Refund
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             RFD                     Refund                                       CPC Bengaluru                  1        36,021.00      Active
+
+
+  Part B5 - Other Information
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             OTH-DIV                 Dividend (other information)                 Registrar                      2            1,976.00   Active
+
+
+
+

@@ -1,0 +1,25 @@
+COMMERCIAL INVOICE
+
+INVOICE ID INV/26-97/174
+Date: 11-Feb-2019
+
+Bill to:Lisa Pham
+
+Address:785 Kaiser Circles Suite 840 7565 Sandra Flat Suite 890
+West Johnny, KS 33272 US Edwardsside, ID 02562 US
+
+Tel:+(436)260-6312
+Email:vrobertson@example.net
+Site:https://singh-ward.com/
+
+Loty lip Description. Unit price | Amount
+13.00 _|443728 | Fee! season. 82.4 .a7.3
+4.00 _|.957827 _| Beautiful management rate. 64, 64,
+6.00 | 433100 | Box election produce. 94.43, 66.58.
+6.00 1611601 _| Fee! street push 99.40 196.40
+
+‘SUB_TOTAL : 1474.88 USD
+TAX:VAT (3.01%): 44.45 USD
+
+TOTAL : 1494.85 USD
+

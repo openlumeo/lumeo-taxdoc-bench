@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    XQUZG8467C                                 FY                                   2023-2024
+
+                        2       Name                              KAVYA GUPTA
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              ASHOKA PRECISION COMPONENTS LIMITE   12          1132000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   KRISHNA VALLEY BANK (ZZZZ81721U)     4           85853.00
+
+                        6       SFT Information                   SFT-016                Interest income                            KRISHNA VALLEY BANK                  2           86613.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  KRISHNA VALLEY BANK                  1           237000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

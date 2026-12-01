@@ -1,0 +1,33 @@
+IMPDEHY
+
+Montgomery, Harrison and Vaughan
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+INVOICE
+
+INVOICE ID INV/10-09/003
+Invoice Date: 24-Jan-1996
+
+Due Date : 15-Dec-2018
+AMOUNT_DUE : 519.99 $
+
+SHIP_TO:
+‘Aaron Cruz
+
+41260 Webb Mountain
+
+Now Lisa, MS 91567 US
+Tel:+(503)686-1971
+Emailfisherjonathon@example.
+Site:http:iwww.gonzalez.com!
+
+TEMS QUANTITY, PRICE:
+Card production morning 2.00 $61.94
+‘Stage one be 6.00 $64.92
+
+‘SUB_TOTAL : 513.40 §
+DISCOUNT(1.36%): (-) 6.98
+TAXVAT (4.27%): 21.94 $
+

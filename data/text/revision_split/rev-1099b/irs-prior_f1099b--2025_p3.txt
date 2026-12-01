@@ -1,0 +1,40 @@
+                                                VOID               CORRECTED
+PAYER’S name, street address, city or town, state or province, country, ZIP   Applicable checkbox on Form 8949            OMB No. 1545-0715          Proceeds From
+or foreign postal code, and telephone no.
+
+                                                                                                                            2025                         Broker and
+                                                                                                                                                    Barter Exchange
+                                                                                                                            Form 1099-B
+                                                                                                                                                       Transactions
+                                                                              1a Description of property (Example: 100 sh. XYZ Co.)
+
+                                                                              1b Date acquired                  1c Date sold or disposed
+
+
+PAYER’S TIN                               RECIPIENT’S TIN                     1d Proceeds                       1e Cost or other basis                       Copy 1
+                                                                              $                                $                                       For State Tax
+                                                                              1f Accrued market discount        1g Wash sale loss disallowed            Department
+                                                                              $                                $
+RECIPIENT’S name                                                              2 Short-term gain or loss         3 If checked, proceeds from:
+                                                                                  Long-term gain or loss            Collectibles
+                                                                                  Ordinary                          QOF
+Street address (including apt. no.)                                           4 Federal income tax withheld 5 If checked, noncovered
+                                                                                                              security
+                                                                              $
+                                                                              6 Reported to IRS:                7 If checked, loss is not allowed
+                                                                                                                   based on amount in 1d
+City or town, state or province, country, and ZIP or foreign postal code          Gross proceeds
+                                                                                  Net proceeds
+                                                                              8 Profit or (loss) realized in    9 Unrealized profit or (loss) on
+                                                                                2025 on closed contracts          open contracts—12/31/2024
+Account number (see instructions)
+                                                                              $                                $
+CUSIP number                                             FATCA filing         10 Unrealized profit or (loss) on 11 Aggregate profit or (loss)
+                                                         requirement             open contracts—12/31/2025         on contracts
+
+14 State name            15 State identification no. 16 State tax withheld    $                                $
+                                                   $                          12 If checked, basis reported    13 Bartering
+                                                                                 to IRS
+                                                   $                                                           $
+Form 1099-B                                                                       www.irs.gov/Form1099B            Department of the Treasury - Internal Revenue Service
+

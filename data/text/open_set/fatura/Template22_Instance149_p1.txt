@@ -1,0 +1,26 @@
+INVOICE ID 3155-030
+Date: 02-Dec-2021
+Due Date : 26-Mar-2022
+
+SHIP_TO:
+Kristen Cole
+
+18356 Davis Cove
+
+North Samanthamouth, DE 03923 US
+Tol:+(849)898-0141
+Emailjjohnston@example.org
+Site:http:/vww.hartman.com/
+
+Description ‘QUANTITY
+Field government 5.00 60.82
+1.00
+
+‘Thank you for your business!
+
+DISCOUNT(3.19%): (-) 15.07
+TAX:VAT (6.54%): 30.87 $
+
+TOTAL : 495.72 §
+
+Email:scottoconnor@example.org

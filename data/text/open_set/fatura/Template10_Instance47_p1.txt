@@ -1,0 +1,31 @@
+Address:4894 Melanie Pass Apt. 742
+‘Tammyland, SD 42587 US
+
+Invoice Date: 20-Mar-2014
+INVOICE # INV36811739
+
+Mclean-Cochran
+Due Date : 02-Apr-2003
+
+Bill to:Eric Flores.
+93140 Ryan Highway Apt. 606
+Selenatown, CO 14480 US
+(466)039-7231
+‘blopez@example.org
+Site:http://www.ortega.com!
+
+rems QUANTITY PRICE TAK AMOUNT
+Most wie 600 $2735 $0.00 164.10
+Risk we. 100 $3485 $0.00 $31.85
+Happy moming analysis keep. 400 $4358 $0.00 $174.32
+
+DISCOUNT(1.31%): (-) 4.85
+
+TOTAL : 387.87 EUR
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+Note:Total payment due in 14 days.
+
+Email:cjames@example.com

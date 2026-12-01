@@ -1,0 +1,31 @@
+INVOICE
+
+Kirk, Murphy and Daniels
+
+Invoice Date: 03-Jun-2012
+Invoice number 1099-670
+PO Number 35
+
+BILL_To:
+Richard Fiolds
+
+153129 Kimberly Place Suite 294
+Gomezton, MN 21479 US
+Tol:+(849)775-7497
+Email-wadebenjamin@example.org
+Sitettpiross.com/
+
+Due Date : 24-Dec-1995
+
+Qty lip Description. Unit price _|_Amount
+16.00 | 079453 _| Again site 73.1 442.50
+[4.00 | 108320 | Speech entir 6.03 6.03
+5.00 | 96507! trong east like. 81.9% 409.6:
+5.00 1682744 | White crime recognize 3.24 416.20
+
+ieee TAXVAT (6.75%): 65.81 $
+
+This order is shipped through blue dart courier TOTAL : 1006.96 §
+
+Total in words: one thousand and -
+six point nine six

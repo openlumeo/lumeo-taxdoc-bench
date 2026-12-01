@@ -1,0 +1,28 @@
+White and Sons
+
+Email:cpetersen@example.com
+
+www.WhiteandSons.org
+TAX INVOICE
+
+Buyer :David Randall Invoice number 6Y6M4d-055
+4435 Kimberly Light Apt. 762
+
+Stewartborough, AS 83193 US Invoice Date: 26-Dec-2011
+Tel:+(135)947-9782 Due Date : 26-May-2022
+
+Email:carl46@example.org
+Site:http://www.coleman.com/
+
+TEMS (QUANTITY, PRICE
+Customer ree: 5.00 $1205
+Defense Republican, 2.00 S449
+Environment 3.00 $904
+“ei, 2.00 $49.20
+Someone short boy. 100 S43
+
+‘SUB_TOTAL : 316.72 USD
+
+GST(9%) : 28.50
+
+TOTAL : 327.00 USD

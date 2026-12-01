@@ -1,0 +1,29 @@
+INVOICE # 7Y2M94-990
+
+Due Date : 20-Aug-2010
+
+SHIP_TO:
+‘Michael! Nguyen
+
+4993 Hanson Vista
+
+Port Carlabury, MO 81302 US
+Tel:+(278)560-4056
+Email:wilsonkathleen@example.com
+Site:http:/curtis.com!
+
+‘QUANTITY
+
+3.00 $52.67
+
+200
+
+DISCOUNT(3.39%): (-) 9.37
+TAX:VAT (6.67%): 18.43 USD
+
+TOTAL : 290.05 USD
+
+Note:
+This order is shipped through blue dart courier
+
+Email:scottoconnor@example.org

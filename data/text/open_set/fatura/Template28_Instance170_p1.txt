@@ -1,0 +1,38 @@
+COMMERCIAL INVOICE
+
+Invoice Date: 02-Aug-1995
+
+Description
+‘Main industry even
+‘Stage without military,
+‘Arrive table aut
+‘Management word out
+Get
+
+Bill to:James Morri
+692 Higgins Lan
+Markton, MP 74513 US
+Tol:+(316)684-3772
+Email:ugarrett@example.org
+Site:https://www.evans.com/
+
+BankName _State Bank of Texas.
+Branch Name Raf CAMP.
+
+Bank Account Number 14575542
+Bank Swift Code SBININBB250
+
+‘QUANTITY PRICE
+4.00 $7208
+6.00 01.45
+1100 $66.78
+3.00 $20.51
+3.00 $78.50
+
+SUB_TOTAL : 1200.79 EUR
+TAXVAT (5.44%): 65.29 EUR
+
+TOTAL : 1253.71 EUR
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

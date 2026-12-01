@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN YRBZR9386H | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           YRBZR9386H                                         Name                       Vivaan Rao
+
+  Date of birth                 15/08/1979                                         Mobile number              ******6522
+
+  E-mail address                a*****@example.in                                  Address                    Unit 5B, Tech Park Road, Noida, Uttar Pradesh 201301
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                      COUNT       AMOUNT                STATUS
+
+  1               TDS-192                                                            Nilgiri Cloudworks Private Limited            12          18,58,989.00    Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ92053Y)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                       4             61,541.00    Active
+                                        securities                                   (ZZZZ28548F)
+
+
+
+

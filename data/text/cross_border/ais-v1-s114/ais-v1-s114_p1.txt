@@ -1,0 +1,55 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              CCJZN7031J
+
+                Aadhaar Number                                              XXXX XXXX 5273
+
+                Name of Assessee                                            VARUN NAIR
+
+                Date of Birth                                               26/10/1969
+
+                Mobile Number                                               XXXXXX5033
+
+                E-mail Address                                              vXXXXXXX@example.in
+
+                Address                                                     No. 9, Temple Street, Noida, Uttar Pradesh - 201301
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     VARUNODAYA SOFTLABS PRIVATE LIMITED             12                11,92,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ06775W)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                     5,724.00
+                                                                                                    KAVERI CO-OPERATIVE BANK (ZZZZ07515C)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     KAVERI CO-OPERATIVE BANK                        2                     5,853.00
+
+            2           SFT-005                 Purchase of time deposits                           KAVERI CO-OPERATIVE BANK                        1                  4,47,000.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

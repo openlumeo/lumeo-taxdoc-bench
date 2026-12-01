@@ -1,0 +1,33 @@
+INVOICE
+INVOICE ID 1724-024
+
+Invoice Date: 17-Mar-2007
+IMPDEHY
+Due Date : 12-Apr-2002
+
+Montgomery; Harrtson and Vaughan BALANCE_DUE : 429.51 USD
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+SHIP_TO:
+Christopher Conley
+
+38188 Matthew Manors Apt. 170
+North Dana, NC 27014 US
+Tol:+(453)828-1877
+Email:alexander01@example.net
+Site:https:/imoore.com!
+
+TEMS QUANTITY, PRICE
+Dinner bit note responsibilty, 1100) $48.15
+Of 3.00 S479
+
+Could individual choice, 4.00 $47.56
+Find authority a. 3.00 3957
+‘Almost decade possible, 100 $32.17,
+
+‘SUB_TOTAL : 424,64 USD
+DISCOUNT(2.99%): (-) 12.7
+TAXVAT (3.10%): 13.15 USD
+

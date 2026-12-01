@@ -1,0 +1,39 @@
+                                                                   CORRECTED (if checked)
+ PAYER’S name, street address, city or town, state or province, country, ZIP      Payer’s RTN (optional)                                    
+ or foreign postal code, and telephone no.
+Bank of America                                                                                                                                                   Interest
+1 S Main
+City, VA 20105                                                                    1 Interest income                                            
+                                                                                                                                                                  Income
+                                                                                                                            For calendar year
+                                                                                 $ 5,555
+                                                                                  2 Early withdrawal penalty
+                                                                                                                                                                            
+ PAYER’S TIN                            RECIPIENT’S TIN                          $
+                                                                                                                                                                 For Recipient
+                                        900-45-6789                               3 Interest on U.S. Savings Bonds and Treasury obligations
+
+
+                                                                                 $
+ RECIPIENT’S name                                                                 4 Federal income tax withheld 5 Investment expenses                      This is important tax
+                                                                                                                                                              information and is
+Single Reallyold                                                                 $                                   $                                    being furnished to the
+                                                                                  6 Foreign tax paid                  7 Foreign country or U.S. territory         IRS. If you are
+ Street address (including apt. no.)                                             $                                                                              required to file a
+1 N Main                                                                          8 Tax-exempt interest               9 Specified private activity bond     return, a negligence
+                                                                                                                         interest                                penalty or other
+                                                                                                                                                                sanction may be
+ City or town, state or province, country, and ZIP or foreign postal code        $                                   $                                        imposed on you if
+City, VA 20105                                                                   10 Market discount                  11 Bond premium                               this income is
+                                                                                                                                                            taxable and the IRS
+                                                                                                                                                          determines that it has
+                                                                  FATCA filing $                                     $                                       not been reported.
+                                                                  requirement
+                                                                               12 Bond premium on Treasury obligations 13 Bond premium on tax-exempt bond
+                                                                                 $                                   $
+ Account number (see instructions)                                               14 Tax-exempt and tax credit        15 State 16 State identification no. 17 State tax withheld
+                                                                                    bond CUSIP no.
+                                                                                                                     VA         123456789                   $1
+                                                                                                                                                            $
+                                          (keep for your records)                                                        Department of the Treasury - Internal Revenue Service
+

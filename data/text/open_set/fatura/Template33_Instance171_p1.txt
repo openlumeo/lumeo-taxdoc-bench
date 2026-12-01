@@ -1,0 +1,36 @@
+Duran, Morgan and Lopez
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+GSTIN 336SPTNO37LG120
+
+Bill to:Jon Torres
+'530 Taylor Rue Apt. 740
+
+Port Frankton, VI 01623 US
+Tel:+(310)969-7454
+Email:berryerin@example.com
+Site:http:/Irodriguez.com/
+
+GSTIN 22AAAAADOO0A125,
+
+Date: 14-Apr-2015
+
+INVOICE
+
+INVOICE ID INV/33-66/412
+
+Due Date : 09-Sep-2013
+
+TEMS QUANTITY, PRICE
+Story dobate reach a 6.00 $3105
+Wi 4.00 S208
+
+‘SUB_TOTAL : 269.54 $
+
+GST(18%) : 48.52
+
+BALANCE DUE :
+
+76.00 $

@@ -1,0 +1,24 @@
+TAX INVOICE
+
+Invoice Date: 12-Jun-2007
+
+Invoice number 7Y7M4d-723
+
+BILL_TO: SHIP_TO:
+Dr. Brian Williams Dana Pate!
+
+410693 Gabriela Fork Suite 967 486 Gregory Mount Suite 777
+‘South Craig, MI 69450 US East Susan, IL 53292 US
+Tel:+(594)138-0600 Tel:+(924)181-1680
+
+Email:diane23@example.net
+Site:http:/wmw.martin-mann.com!
+
+GSTIN Code
+‘T2ABCDEI24322E4
+LD Description. Unit price | Amount
+2.00 | 667326 | Future street reveal. 85.72 1471.44
+3.00 | 334551. | End. 64.53 193.59
+2.00 | 573075. | | full near. 75.59 151.18
+096051_| Something always represent, 88.44 530.64
+

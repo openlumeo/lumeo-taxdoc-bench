@@ -1,0 +1,108 @@
+a Employee's social security number
+90-45-6789
+
+'b Employer identification number (EIN)
+
+12-3456789
+
+¢ Employer's name, address, and ZIP code
+
+Taxpayer Job
+22 S Broadway
+City, KS 67207
+
+d Control number
+
+@ Employee's first name and initial
+‘Spousetax
+
+101 S Main
+City, VA 20105
+
+Employee's address and ZIP code
+15 State Employer's state ID number
+[123456789
+
+Last name
+Adjalllines
+
+16 State wages, tips, etc.] 17 State income tax
+18,888
+
+Form W 2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+Safe, accurate,
+
+OMB No. 1545-0029 FAST! Use
+1 Wages, tips, other compensation
+
+18,888
+
+3 Social security wages
+
+18,888
+
+5 Medicare wages and tips
+
+18,888
+
+7 Social security tips
+
+Suff. | 11 Nonqualified plans
+
+oy
+13 smpoyes
+
+Rotroment
+an
+
+Threhparty
+sick
+
+LJ
+
+14 Other
+
+580
+
+edes
+
+18 Local wages, tips, etc.]19 Local income tax
+
+Visit the IRS website at
+www.irs.gov/efile.
+
+2 Federal income tax withheld
+188
+
+4 Social security tax withheld
+4,171
+
+6 Medicare tax withheld
+274
+
+8 Allocated tips
+
+10 Dependent care benefits
+
+12a See instructions for box 12
+1
+
+2b
+
+i2«
+
+g
+
+2d
+
+1
+é
+1
+
+20 Locality name|
+
+Department of the Treasury—Internal Revenue Service

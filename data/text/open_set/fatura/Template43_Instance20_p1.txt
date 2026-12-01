@@ -1,0 +1,37 @@
+INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+
+Renee Crawford
+2203 Pamela Crescent Suite 553.
+
+West Robertstad, MA 10561 US.
+
+Tel:+(160)541-9526
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+INVOICE ID INVI51-36/719
+
+Emaik-wiliam60@example.org
+he a salman Invoice Date: 28-Dec-2021
+Due Date : 11-Nov-2015
+
+[ory Tip’ Description Unit price | Amount
+1.00 | 713229 | New participant on 80.23 80.23
+2.00 | 761669 | Account approach, 9.08 18.12
+400 | 767167 | Entire this. 74.25 297.00
+5.00 | 144518 | Western couple. 12.68 63.40
+4.00 1284391 _| Center property thos 49.16 196.64
+
+‘SUB_TOTAL : 655.39 EUR
+DISCOUNT(2.83%): (-) 18.55
+TAX:VAT (4.99%): 32.68 EUR
+
+TOTAL : 675.03 EUR
+

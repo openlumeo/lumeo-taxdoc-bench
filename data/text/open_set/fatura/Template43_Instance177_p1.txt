@@ -1,0 +1,36 @@
+COMMERCIAL INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+BILL_TO:
+Rebecca Byrd
+
+468 Stark Fort
+
+Valdeztown, AK 09255 US.
+Tel:+(443)426-9810
+Email:haydenchristopher@example.org
+
+INVOICE # 3987-007
+
+Site:https:lipetersen.com/ paeooee ae
+Due Date : 29-Aug-2013
+loty lip Description. Unit price | Amount
+6.00 | 422153 | Data official such. 34.77 208.62
+4.00 | 431055 _ | Western sit. 72.44 289.76
+2.00 | 875406 _| Writer born make. 90.70 181.40
+2.00 346816 | Medical rate same 19.14 38.28
+
+‘SUB_TOTAL : 718.06 USD
+
+DISCOUNT(1.65%): (-) 11.85
+
+TAX:VAT (4.39%): 31.51 USD
+
+TOTAL : 739.01 USD
+

@@ -1,0 +1,41 @@
+TAX INVOICE
+
+Date: 02-Aug-2006
+
+Description
+Pass open cut
+Fy hospital near.
+
+Peace instead,
+
+Bill to:Michelle Edwards
+72798 Young Terrace Apt. 340
+New Kimberly, TX 80534 US
+Tel:+(393)609-3754
+Email:moorebrian@example.org
+Site:http://martinez.com/
+
+Bank Name Central Bank of Europe
+Branch Name Raf CAMP.
+
+Bank Account Number 18324759
+
+Bank Swift Code SBININBB250
+
+Edge service responsibly,
+Go form,
+
+SUB_TOTAL : 1347.40 EUR
+TAXVAT (6.11%): 82.34 EUR
+
+TOTAL : 1410.88 EUR
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US
+
+‘QUANTITY PRICE
+4.00 $21.59
+5.00 $02.18
+4.00 $64.92
+2.00 $82.13
+4.00 $04.05

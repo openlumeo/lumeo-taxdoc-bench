@@ -1,0 +1,29 @@
+Jensen Grouy COMMERCIAL INVOICE
+‘Address:496 Buck Rest Suite 598
+
+Jenningsburgh, UT 95460 US
+
+Invoice number 3Y6M 14-920
+
+Invoice Date: 17-Jun-1996
+Due Date : 16-Oct-2015,
+
+‘SHIP_TO:
+
+Benjamin Duran
+
+103030 Wallace Mission
+Loweberg, FL 98360 US
+Tol:+(735)968-7811
+Email:gbarnes@example.com
+Site:http:www.stewart.org!
+
+Description ‘QUANTITY PRICE
+Lay town, 4.00 $20.17
+‘Pm guess avaiable 3.00 [st5.24
+
+‘Terms & Conditions:
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,

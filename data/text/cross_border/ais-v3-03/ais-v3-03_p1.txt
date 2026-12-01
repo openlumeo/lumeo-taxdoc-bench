@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    VNPZS2548R                                 FY                                   2023-2024
+
+                        2       Name                              ARJUN SHARMA
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              BRAHMAPUTRA LOGISTICS PRIVATE LIMI   12          3135000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   NARMADA SAHAKARI BANK (ZZZZ41267Z)   4           61507.00
+
+                        6       SFT Information                   SFT-016                Interest income                            NARMADA SAHAKARI BANK                2           61679.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  NARMADA SAHAKARI BANK                1           441000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

@@ -1,0 +1,44 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Buyer :Jeff Jones.
+‘8065 Linda Roads Suite 747
+West Ryanview, AZ 32683 US
+Tel:+(008)405-6318
+Email:nfloyd@example.net
+Site:https://snyder.com!
+
+Description
+“This authori.
+Tree lft move.
+
+Lead,
+
+‘QUANTITY
+6.00
+5.00
+6.00
+
+TAX INVOICE
+
+Invoice number 3545-805
+Invoice Date: 24-Jul-1997
+
+PRICE
+$68.67
+$56.48
+Seat
+
+‘SUB_TOTAL : 732.68 $
+
+GST(7%) : 51.29
+
+TOTAL : 766.13 §

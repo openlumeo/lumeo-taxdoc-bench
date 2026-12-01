@@ -1,0 +1,89 @@
+                                                                               FORM NO. 16
+  [See rule 31(1)(a)]
+
+  PART A
+  Certificate under Section 203 of the Income-tax Act, 1961 for tax deducted at source on salary paid to an employee under section 192 or pension/interest
+  income of specified senior citizen under section 194P
+  Certificate No.                                    JGLWGLA                                  Last updated on                                         21-Jun-2025
+
+  Name and address of the                                                                     Name and address of the Employee/Specified
+  Employer/Specified Bank                                                                     senior citizen
+  Saptarishi Analytics Private Limited, 50,
+                                                                                              NISHA CHATTERJEE, House 11, 2nd Cross,
+  Industrial Area Phase 3, Noida, Uttar
+                                                                                              Noida, Uttar Pradesh - 201301
+  Pradesh - 201301
+  PAN of the Deductor                                TAN of the Deductor                      PAN of the Employee/Specified senior citizen            Employee Reference No.
+
+  BVBZS7841T                                         ZZZZ72883X                               GCEZC2562T                                              E91480
+
+  CIT (TDS)                                          Assessment Year                          Period with the Employer: From                          To
+
+  The Commissioner of Income Tax (TDS),              2025-26                                  01-Apr-2024                                             31-Mar-2025
+  Noida
+
+  Summary of amount paid/credited and tax deducted at source thereon in respect of the employee
+  Quarter(s)             Receipt Numbers of original quarterly statements            Amount paid/credited               Amount of tax deducted (Rs.) Amount of tax deposited /
+                         of TDS under sub-section (3) of section 200                                                                                 remitted (Rs.)
+  Q1                     CUJDANHK                                                                     7,43,520.00                           65,034.00                           65,034.00
+
+  Q2                     YLSJKKAV                                                                     7,74,500.00                           73,903.00                           73,903.00
+
+  Q3                     VSMBBPSR                                                                     7,74,500.00                           76,859.00                           76,859.00
+
+  Q4                     VYLBEJWX                                                                     8,05,480.00                           79,815.00                           79,815.00
+
+  Total (Rs.)                                                                                        30,98,000.00                         2,95,611.00                         2,95,611.00
+
+
+  I. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH BOOK
+  ADJUSTMENT
+  (The deductor to provide payment wise details of tax deducted and deposited with respect to the deductee)
+
+  Sl. No.           Tax Deposited in respect of        Receipt Numbers of Form           DDO serial number in               Date of transfer voucher           Status of matching with
+                    the deductee (Rs.)                 No. 24G                           Form no. 24G                       (dd/mm/yyyy)                       Form no. 24G
+  Total (Rs.)
+
+
+  II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN
+  Sl. No.           Tax Deposited in respect of                                  Date on which Tax
+                                                       BSR Code of the Bank Branch                                          Challan Serial Number              Status of matching with
+                    the deductee (Rs.)                                           deposited (dd/mm/yyyy)                                                        OLTAS
+  1                                    65,034.00       8542131                           07/04/2024                         65105                              F
+
+  2                                    73,903.00       5622022                           07/07/2024                         71574                              F
+
+  3                                    76,859.00       9852091                           07/10/2024                         14798                              F
+
+  4                                    79,815.00       3719927                           07/01/2025                         43650                              F
+
+  Total (Rs.)                        2,95,611.00
+
+
+  Verification
+  I, Nisha Reddy, son/daughter of ______, working in the capacity of Director (HR) do hereby certify that a sum of Rs. 2,95,611.00 has been deducted and a
+  sum of Rs. 2,95,611.00 has been deposited to the credit of the Central Government. I further certify that the information given above is true, complete and
+  correct and is based on the books of account, documents, TDS statements, TDS deposited and other available records.
+
+                                   Place                                                         Noida
+
+                                   Date                                                          15-Jun-2025
+
+                                   Designation: Director (HR)                                    Full Name:
+
+  Notes: 1. Part B (Annexure) of the certificate in Form No.16 shall be issued by the employer. 2. If an assessee is employed under one employer during the year, Part 'A' of the
+  certificate in Form No.16 issued for the quarter ending on 31st March of the financial year shall contain the details of tax deducted and deposited for all the quarters of the financial
+  year.
+      Legend         Description               Definition
+
+      U              Unmatched                 Deductors have not deposited taxes or have furnished incorrect particulars of tax payment.
+
+      P              Provisional               Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.
+
+      F              Final                     Payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the
+                                               statement.
+      O              Overbooked                Payment details matched but the amount is over claimed in the statement.
+
+
+
+

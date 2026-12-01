@@ -1,0 +1,23 @@
+TAX INVOICE
+Invoice Date: 18-Aug-2009 Bill to:Ricardo May
+430 Cooper Plains Apt. 015
+Bowmanstad, MP 09303 US
+Tol:#(730)274.2373
+Email:montgomerydavid@example.com
+Site:https://www.olson.com/
+Bank Name _ State Bank of USA
+Branch Name Raf CAMP
+Bank Account Number 14863043
+Bank Swift Code SBININBB250
+Description ‘Quant PRIGE
+Staff btore charge 200 S773
+Get need 400 $19.98
+‘Some usualy 300 $13.22
+
+SUB_TOTAL : 364.32 $
+TAXVAT (4.18%): 15.21 $
+
+TOTAL: 373.41 §
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

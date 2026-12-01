@@ -1,0 +1,30 @@
+[
+  {
+    "file": "ca_540_2025.pdf",
+    "url": "https://www.ftb.ca.gov/forms/2025/2025-540.pdf",
+    "downloaded_utc": "2026-10-01T08:56:54Z",
+    "sha256": "3be81dcc5d2be3d303596f6fa528e8fdb7cda6644afac6ccf869fc5ebeb7bf1c",
+    "bytes": 235436
+  },
+  {
+    "file": "il_1040_2025.pdf",
+    "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040.pdf",
+    "downloaded_utc": "2026-10-01T08:56:57Z",
+    "sha256": "7af662f99b31f6aa0d00df5ae93c2a50c4c15e01a0c1dcf5f722fc0bde0799cd",
+    "bytes": 863769
+  },
+  {
+    "file": "ny_it201_2025.pdf",
+    "url": "https://www.tax.ny.gov/pdf/2025/inc/it201_2025_fill_in.pdf",
+    "downloaded_utc": "2026-10-01T08:57:01Z",
+    "sha256": "cfe63039ffa4374f5fff67b7d2b37c5bdb802211fac55c69386e8f15c20d3e08",
+    "bytes": 723740
+  },
+  {
+    "file": "va_760_2025.pdf",
+    "url": "https://www.tax.virginia.gov/sites/default/files/taxforms/individual-income-tax/2025/760-2025.pdf",
+    "downloaded_utc": "2026-10-01T08:57:41Z",
+    "sha256": "bb271a15f9ad173ed900bb23dc7d154c0cb2056bdd05957fb25e5faedbc27575",
+    "bytes": 2146839
+  }
+]

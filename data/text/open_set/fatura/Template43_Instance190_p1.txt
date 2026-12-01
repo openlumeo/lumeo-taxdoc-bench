@@ -1,0 +1,42 @@
+TAX INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+
+Ashiey Williamson
+56702 Huber Forest
+
+North Teresaburgh, MS 43170 US
+
+Tel:+(060)794-2364
+
+Email:stephaniepieres
+Site:http:/hoffman-moreno.biz!
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+sxample.org
+
+Invoice number INV/71-46/799
+
+Invoice Date: 11-Nov-2006
+
+Due Date : 14-Feb-1995
+
+Lory lip Description. Unit price | Amount
+4.00 |641097 | Above think. 99.35 397.40
+2.00 | 904583 _| That despite. 2.63 5.26
+3.00 | 985443 _| Cultural hot though. 28.53 85.59
+2.00 | 827828 | Put. 77.1 154.22
+4.00 1841348 _| Young. 1.16 1.16
+
+‘SUB_TOTAL : 693.63 $
+DISCOUNT(2.33%): (-) 16.16
+TAX:VAT (3.51%): 24.35 $
+
+TOTAL : 705.49 §
+

@@ -1,0 +1,26 @@
+INVOICE
+
+Address:744 Hernandez Hollow Apt. 459 Date: 24-Jan-1995
+Rossville, UT 53295 US INVOICE ID SY8M9¢-798
+
+Due Date : 01-Nov-2018
+
+Buyer :Frank Willis
+670 Velez Motorway
+
+Jamesport, SC 91492 US
+Tel:+(370)841-6942
+Email:warrenjeffrey@example.org
+Site:http://newton.com/
+
+Qty Description | Unit Price Amount
+6.00 Friend sister total. 6.26 37.56
+6.00 __ Marriage remain. 2.45, 0
+
+6.00 Bit billion ten. 98.16 588.96
+
+‘SUB_TOTAL : 641.22 $
+
+DISCOUNT(3.9%): (-) 25.01
+
+Email:stephenfoster@example.net

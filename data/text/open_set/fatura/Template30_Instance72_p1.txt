@@ -1,0 +1,30 @@
+TAX INVOICE
+
+INVOICE 1D 2y2M4d-238
+Invoice Date: 24-Jul-2008
+
+scription
+4.00 Page town simply.
+6.00 Prepare pressure friend.
+
+Total in words: three hundred and se
+nity-six point zero two
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intorest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+SHIP_TO:
+Melissa Sloan
+
+35523 Glenn Ville
+
+Hollyside, MA 94714 US
+Tel:+(681)004-0555
+Email:mistycolon@example.
+Site:https:/iwww.davis.com!
+
+‘SUB_TOTAL : 369.28 $
+
+org
+

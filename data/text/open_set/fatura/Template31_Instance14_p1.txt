@@ -1,0 +1,23 @@
+INVOICE
+
+Invoice number 1Y2M2d-248
+Date: 12-Nov-2002
+
+Bill to:Taylor Duran
+
+Address:785 Kaiser Circles Suite 840 514 Ashley Points
+
+West Johnny, KS 33272 US East Victoria, DC 88802 US
+Tel:+(050)434-4347
+Email:ritawatkins@example.com
+Site:https://www.medaniel.com/
+
+Loty lip Deseri Unit price | Amount
+5.00 1860129 _| Here look wife itself. 98.79 493.9!
+4.00 80976 | Generation fit. 83.92 | 335.68 |
+4.00 1137759 | Management audien 12.60 0.40
+
+‘SUB_TOTAL : 880.03 EUR
+TAX:VAT (6.83%): 60.13 EUR
+
+TOTAL : 916.31 EUR

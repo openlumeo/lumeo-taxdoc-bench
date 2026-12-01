@@ -1,0 +1,30 @@
+INVOICE
+INVOICE ID 6767-671
+
+Date: 23-Apr-2010
+IMPDEHY
+Due Date : 10-Jan-1994
+
+Montgomery; Harrtson and Vaughan BALANCE_DUE : 517.39 EUR
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+SHIP_TO:
+Dean Zamora
+51077 Guerrero Fer
+West Vincent, GU
+Tel:+(069)597-1209
+Email:mevans@example.org
+Site:https:/iwww.pierce-hale.biz!
+
+TEMS QUANTITY, PRICE
+Exactly paper. 2.00 S27.15
+‘Song activity down, 5.00 $49.40
+Tonight board 5.00 $2065
+Let bank choice, 4.00 $2431
+
+‘SUB_TOTAL : 501.79 EUR
+DISCOUNT(3.43%): (-) 17.24
+TAX:VAT (4.52%): 22.68 EUR
+

@@ -1,0 +1,53 @@
+                                       a Employee’s social security number                                   Safe, accurate,                                       Visit the IRS website at
+                                       900-45-6789                                                           FAST! Use                                             www.irs.gov/efile.
+
+ b Employer identification number (EIN)                                                             1 Wages, tips, other compensation                  2 Federal income tax withheld
+12-3456789                                                                                      18,001                                             1,200
+ c Employer’s name, address, and ZIP code                                                           3 Social security wages                            4 Social security tax withheld
+Test Employer                                                                                   18,001                                             1,116
+100 Main St
+Albany, NY 12207                                                                                    5 Medicare wages and tips                          6 Medicare tax withheld
+                                                                                                18,001                                             261
+                                                                                                    7 Social security tips                             8 Allocated tips
+                                                                                                0                                                  0
+ d Control number                                                                                   9                                              10 Dependent care benefits
+                                                                                                                                                   0
+ e Employee’s first name and initial         Last name                                  Suff.   11 Nonqualified plans                              12a See instructions for box 12
+                                                                                                                                                   C
+                                                                                                                                                   o
+Income                                       Over                                               0                                                  d
+                                                                                                                                                   e
+
+                                                                                                13      Statutory   Retirement   Third-party       12b
+101 Boundary Test Lane                                                                                  employee    plan         sick pay          C
+                                                                                                                                                   o
+Albany, NY 12207                                                                                                                                   d
+                                                                                                                                                   e
+
+                                                                                                14 Other                                           12c
+                                                                                                                                                   C
+                                                                                                                                                   o
+                                                                                                                                                   d
+                                                                                                                                                   e
+
+                                                                                                                                                   12d
+                                                                                                                                                   C
+                                                                                                                                                   o
+                                                                                                                                                   d
+                                                                                                                                                   e
+
+ f Employee’s address and ZIP code
+15 State    Employer’s state ID number               16 State wages, tips, etc. 17 State income tax          18 Local wages, tips, etc. 19 Local income tax                 20 Locality name
+NY         123456789                                 18,001                    900                           0                                 0
+
+
+
+
+           Wage and Tax Statement
+      —To Be Filed With Employee’s FEDERAL Tax Return.
+                                                                                 2025                                       Department of the Treasury—Internal Revenue Service
+
+
+
+This information is being furnished to the Internal Revenue Service.
+

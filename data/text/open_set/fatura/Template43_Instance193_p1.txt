@@ -1,0 +1,34 @@
+COMMERCIAL INVOICE A\
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+BILL_TO:
+Danielle Jordan
+7305 Waters Brook
+Katelynfort, WV 45701 US INVOICE ID 0858-930
+Tel:+(502)546-0196
+
+Email:bryan82@example.com
+Site:http://powell.com!
+
+Invoice Date: 13-Dec-1997
+
+Due Dat
+
+2 16-May-1993
+
+Loty lip Deser Unit price | Amount
+1.00 [614166 | Six much 28.75 28.75
+2.00 | 808028 | Voice raise. 41.67 83.34
+
+13.00 _1 200329 _| Practice most. 5.86. 17.58
+
+‘SUB_TOTAL : 129.67 EUR
+DISCOUNT(4.06%): (-) 5.26
+TAX:VAT (6.14%): 7.97 EUR
+
+TOTAL : 136.08 EUR

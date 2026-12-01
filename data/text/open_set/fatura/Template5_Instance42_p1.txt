@@ -1,0 +1,33 @@
+Date: 14-Oct-2012
+Invoice number INV/87-72/822
+PO Number 26
+
+Bill to-Thomas Adams
+421 Robert Valley Apt. 173
+‘Saratown, MS 84994 US
+Tel:+(961)424-2086
+Email:gbuchanan@example.org
+Site:https://lopez.com/
+
+ty 10 Description Unitprice | Amount
+2.00 285706 | Other professor commercial 55.15 110330
+4.00 483945 | Check across likly help. 2ta7, 2488
+
+5.00 709898 | Deal od 9568 478.40
+5.00 274832__| Former 2223 115
+6.00 492703 | Faceiet 55.52 333.12
+
+‘SUB_TOTAL : 1117.65 EUR
+TAX:VAT (5.55%): 62.06 EUR
+BALANCE DUE : 1166.19 EUR
+
+Total in words: one thousand, one hundred a-
+rd sixty-six point one nine
+
+Note:Total payment due in 14 days.
+
+Address:233 Foster Gardens
+Johnburgh, ID 41900 US
+
+Bailey Group
+Email:paul73@example.com

@@ -1,0 +1,43 @@
+TAX INVOICE
+
+Patel-Reid
+
+Address:223 Kristen Mission Suite 986
+Hernandezport, DE 40016 US
+
+Email:rivassarah@example.org
+
+Bill to:Craig Smith
+37690 Nicole Well
+
+West Joe, NE 90975 US
+Tel:+(026)323-8415
+Email:william76@example.com
+Site:http:/ljohnson-moore.info!
+
+# ID Item name
+
+638351 Common performance.
+
+iS
+
+182812 Peace water.
+
+e
+
+448270 Finally some.
+
+INVOICE ID 0656-228
+
+Note: All payments to be made in cash.
+Contact us for queries on these quotations.
+
+Invoice Date: 28-Nov-2007
+
+Quantity Unit price Amount
+
+4.00 $45.08 $180.32
+2.00 $52.81 $105.62
+6.00 $24.25 $145.50
+
+‘SUB_TOTAL : 431.44 EUR

@@ -1,0 +1,92 @@
+[
+ {
+  "publisher": "Income Tax Department India (TRACES)",
+  "doc": "E-Tutorial: Form 26AS",
+  "url": "https://traces61contents.tdscpc.gov.in/docs/E-Tutorial%20Form%2026AS-Annual%20Tax%20Statement.pdf",
+  "reason": "portal screenshots only; no sample statement page (checked by OCR of pages 20, 28, 33)"
+ },
+ {
+  "publisher": "BNY Pershing",
+  "doc": "2025 Sample Tax and Year-End Statement; 2025 Tax Guide",
+  "url": "https://www.bny.com/assets/pershing/documents/pdfs/2025-sample-tax-and-year-end-statement.pdf",
+  "reason": "terms forbid copying or reproduction without written permission",
+  "terms_url": "https://www.bny.com/corporate/global/en/terms-of-use.html"
+ },
+ {
+  "publisher": "Merrill (Bank of America)",
+  "doc": "tax reporting statement guides (3)",
+  "url": "https://olui2.fs.ml.com/publish/content/application/pdf/GWMOL/GuideToYourTaxReportingStatement.pdf",
+  "reason": "terms limit use to personal use",
+  "terms_url": "https://www.ml.com/legal.html"
+ },
+ {
+  "publisher": "J.P. Morgan",
+  "doc": "2008 Tax Guide",
+  "url": "https://www.jpmorgan.com/content/dam/jpm/global/disclosures/us/guide2008.pdf",
+  "reason": "terms forbid duplication or redistribution",
+  "terms_url": "https://www.jpmorgan.com/terms-of-use"
+ },
+ {
+  "publisher": "UBS",
+  "doc": "2025 Consolidated 1099 guide",
+  "url": "https://www.ubs.com/content/dam/static/wmamericas/irs-form-1099.pdf",
+  "reason": "terms forbid use other than personal viewing",
+  "terms_url": "https://www.ubs.com/global/en/legal.html"
+ },
+ {
+  "publisher": "Charles Schwab (copies on tuttlewealth.com, sallc.com, cotaxaide.org, cascadeinvestors.com)",
+  "doc": "Schwab tax form guides",
+  "url": "https://www.schwab.com/legal/terms",
+  "reason": "Schwab terms: noncommercial, personal use"
+ },
+ {
+  "publisher": "Robinhood",
+  "doc": "consolidated 1099 example images",
+  "url": "https://images.ctfassets.net/fomw95h5b4ty/1MB5Hho6K1obQDCUAGJnFI/ea2f8d2a825bf02e0e7775becb519027/2025-rhm-1099-example.png",
+  "reason": "terms: personal non-commercial use"
+ },
+ {
+  "publisher": "Fidelity",
+  "doc": "1099-SA sample; annotated 1099-INT",
+  "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/form-1099-SA_HSA.pdf",
+  "reason": "terms: personal, non-commercial purposes only",
+  "terms_url": "https://www.fidelity.com/terms-of-use"
+ },
+ {
+  "publisher": "Edward Jones",
+  "doc": "2025 Consolidated 1099 guide",
+  "url": "https://www.edwardjones.com/sites/default/files/dam/86qsspezpd/opr-1285u-a.pdf",
+  "reason": "terms: personal or internal use only"
+ },
+ {
+  "publisher": "Janney Montgomery Scott",
+  "doc": "Understanding your Consolidated 1099",
+  "url": "https://www.janney.com/docs/default-source/client-resources-disclosures/tax-information-forms/wm_tax_understanding-your-form-1099-consolidated-tax-statement.pdf",
+  "reason": "terms: personal non-commercial use only"
+ },
+ {
+  "publisher": "Interactive Brokers",
+  "doc": "Consolidated 1099 webinar slides",
+  "url": "https://www.interactivebrokers.com/webinars/WB_2217_Understanding_US_Tax_Consolidated_1099.pdf",
+  "reason": "terms: personal non-commercial use"
+ },
+ {
+  "publisher": "ADP",
+  "doc": "RUN Sample W-2",
+  "url": "https://support.adp.com/adp_payroll/content/hybrid/PDF/W2_Interactive.pdf",
+  "reason": "terms forbid copying or distribution for commercial or public purposes",
+  "terms_url": "https://www.adp.com/legal.aspx"
+ },
+ {
+  "publisher": "E*TRADE from Morgan Stanley",
+  "doc": "2025 stock plan tax guide",
+  "url": "https://content.etrade.com/etrade/mssb/pdf/customer/msawtaxguide.pdf",
+  "reason": "no terms found for the document; parent-company terms not checked; skipped conservatively"
+ },
+ {
+  "publisher": "Raymond James; Morgan Stanley (graystone)",
+  "doc": "composite 1099 guides",
+  "url": "https://www.raymondjames.com/-/media/rj/dotcom/files/client-resources/tax-reporting/cost_basiscomposite_brochure.pdf",
+  "reason": "URL blocked (403/timeout); not verified"
+ }
+]

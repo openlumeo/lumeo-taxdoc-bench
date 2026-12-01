@@ -1,0 +1,25 @@
+Invoice number 8Y4M7d-545
+
+SHIP_TO:
+Alexander Hawkins
+
+668 Jade Mountains
+‘Mecormickhaven, TX 17707 US
+Tol:+(449)847-2436
+Email:austin28@example.com
+Site:http:fjoyce.biz!
+
+Descon unwriry
+[hay rat 100
+Ofojiom ts 3.00
+Ropu boos ipa 500 1
+600
+300
+DIscoUNT(s.22%)
+
+TAX:VAT (6.24%): 60.94 EUR
+
+TOTAL : 997.46 EUR
+‘Thank you for your business!
+
+Email:scottoconnor@example.org

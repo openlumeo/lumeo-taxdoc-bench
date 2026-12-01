@@ -1,0 +1,35 @@
+INVOICE
+
+Buyer :Christopher Rubio
+955 Donna Trail Suite 259
+
+Lake Robertport, UT 78428 US
+Tel:+(857)152-3054
+Email:pennyross@example.org
+Site:http://www.lewis-berry.com/
+
+Berg, Ward and Wright
+
+Address:5776 Whitney Meadow
+West Adriennebury, ID 40049 US
+
+Due Date : 02-Mar-1995,
+GSTIN O4AROPO98743125, GSTINO4ARCPD98743125,
+
+Date: 31-Jul-2018,
+
+Invoice number INV55161341
+
+Description ‘QUANTITY PRICE
+‘Message fal 6.00 $36.98
+‘Hundred institution, 2.00 $89.67
+| Perhaps ten cary. 400 $08.89.
+
+‘SUB_TOTAL : 796.78 EUR
+
+TAX:VAT (4.80%): 38.22 EUR
+
+TOTAL : 824.00 EUR
+
+Total in words: eight hundred -
+and twenty-four

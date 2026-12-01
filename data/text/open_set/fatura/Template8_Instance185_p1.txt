@@ -1,0 +1,49 @@
+Graham, Carrillo and Stark
+
+110 Lee Haven
+le, IN 23979 US www.GrahamCarrilloandStark.com
+Email:ghodges@example.org
+
+GSTIN : 24HDE7487RESRTS
+
+INVOICE # INV10051717 Invoice Date: 05-Apr-2002
+Bill to:Cindy Williams
+384 Brianna Lock Suite 483,
+Patricialand, NC 40739 US
+Tel:+(229)187-0326
+Email:pduncan@example.com
+Site:https:/Imurphy.com!
+
+Due Date : 05-Nov-2003
+
+SHIP_TO:
+Curtis Wright
+
+8229 Rowe Crossing
+
+New Sandra, NC 47516 US
+Tel:s(877)359-8124
+Emai:eric90@example.com
+Site:htp:/inlson.net!
+
+TEMS (QUANTITY, PRICE:
+Deal piece 100) sor77
+‘Spend hard 100) $71.00
+
+‘SUB_TOTAL : 168.77 USD
+
+TOTAL : 167.51 USD
+
+Total in words: one hundred and sixty-
+-seven point five one
+
+BankName Central Bank of USA
+Branch Name Raf CAMP
+
+Bank Account Number 13137450
+Bank Swift Code — SBININBB250
+
+Terms & Conditions.
+1. Please send payment within 8 days of receiving this invoice.
+Thore willbe a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in Your payment notes,

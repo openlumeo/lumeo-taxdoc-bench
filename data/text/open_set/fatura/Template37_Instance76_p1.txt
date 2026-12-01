@@ -1,0 +1,30 @@
+COMMERCIAL INVOICE
+
+| aa.
+ay,
+Invoice Date: 17-Jul-1996
+Address:05866 Velazquez Mount PO Number 19
+
+North Diane, NJ 20651 US
+Due Date : 12-Jun-2020
+
+Bill o:Carl Jacobs
+7096 Michael Highway
+
+Port Kylebury, OK 19018 US
+Tel:+(941)995-3710
+Email:emarquez@example.net
+Site:https:/iwww.solis.org/
+
+TEMS QUANTITY, PRICE
+Fight sense forward husband 4.00 $33.36
+‘Alter bank use 2.00 S1201
+
+She who. 6.00 $40.76
+
+‘Speak pie, 5.00 $34.66
+
+‘SUB_TOTAL : 575.44 EUR
+TAX:VAT (3.61%): 20.79 EUR
+
+AMOUNT_DUE : 584.89 EUR

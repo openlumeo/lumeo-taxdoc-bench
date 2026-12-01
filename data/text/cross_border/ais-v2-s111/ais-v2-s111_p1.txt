@@ -1,0 +1,58 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          VARUN PILLAI | PAN OPAZP2910I | Aadhaar XXXX XXXX 9347
+
+          TDS-192 Salary received (Section 192)
+          Information source: BRAHMAPUTRA LOGISTICS PRIVATE LIMITED (ZZZZ47007A)                  Reported on: 26/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           03/07/2023                                     3,56,750.00            35,675.00         35,675.00   Active        3,56,750.00          3,56,750.00     -
+
+2           Q2           09/10/2023                                     3,56,750.00            35,675.00         35,675.00   Active        3,56,750.00          3,56,750.00     -
+
+3           Q3           14/01/2023                                     3,56,750.00            35,675.00         35,675.00   Active        3,56,750.00          3,56,750.00     -
+
+4           Q4           19/04/2024                                     3,56,750.00            35,675.00         35,675.00   Active        3,56,750.00          3,56,750.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: KAVERI CO-OPERATIVE BANK (ZZZZ60037A)              Reported on: 25/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           24/07/2023                                        8,790.00              879.00             879.00   Active           8,790.00            8,790.00      -
+
+2           Q2           02/10/2023                                        8,790.00              879.00             879.00   Active           8,790.00            8,790.00      -
+
+3           Q3           22/01/2023                                        8,790.00              879.00             879.00   Active           8,790.00            8,790.00      -
+
+4           Q4           02/04/2024                                        8,790.00              879.00             879.00   Active           8,790.00            8,790.00      -
+
+
+          SFT-016 Interest income
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 15/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           03/07/2023                                       17,916.00                 0.00              0.00   Active          17,916.00           17,916.00      -
+
+2           Q2           23/10/2023                                       17,916.00                 0.00              0.00   Active          17,916.00           17,916.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 23/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           24/07/2023                                     2,55,000.00                 0.00              0.00   Active        2,55,000.00          2,55,000.00     -
+
+
+          SFT-015 Dividend income
+          Information source: REGISTRAR AND TRANSFER AGENT              Reported on: 11/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           05/07/2023                                       11,683.00                 0.00              0.00   Active          11,683.00           11,683.00      -
+
+2           Q2           15/10/2023                                       11,683.00                 0.00              0.00   Active          11,683.00           11,683.00      -
+
+3           Q3           25/01/2023                                       11,683.00                 0.00              0.00   Active          11,683.00           11,683.00      -
+
+
+
+

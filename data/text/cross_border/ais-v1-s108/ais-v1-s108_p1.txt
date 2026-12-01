@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              TASZD2133K
+
+                Aadhaar Number                                              XXXX XXXX 3664
+
+                Name of Assessee                                            SNEHA DESAI
+
+                Date of Birth                                               27/08/1986
+
+                Mobile Number                                               XXXXXX7382
+
+                E-mail Address                                              sXXXXXXX@example.in
+
+                Address                                                     Unit 5B, Tech Park Road, Noida, Uttar Pradesh - 201301
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     SAHYADRI MEDISYS PRIVATE LIMITED                12                9,56,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ41536H)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                  60,016.00
+                                                                                                    NARMADA SAHAKARI BANK (ZZZZ27399E)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     NARMADA SAHAKARI BANK                           2                  60,587.00
+
+            2           SFT-005                 Purchase of time deposits                           NARMADA SAHAKARI BANK                           1                 5,58,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                  17,654.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT   CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

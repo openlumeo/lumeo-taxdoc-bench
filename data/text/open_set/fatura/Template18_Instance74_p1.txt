@@ -1,0 +1,32 @@
+IMPDEHY
+
+Montgomery, Harrison and Vaughan
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+TAX INVOICE
+
+INVOICE # INV90972599,
+Date: 19-Nov-2014
+
+Due Date : 22-Sep-2010
+AMOUNT_DUE : 674.92 $
+
+Richard Gross
+'573 Wheeler Roads Apt. 258
+Ethanfurt, KS 52001 US
+Tel:+(241)110-4615
+Email:smithdeborah@example.org
+
+TEMS QUANTITY, PRICE
+‘Summer piece often 6.00 $54.89
+‘Least poitical success, 5.00 $892
+Martage political oficial major. 3.00 $2565
+Smile newspaper, 4.00 $53.66
+
+‘SUB_TOTAL : 665.61 $
+
+DISCOUNT(2.64%): (-) 17.57
+TAXVAT (4.24%): 28.21 $
+

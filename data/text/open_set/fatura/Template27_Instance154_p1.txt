@@ -1,0 +1,33 @@
+BILL_TO:
+Chase Cline
+
+203 Malone Road Suite 089
+West Stephen, SD 53647 US
+Tel:+(922)646-9614
+
+Em:
+
+jasquez@example.net
+
+Site:https:/iwww jacobs.com!
+
+INVOICE
+
+Date: 20-May-2019
+
+INVOICE # 3163-208
+
+SHIP_TO:
+Joss
+
+799 Heather Mission
+Grogoryfort, MH 25865 US
+Tel:+(597)556-4972
+
+GSTIN Code
+‘T2ABCDEI24322E4
+
+LD Description. Unit price | Amount
+5.00 | 109046 | Probably particular save. 5.90 29.50
+6.00 | 054611 | Put above. 47.81 286.86
+

@@ -1,0 +1,48 @@
+‘Stein-Fernandez BILL_To:
+
+Wanda Perez
+441 Donna Prairie
+NY 55056 US
+
+‘Address:0344 Jonathan Club
+Port Patriciashire, PW 72063 US
+
+COMMERCIAL INVOICE
+
+Invoice Date: 09-Dec-2007
+Due Date : 31-Jul-1996
+
+Email:andersonjason@example.com
+Site:http:wmw.smith.com!
+
+Item Price
+Run east ago. 50.87
+Later carry 70.09
+Spring along hit 22.44
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+‘Thank you for your business!
+
+Bank Name Central Bank of England
+Branch Name Raf CAMP.
+
+Bank Account Number 15385026
+
+Bank Swift Code SBININBB250
+
+Quantity Amount
+6.00 305.22
+2.00 140.18
+4.00 89.76
+
+‘SUB_TOTAL : 535.16 USD
+DISCOUNT(4.49%): (-) 24.03,
+TAXVAT (6.13%): 32.78 USD
+TOTAL : 556.59 USD
+
+Total in words: five hundred and fift-
+y-six point five nine
+
+Email:houstonjoyce@example.net

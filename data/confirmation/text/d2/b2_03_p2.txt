@@ -1,0 +1,17 @@
+     Pocketfold Invest Consolidated Form 1099 2025
+
+
+  Form 1099-B Proceeds From Broker Transactions (2025)
+  OMB No. 1545-0715
+
+        Term                               Covered                   Proceeds                        Cost basis               Gain or loss
+
+        Short-term                         Yes                                            8,145.80                 4,093.68                  4,052.12
+
+        Short-term                         No                                            16,131.02                16,508.86                   -377.84
+
+        Long-term                          Yes                                            7,990.59                16,968.78                  -8,978.19
+
+
+
+

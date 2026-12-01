@@ -1,0 +1,35 @@
+Duran, Morgan and Lopez
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+GSTIN 336SPTNO37LG120
+
+Buyer :Jason Sanchez
+52363 Lambert Vista
+Wrightville, FM 95428 US
+Tel:+(849)991-3331
+Email:mary13@example.net
+Site:http:/iwallace.com/
+
+GSTIN 22AAAAADOO0A125,
+
+Invoice Date: 14-May-2007
+
+TAX INVOICE
+
+Invoice number 0642-876
+
+Due Date : 12-May-1999
+
+TEMS QUANTITY PRICE
+Manager her 6.00 S751
+Indicate future college, 100) $78.60
+“Available mother tend, 100) $1658
+Weight alone, 6.00 $56.58
+
+‘SUB_TOTAL : 539.68 EUR
+
+GST(18%) : 97.14
+
+BALANCE DUE : 559.67 EUR

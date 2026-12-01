@@ -1,0 +1,85 @@
+"a Employee's social security number
+90-45-6789
+b Employer identification number (EIN)
+12-3456789
+© Employer's name, address, and ZIP code
+The Big Apple
+
+100 E 23rd Street
+New York, NY 10023
+
+‘d Control number
+
+e Employee's first name and initial Last name
+
+New York
+
+1234 Apple Ln
+Ithaca, NY 14850
+
+1 Employee's address and ZIP code
+75 State Employer's state ID number
+
+13,522
+
+Form W 2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+76 State wages, tips, etc. 17 State income tax
+
+Safe, accurate,
+
+OMB No. 1545-0029 FAST! Use
+
+@- file
+
+7 Wages, tips, other compensation
+
+13,522
+
+3 Social security wages
+
+13,522
+
+& Medicare wages and tips
+
+13,522
+7 Social security tips
+
+9
+
+Suff.| 11. Nonqualified plans
+73 Sauer 7 Tee
+14 Other
+
+Visit the IRS website at
+www.irs.gov/efile.
+2. Federal income tax withheld
+654
+Social security tax withheld
+838
+6 Medicare tax withheld
+196
+® Allocated tips
+
+40 Dependent care benefits
+
+12a See instructions for box 12
+
+300 16,350
+
+12>
+
+3 AA 1,000
+
+We
+
+12d
+
+isor [150
+20 Locality name
+Yonkers
+
+Department of the Treasury—Internal Revenue Service

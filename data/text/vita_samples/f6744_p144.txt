@@ -1,0 +1,111 @@
+                                       a Employee’s social security number
+            22222                                                             OMB No. 1545-0029
+                                                 127-00-XXXX
+ b Employer identification number (EIN)                                                         1 Wages, tips, other compensation                2 Federal income tax withheld
+                                        40-600XXXX                                                                           $18,500.00                                  $1,850.00
+ c Employer’s name, address, and ZIP code                                                       3 Social security wages                          4 Social security tax withheld
+
+ DFAS                                                                                                                        $35,000.00                                  $2,170.00
+ PO BOX 9999                                                                                    5 Medicare wages and tips                        6 Medicare tax withheld
+ IOWA CITY, IA 52240                                                                                                         $35,000.00                                    $507.50
+                                                                                                7 Social security tips                           8 Allocated tips
+
+
+ d Control number                                                                               9                                            10 Dependent care benefits
+
+
+ e Employee’s first name and initial        Last name                                 Suff.    11 Nonqualified plans                         12a
+                                                                                                                                             C
+                                                                                                                                             o
+ LANE                                       BEST                                                                                             d
+                                                                                                                                             e      Q                  $16,500.00
+                                                                                               13   Statutory   Retirement     Third-party   12b
+ 541 GARDEN ROAD                                                                                    employee    plan           sick pay      C
+                                                                                                                                             o
+ YOUR CITY, YOUR STATE, YOUR ZIP
+                                                                                                                                             d
+                                                                                                                                             e
+
+                                                                                               14 Other                                      12c
+                                                                                                                                             C
+                                                                                                                                             o
+                                                                                                                                             d
+                                                                                                                                             e
+
+                                                                                                                                             12d
+                                                                                                                                             C
+                                                                                                                                             o
+                                                                                                                                             d
+                                                                                                                                             e
+
+ f Employee’s address and ZIP code
+15 State   Employer’s state ID number              16 State wages, tips, etc. 17 State income tax         18 Local wages, tips, etc. 19 Local income tax              20 Locality name
+  YS                 34-800XXXX                                $18,500.00                     $925.00
+
+
+
+
+Form   W-2 Wage and Tax Statement
+Copy 1—For State, City, or Local Tax Department
+                                                                               2025                                     Department of the Treasury—Internal Revenue Service
+
+
+
+
+                                       a Employee’s social security number
+            22222                                                             OMB No. 1545-0029
+                                                 128-00-XXXX
+ b Employer identification number (EIN)                                                         1 Wages, tips, other compensation                2 Federal income tax withheld
+                                        34-600XXXX                                                                           $18,300.00                                 $1,830.00
+ c Employer’s name, address, and ZIP code                                                       3 Social security wages                          4 Social security tax withheld
+
+HELP4U CORP                                                                                                                  $18,300.00                                 $1,134.60
+2250 DELTA AVE                                                                                  5 Medicare wages and tips                        6 Medicare tax withheld
+YOUR CITY, YOUR STATE, YOUR ZIP                                                                                              $18,300.00                                    $265.35
+                                                                                                7 Social security tips                           8 Allocated tips
+
+
+ d Control number                                                                               9                                            10 Dependent care benefits
+
+
+ e Employee’s first name and initial        Last name                                 Suff.    11 Nonqualified plans                         12a
+                                                                                                                                             C
+                                                                                                                                             o
+LILY                                        BEST                                                                                             d
+                                                                                                                                             e
+
+                                                                                               13   Statutory   Retirement     Third-party   12b
+541 GARDEN ROAD                                                                                     employee    plan           sick pay      C
+                                                                                                                                             o
+YOUR CITY, YOUR STATE, YOUR ZIP
+                                                                                                                                             d
+                                                                                                                                             e
+
+                                                                                               14 Other                                      12c
+                                                                                                                                             C
+                                                                                                                                             o
+                                                                                                                                             d
+                                                                                                                                             e
+
+                                                                                                                                             12d
+                                                                                                                                             C
+                                                                                                                                             o
+                                                                                                                                             d
+                                                                                                                                             e
+
+ f Employee’s address and ZIP code
+15 State   Employer’s state ID number              16 State wages, tips, etc. 17 State income tax        18 Local wages, tips, etc. 19 Local income tax               20 Locality name
+  YS                 34-600XXXX                                $18,300.00                     $915.00
+
+
+
+
+Form   W-2 Wage and Tax Statement
+Copy 1—For State, City, or Local Tax Department
+                                                                               2025                                     Department of the Treasury—Internal Revenue Service
+
+
+
+
+                                                                                     139
+

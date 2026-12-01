@@ -1,0 +1,35 @@
+TAX INVOICE
+
+Kirk, Murphy and Daniels
+
+Invoice Date: 15-Feb-1993
+
+Invoice number 5592-173
+PO Number :22
+
+BILL_To:
+Jeffery Garcia
+
+2639 Moore Spurs Apt. 916
+North Jamesfurt, 1A 99008 US
+Tel:4(179)341-1688
+Email:yadams@example.com
+Site:https:l/austin.com!
+
+Due Date : 07-Sep-2022
+
+Qty lip Description. Unit price |_Amount
+[2.00 _|457513 _| Health animal. 68.0: 136.04
+[6.00 | 055312 _| Growth act. 10.78 64.68
+13.00 _| 191920 __| Nor writer career. 14.94 44.8;
+
+4.00 _|479439 | Score situation 7.90 20
+
+TAX:VAT (5.04%): 16.30 EUR
+
+Note:
+
+This order is shipped through blue dart courier TOTAL : 328.58 EUR
+
+Total in words: three hundred and twent-
+

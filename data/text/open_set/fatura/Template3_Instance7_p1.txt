@@ -1,0 +1,32 @@
+INVOICE
+
+Kirk, Murphy and Daniels
+
+Invoice Date: 10-Jul-1996
+
+INVOICE ID 5Y8M1d-775
+
+PO Number 54
+BILL_To:
+Taylor Santiago
+£882 Stoven iniot
+Port John, TX 22658 US
+Tol:+(949}277-9643
+Email:dbowman@example.org
+Sitettp:twww.palmer.com
+Due Date : 31-Aug-2011
+Oty lip Description Unit price | Amount
+15.00 | 769159 | Bia national 3 116.
+1.00 _|364982 | Activity say threat. 99.94 99,94
+1.00 __| 902972 | Gun single outside professor. 82.78 8278 |
+L6.00 1565587 _| Control property ago. 86.74 20,26
+hss: TAX:VAT (6.09%): 49.90 $
+
+This order is shipped
+
+through blue dart courier
+
+TOTAL : 844.65
+
+Total in words: eight hundred and for-
+ty-four point six five

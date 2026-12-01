@@ -1,0 +1,43 @@
+  Sindhu Federal Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                LOLZJ3986V                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Tara Joshi                                 Address                          House 11, 2nd Cross, Kolkata, West Bengal
+                                                                                                                            700091
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted      Total TDS deposited
+
+  1         Varunodaya Softlabs Private Limited                          ZZZZ35821R                          19,03,935.00              71,132.59              71,132.59
+
+  2         Brahmaputra Logistics Private Limited                        ZZZZ98415H                          10,17,295.00             1,02,285.14           1,02,285.14
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted            TDS deposited
+
+  1         194J            27-Jun-2025                F                   22-Jul-2025                        4,75,983.75              17,783.15              17,783.15
+
+  2         194J            21-Sep-2025                F                   18-Oct-2025                        4,75,983.75              17,783.15              17,783.15
+
+  3         194A            28-Dec-2025                F                   14-Jan-2026                        4,75,983.75              17,783.15              17,783.15
+
+  4         192             19-Mar-2026                F                   24-Apr-2026                        4,75,983.75              17,783.15              17,783.15
+
+  5         194J            03-Jun-2025                F                   07-Jul-2025                        2,54,323.75              25,571.28              25,571.28
+
+  6         194J            02-Sep-2025                F                   03-Oct-2025                        2,54,323.75              25,571.28              25,571.28
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

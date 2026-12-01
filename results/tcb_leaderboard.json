@@ -1,0 +1,965 @@
+{
+  "b933af1": {
+    "commit": "b933af157480fa690d018a5b47020da009dbb825",
+    "commit_info": "2026-09-29 20:18:49 -0700 Add GPT-6.1 Sol support and TY25 results (#141)",
+    "headline": [
+      {
+        "Model": "GPT-6 Sol w/ Web Search",
+        "Correct returns (strict)": "66.00%",
+        "Correct returns (lenient)": "78.00%",
+        "Correct (by line)": "88.56%",
+        "Correct (by line, lenient)": "91.96%",
+        "Cost per return": "$0.34",
+        "Time per return": "136.74s"
+      },
+      {
+        "Model": "GPT-6.1 Sol w/ Web Search",
+        "Correct returns (strict)": "64.00%",
+        "Correct returns (lenient)": "78.00%",
+        "Correct (by line)": "90.08%",
+        "Correct (by line, lenient)": "93.56%",
+        "Cost per return": "$0.33",
+        "Time per return": "109.16s"
+      },
+      {
+        "Model": "Claude Opus 5.5 w/ Web Search",
+        "Correct returns (strict)": "64.00%",
+        "Correct returns (lenient)": "76.00%",
+        "Correct (by line)": "89.01%",
+        "Correct (by line, lenient)": "92.90%",
+        "Cost per return": "$3.47",
+        "Time per return": "422.81s"
+      },
+      {
+        "Model": "GPT-5.6 Sol w/ Web Search",
+        "Correct returns (strict)": "64.00%",
+        "Correct returns (lenient)": "74.00%",
+        "Correct (by line)": "89.45%",
+        "Correct (by line, lenient)": "92.39%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Astra w/ Web Search",
+        "Correct returns (strict)": "62.00%",
+        "Correct returns (lenient)": "74.00%",
+        "Correct (by line)": "88.42%",
+        "Correct (by line, lenient)": "92.39%",
+        "Cost per return": "$0.78",
+        "Time per return": "65.80s"
+      },
+      {
+        "Model": "GPT-5.5 w/ Web Search",
+        "Correct returns (strict)": "58.00%",
+        "Correct returns (lenient)": "72.00%",
+        "Correct (by line)": "86.94%",
+        "Correct (by line, lenient)": "90.84%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.8 Flash w/ Web Search (40/50)",
+        "Correct returns (strict)": "52.50%",
+        "Correct returns (lenient)": "70.00%",
+        "Correct (by line)": "87.00%",
+        "Correct (by line, lenient)": "91.69%",
+        "Cost per return": "$0.98",
+        "Time per return": "155.09s"
+      },
+      {
+        "Model": "Claude Fable 5.1 w/ Web Search",
+        "Correct returns (strict)": "48.00%",
+        "Correct returns (lenient)": "64.00%",
+        "Correct (by line)": "84.43%",
+        "Correct (by line, lenient)": "89.43%",
+        "Cost per return": "$5.17",
+        "Time per return": "285.10s"
+      },
+      {
+        "Model": "Claude Opus 5 w/ Web Search",
+        "Correct returns (strict)": "44.00%",
+        "Correct returns (lenient)": "62.00%",
+        "Correct (by line)": "84.82%",
+        "Correct (by line, lenient)": "89.92%",
+        "Cost per return": "$2.14",
+        "Time per return": "330.56s"
+      },
+      {
+        "Model": "Claude Sonnet 5.5 w/ Web Search",
+        "Correct returns (strict)": "44.00%",
+        "Correct returns (lenient)": "60.00%",
+        "Correct (by line)": "83.80%",
+        "Correct (by line, lenient)": "88.52%",
+        "Cost per return": "$2.35",
+        "Time per return": "635.94s"
+      },
+      {
+        "Model": "Claude Opus 5.5",
+        "Correct returns (strict)": "40.00%",
+        "Correct returns (lenient)": "50.00%",
+        "Correct (by line)": "83.63%",
+        "Correct (by line, lenient)": "87.31%",
+        "Cost per return": "$1.13",
+        "Time per return": "439.55s"
+      },
+      {
+        "Model": "Claude Fable 5.1",
+        "Correct returns (strict)": "40.00%",
+        "Correct returns (lenient)": "50.00%",
+        "Correct (by line)": "83.49%",
+        "Correct (by line, lenient)": "86.28%",
+        "Cost per return": "$2.33",
+        "Time per return": "484.25s"
+      },
+      {
+        "Model": "GPT-6 Astra",
+        "Correct returns (strict)": "38.00%",
+        "Correct returns (lenient)": "54.00%",
+        "Correct (by line)": "83.22%",
+        "Correct (by line, lenient)": "88.01%",
+        "Cost per return": "$1.04",
+        "Time per return": "293.62s"
+      },
+      {
+        "Model": "Claude Fable 5 w/ Web Search",
+        "Correct returns (strict)": "38.00%",
+        "Correct returns (lenient)": "52.00%",
+        "Correct (by line)": "82.45%",
+        "Correct (by line, lenient)": "86.56%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6.1 Sol",
+        "Correct returns (strict)": "36.00%",
+        "Correct returns (lenient)": "52.00%",
+        "Correct (by line)": "83.11%",
+        "Correct (by line, lenient)": "87.64%",
+        "Cost per return": "$0.19",
+        "Time per return": "289.29s"
+      },
+      {
+        "Model": "Claude Opus 4.8 w/ Web Search",
+        "Correct returns (strict)": "32.00%",
+        "Correct returns (lenient)": "42.00%",
+        "Correct (by line)": "79.57%",
+        "Correct (by line, lenient)": "83.27%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-5.6 Sol",
+        "Correct returns (strict)": "30.00%",
+        "Correct returns (lenient)": "42.00%",
+        "Correct (by line)": "81.01%",
+        "Correct (by line, lenient)": "84.84%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Luna w/ Web Search",
+        "Correct returns (strict)": "30.00%",
+        "Correct returns (lenient)": "40.00%",
+        "Correct (by line)": "78.47%",
+        "Correct (by line, lenient)": "81.68%",
+        "Cost per return": "$0.24",
+        "Time per return": "431.50s"
+      },
+      {
+        "Model": "GPT-6 Sol",
+        "Correct returns (strict)": "28.00%",
+        "Correct returns (lenient)": "36.00%",
+        "Correct (by line)": "79.13%",
+        "Correct (by line, lenient)": "82.45%",
+        "Cost per return": "$0.24",
+        "Time per return": "189.54s"
+      },
+      {
+        "Model": "Claude Fable 5",
+        "Correct returns (strict)": "28.00%",
+        "Correct returns (lenient)": "36.00%",
+        "Correct (by line)": "77.93%",
+        "Correct (by line, lenient)": "81.88%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Meta Muse Spark 1.3 w/ Web Search",
+        "Correct returns (strict)": "26.00%",
+        "Correct returns (lenient)": "32.00%",
+        "Correct (by line)": "77.37%",
+        "Correct (by line, lenient)": "80.35%",
+        "Cost per return": "$0.53",
+        "Time per return": "157.04s"
+      },
+      {
+        "Model": "GPT-5.5",
+        "Correct returns (strict)": "26.00%",
+        "Correct returns (lenient)": "32.00%",
+        "Correct (by line)": "72.78%",
+        "Correct (by line, lenient)": "76.83%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.7 Flash w/ Web Search",
+        "Correct returns (strict)": "24.00%",
+        "Correct returns (lenient)": "34.00%",
+        "Correct (by line)": "77.57%",
+        "Correct (by line, lenient)": "82.23%",
+        "Cost per return": "$0.30",
+        "Time per return": "34.82s"
+      },
+      {
+        "Model": "Claude Opus 5",
+        "Correct returns (strict)": "22.00%",
+        "Correct returns (lenient)": "32.00%",
+        "Correct (by line)": "73.23%",
+        "Correct (by line, lenient)": "78.89%",
+        "Cost per return": "$0.58",
+        "Time per return": "210.93s"
+      },
+      {
+        "Model": "Claude Opus 4.8",
+        "Correct returns (strict)": "20.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "72.25%",
+        "Correct (by line, lenient)": "74.05%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Sonnet 5.5",
+        "Correct returns (strict)": "18.00%",
+        "Correct returns (lenient)": "30.00%",
+        "Correct (by line)": "73.89%",
+        "Correct (by line, lenient)": "80.13%",
+        "Cost per return": "$0.32",
+        "Time per return": "184.61s"
+      },
+      {
+        "Model": "Gemini 3.6 Flash w/ Web Search",
+        "Correct returns (strict)": "16.00%",
+        "Correct returns (lenient)": "24.00%",
+        "Correct (by line)": "71.86%",
+        "Correct (by line, lenient)": "76.05%",
+        "Cost per return": "$0.36",
+        "Time per return": "77.52s"
+      },
+      {
+        "Model": "Meta Muse Spark 1.2 w/ Web Search",
+        "Correct returns (strict)": "16.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "67.53%",
+        "Correct (by line, lenient)": "72.02%",
+        "Cost per return": "$1.12",
+        "Time per return": "162.26s"
+      },
+      {
+        "Model": "GPT-6 Luna",
+        "Correct returns (strict)": "14.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "69.87%",
+        "Correct (by line, lenient)": "72.91%",
+        "Cost per return": "$0.03",
+        "Time per return": "411.69s"
+      },
+      {
+        "Model": "Gemini 3.7 Flash",
+        "Correct returns (strict)": "12.00%",
+        "Correct returns (lenient)": "14.00%",
+        "Correct (by line)": "64.06%",
+        "Correct (by line, lenient)": "67.56%",
+        "Cost per return": "$0.07",
+        "Time per return": "36.93s"
+      },
+      {
+        "Model": "Gemini 3.6 Flash",
+        "Correct returns (strict)": "10.00%",
+        "Correct returns (lenient)": "12.00%",
+        "Correct (by line)": "61.79%",
+        "Correct (by line, lenient)": "65.29%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Meta Muse Spark 1.3",
+        "Correct returns (strict)": "8.00%",
+        "Correct returns (lenient)": "8.00%",
+        "Correct (by line)": "57.03%",
+        "Correct (by line, lenient)": "59.09%",
+        "Cost per return": "$0.07",
+        "Time per return": "62.28s"
+      },
+      {
+        "Model": "Meta Muse Spark 1.2",
+        "Correct returns (strict)": "8.00%",
+        "Correct returns (lenient)": "8.00%",
+        "Correct (by line)": "55.09%",
+        "Correct (by line, lenient)": "56.90%",
+        "Cost per return": "$0.06",
+        "Time per return": "53.57s"
+      },
+      {
+        "Model": "Kimi K3",
+        "Correct returns (strict)": "6.00%",
+        "Correct returns (lenient)": "12.00%",
+        "Correct (by line)": "64.54%",
+        "Correct (by line, lenient)": "68.44%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Sonnet 5",
+        "Correct returns (strict)": "6.00%",
+        "Correct returns (lenient)": "10.00%",
+        "Correct (by line)": "59.10%",
+        "Correct (by line, lenient)": "63.29%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.8 Flash",
+        "Correct returns (strict)": "4.00%",
+        "Correct returns (lenient)": "6.00%",
+        "Correct (by line)": "60.37%",
+        "Correct (by line, lenient)": "63.32%",
+        "Cost per return": "$0.16",
+        "Time per return": "108.87s"
+      },
+      {
+        "Model": "Gemini 3.5 Flash",
+        "Correct returns (strict)": "4.00%",
+        "Correct returns (lenient)": "4.00%",
+        "Correct (by line)": "57.27%",
+        "Correct (by line, lenient)": "59.58%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.1 Pro Preview",
+        "Correct returns (strict)": "2.00%",
+        "Correct returns (lenient)": "2.00%",
+        "Correct (by line)": "53.30%",
+        "Correct (by line, lenient)": "55.10%",
+        "Cost per return": "",
+        "Time per return": ""
+      }
+    ]
+  },
+  "2026-09-24 end of day": {
+    "commit": "1063c8d7464f8d991bd148eba00e0130ab28eee4",
+    "commit_info": "2026-09-24 11:12:24 -0700 Clarify noncash contributions in TY25 US-008 (#138)",
+    "headline": [
+      {
+        "Model": "GPT-6 Sol w/ Web Search",
+        "Correct returns (strict)": "66.00%",
+        "Correct returns (lenient)": "78.00%",
+        "Correct (by line)": "88.56%",
+        "Correct (by line, lenient)": "91.96%",
+        "Cost per return": "$0.34",
+        "Time per return": "136.74s"
+      },
+      {
+        "Model": "Claude Opus 5.5 w/ Web Search",
+        "Correct returns (strict)": "64.00%",
+        "Correct returns (lenient)": "76.00%",
+        "Correct (by line)": "89.01%",
+        "Correct (by line, lenient)": "92.90%",
+        "Cost per return": "$3.47",
+        "Time per return": "422.81s"
+      },
+      {
+        "Model": "GPT-5.6 Sol w/ Web Search",
+        "Correct returns (strict)": "64.00%",
+        "Correct returns (lenient)": "74.00%",
+        "Correct (by line)": "89.45%",
+        "Correct (by line, lenient)": "92.39%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Astra w/ Web Search",
+        "Correct returns (strict)": "62.00%",
+        "Correct returns (lenient)": "74.00%",
+        "Correct (by line)": "88.42%",
+        "Correct (by line, lenient)": "92.39%",
+        "Cost per return": "$0.78",
+        "Time per return": "65.80s"
+      },
+      {
+        "Model": "GPT-5.5 w/ Web Search",
+        "Correct returns (strict)": "58.00%",
+        "Correct returns (lenient)": "72.00%",
+        "Correct (by line)": "86.94%",
+        "Correct (by line, lenient)": "90.84%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.8 Flash w/ Web Search (40/50)",
+        "Correct returns (strict)": "52.50%",
+        "Correct returns (lenient)": "70.00%",
+        "Correct (by line)": "87.00%",
+        "Correct (by line, lenient)": "91.69%",
+        "Cost per return": "$0.98",
+        "Time per return": "155.09s"
+      },
+      {
+        "Model": "Claude Fable 5.1 w/ Web Search",
+        "Correct returns (strict)": "48.00%",
+        "Correct returns (lenient)": "64.00%",
+        "Correct (by line)": "84.43%",
+        "Correct (by line, lenient)": "89.43%",
+        "Cost per return": "$5.17",
+        "Time per return": "285.10s"
+      },
+      {
+        "Model": "Claude Opus 5 w/ Web Search",
+        "Correct returns (strict)": "44.00%",
+        "Correct returns (lenient)": "62.00%",
+        "Correct (by line)": "84.82%",
+        "Correct (by line, lenient)": "89.92%",
+        "Cost per return": "$2.14",
+        "Time per return": "330.56s"
+      },
+      {
+        "Model": "Claude Opus 5.5",
+        "Correct returns (strict)": "40.00%",
+        "Correct returns (lenient)": "50.00%",
+        "Correct (by line)": "83.63%",
+        "Correct (by line, lenient)": "87.31%",
+        "Cost per return": "$1.13",
+        "Time per return": "439.55s"
+      },
+      {
+        "Model": "Claude Fable 5.1",
+        "Correct returns (strict)": "40.00%",
+        "Correct returns (lenient)": "50.00%",
+        "Correct (by line)": "83.49%",
+        "Correct (by line, lenient)": "86.28%",
+        "Cost per return": "$2.33",
+        "Time per return": "484.25s"
+      },
+      {
+        "Model": "GPT-6 Astra",
+        "Correct returns (strict)": "38.00%",
+        "Correct returns (lenient)": "54.00%",
+        "Correct (by line)": "83.22%",
+        "Correct (by line, lenient)": "88.01%",
+        "Cost per return": "$1.04",
+        "Time per return": "293.62s"
+      },
+      {
+        "Model": "Claude Fable 5 w/ Web Search",
+        "Correct returns (strict)": "38.00%",
+        "Correct returns (lenient)": "52.00%",
+        "Correct (by line)": "82.45%",
+        "Correct (by line, lenient)": "86.56%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Opus 4.8 w/ Web Search",
+        "Correct returns (strict)": "32.00%",
+        "Correct returns (lenient)": "42.00%",
+        "Correct (by line)": "79.57%",
+        "Correct (by line, lenient)": "83.27%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-5.6 Sol",
+        "Correct returns (strict)": "30.00%",
+        "Correct returns (lenient)": "42.00%",
+        "Correct (by line)": "81.01%",
+        "Correct (by line, lenient)": "84.84%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Luna w/ Web Search",
+        "Correct returns (strict)": "30.00%",
+        "Correct returns (lenient)": "40.00%",
+        "Correct (by line)": "78.47%",
+        "Correct (by line, lenient)": "81.68%",
+        "Cost per return": "$0.24",
+        "Time per return": "431.50s"
+      },
+      {
+        "Model": "GPT-6 Sol",
+        "Correct returns (strict)": "28.00%",
+        "Correct returns (lenient)": "36.00%",
+        "Correct (by line)": "79.13%",
+        "Correct (by line, lenient)": "82.45%",
+        "Cost per return": "$0.24",
+        "Time per return": "189.54s"
+      },
+      {
+        "Model": "Claude Fable 5",
+        "Correct returns (strict)": "28.00%",
+        "Correct returns (lenient)": "36.00%",
+        "Correct (by line)": "77.93%",
+        "Correct (by line, lenient)": "81.88%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Meta Muse Spark 1.3 w/ Web Search",
+        "Correct returns (strict)": "26.00%",
+        "Correct returns (lenient)": "32.00%",
+        "Correct (by line)": "77.37%",
+        "Correct (by line, lenient)": "80.35%",
+        "Cost per return": "$0.53",
+        "Time per return": "157.04s"
+      },
+      {
+        "Model": "GPT-5.5",
+        "Correct returns (strict)": "26.00%",
+        "Correct returns (lenient)": "32.00%",
+        "Correct (by line)": "72.78%",
+        "Correct (by line, lenient)": "76.83%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.7 Flash w/ Web Search",
+        "Correct returns (strict)": "24.00%",
+        "Correct returns (lenient)": "34.00%",
+        "Correct (by line)": "77.57%",
+        "Correct (by line, lenient)": "82.23%",
+        "Cost per return": "$0.30",
+        "Time per return": "34.82s"
+      },
+      {
+        "Model": "Claude Opus 5",
+        "Correct returns (strict)": "22.00%",
+        "Correct returns (lenient)": "32.00%",
+        "Correct (by line)": "73.23%",
+        "Correct (by line, lenient)": "78.89%",
+        "Cost per return": "$0.58",
+        "Time per return": "210.93s"
+      },
+      {
+        "Model": "Claude Opus 4.8",
+        "Correct returns (strict)": "20.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "72.25%",
+        "Correct (by line, lenient)": "74.05%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.6 Flash w/ Web Search",
+        "Correct returns (strict)": "16.00%",
+        "Correct returns (lenient)": "24.00%",
+        "Correct (by line)": "71.86%",
+        "Correct (by line, lenient)": "76.05%",
+        "Cost per return": "$0.36",
+        "Time per return": "77.52s"
+      },
+      {
+        "Model": "Meta Muse Spark 1.2 w/ Web Search",
+        "Correct returns (strict)": "16.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "67.53%",
+        "Correct (by line, lenient)": "72.02%",
+        "Cost per return": "$1.12",
+        "Time per return": "162.26s"
+      },
+      {
+        "Model": "GPT-6 Luna",
+        "Correct returns (strict)": "14.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "69.87%",
+        "Correct (by line, lenient)": "72.91%",
+        "Cost per return": "$0.03",
+        "Time per return": "411.69s"
+      },
+      {
+        "Model": "Gemini 3.7 Flash",
+        "Correct returns (strict)": "12.00%",
+        "Correct returns (lenient)": "14.00%",
+        "Correct (by line)": "64.06%",
+        "Correct (by line, lenient)": "67.56%",
+        "Cost per return": "$0.07",
+        "Time per return": "36.93s"
+      },
+      {
+        "Model": "Gemini 3.6 Flash",
+        "Correct returns (strict)": "10.00%",
+        "Correct returns (lenient)": "12.00%",
+        "Correct (by line)": "61.79%",
+        "Correct (by line, lenient)": "65.29%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Meta Muse Spark 1.3",
+        "Correct returns (strict)": "8.00%",
+        "Correct returns (lenient)": "8.00%",
+        "Correct (by line)": "57.03%",
+        "Correct (by line, lenient)": "59.09%",
+        "Cost per return": "$0.07",
+        "Time per return": "62.28s"
+      },
+      {
+        "Model": "Meta Muse Spark 1.2",
+        "Correct returns (strict)": "8.00%",
+        "Correct returns (lenient)": "8.00%",
+        "Correct (by line)": "55.09%",
+        "Correct (by line, lenient)": "56.90%",
+        "Cost per return": "$0.06",
+        "Time per return": "53.57s"
+      },
+      {
+        "Model": "Kimi K3",
+        "Correct returns (strict)": "6.00%",
+        "Correct returns (lenient)": "12.00%",
+        "Correct (by line)": "64.54%",
+        "Correct (by line, lenient)": "68.44%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Sonnet 5",
+        "Correct returns (strict)": "6.00%",
+        "Correct returns (lenient)": "10.00%",
+        "Correct (by line)": "59.10%",
+        "Correct (by line, lenient)": "63.29%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.8 Flash",
+        "Correct returns (strict)": "4.00%",
+        "Correct returns (lenient)": "6.00%",
+        "Correct (by line)": "60.37%",
+        "Correct (by line, lenient)": "63.32%",
+        "Cost per return": "$0.16",
+        "Time per return": "108.87s"
+      },
+      {
+        "Model": "Gemini 3.5 Flash",
+        "Correct returns (strict)": "4.00%",
+        "Correct returns (lenient)": "4.00%",
+        "Correct (by line)": "57.27%",
+        "Correct (by line, lenient)": "59.58%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.1 Pro Preview",
+        "Correct returns (strict)": "2.00%",
+        "Correct returns (lenient)": "2.00%",
+        "Correct (by line)": "53.30%",
+        "Correct (by line, lenient)": "55.10%",
+        "Cost per return": "",
+        "Time per return": ""
+      }
+    ]
+  },
+  "2026-09-24 start of day": {
+    "commit": "483d94e820e1e2e9cab6275d3991f35b95b753a3",
+    "commit_info": "2026-09-23 14:00:11 -0700 Add GPT-6 Luna web search support and TY25 results (#136)",
+    "headline": [
+      {
+        "Model": "GPT-6 Sol w/ Web Search",
+        "Correct returns (strict)": "64.00%",
+        "Correct returns (lenient)": "76.00%",
+        "Correct (by line)": "87.92%",
+        "Correct (by line, lenient)": "91.33%",
+        "Cost per return": "$0.34",
+        "Time per return": "136.57s"
+      },
+      {
+        "Model": "Claude Opus 5.5 w/ Web Search",
+        "Correct returns (strict)": "62.00%",
+        "Correct returns (lenient)": "74.00%",
+        "Correct (by line)": "88.38%",
+        "Correct (by line, lenient)": "92.27%",
+        "Cost per return": "$3.45",
+        "Time per return": "421.91s"
+      },
+      {
+        "Model": "GPT-5.6 Sol w/ Web Search",
+        "Correct returns (strict)": "62.00%",
+        "Correct returns (lenient)": "72.00%",
+        "Correct (by line)": "88.82%",
+        "Correct (by line, lenient)": "91.76%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Astra w/ Web Search",
+        "Correct returns (strict)": "60.00%",
+        "Correct returns (lenient)": "72.00%",
+        "Correct (by line)": "87.78%",
+        "Correct (by line, lenient)": "91.76%",
+        "Cost per return": "$0.79",
+        "Time per return": "66.14s"
+      },
+      {
+        "Model": "GPT-5.5 w/ Web Search",
+        "Correct returns (strict)": "56.00%",
+        "Correct returns (lenient)": "70.00%",
+        "Correct (by line)": "86.31%",
+        "Correct (by line, lenient)": "90.20%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.8 Flash w/ Web Search (40/50)",
+        "Correct returns (strict)": "52.50%",
+        "Correct returns (lenient)": "67.50%",
+        "Correct (by line)": "86.60%",
+        "Correct (by line, lenient)": "90.90%",
+        "Cost per return": "$0.99",
+        "Time per return": "156.97s"
+      },
+      {
+        "Model": "Claude Fable 5.1 w/ Web Search",
+        "Correct returns (strict)": "46.00%",
+        "Correct returns (lenient)": "62.00%",
+        "Correct (by line)": "84.40%",
+        "Correct (by line, lenient)": "88.79%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Opus 5 w/ Web Search",
+        "Correct returns (strict)": "42.00%",
+        "Correct returns (lenient)": "60.00%",
+        "Correct (by line)": "84.19%",
+        "Correct (by line, lenient)": "89.29%",
+        "Cost per return": "$2.14",
+        "Time per return": "331.29s"
+      },
+      {
+        "Model": "Claude Opus 5.5",
+        "Correct returns (strict)": "38.00%",
+        "Correct returns (lenient)": "48.00%",
+        "Correct (by line)": "83.00%",
+        "Correct (by line, lenient)": "86.68%",
+        "Cost per return": "$1.14",
+        "Time per return": "440.67s"
+      },
+      {
+        "Model": "Claude Fable 5.1",
+        "Correct returns (strict)": "38.00%",
+        "Correct returns (lenient)": "48.00%",
+        "Correct (by line)": "82.86%",
+        "Correct (by line, lenient)": "85.65%",
+        "Cost per return": "$2.34",
+        "Time per return": "484.94s"
+      },
+      {
+        "Model": "GPT-6 Astra",
+        "Correct returns (strict)": "36.00%",
+        "Correct returns (lenient)": "52.00%",
+        "Correct (by line)": "82.58%",
+        "Correct (by line, lenient)": "87.37%",
+        "Cost per return": "$1.04",
+        "Time per return": "290.81s"
+      },
+      {
+        "Model": "Claude Fable 5 w/ Web Search",
+        "Correct returns (strict)": "36.00%",
+        "Correct returns (lenient)": "50.00%",
+        "Correct (by line)": "82.51%",
+        "Correct (by line, lenient)": "86.74%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Opus 4.8 w/ Web Search",
+        "Correct returns (strict)": "32.00%",
+        "Correct returns (lenient)": "42.00%",
+        "Correct (by line)": "79.57%",
+        "Correct (by line, lenient)": "83.27%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Luna w/ Web Search",
+        "Correct returns (strict)": "30.00%",
+        "Correct returns (lenient)": "40.00%",
+        "Correct (by line)": "77.94%",
+        "Correct (by line, lenient)": "81.15%",
+        "Cost per return": "$0.24",
+        "Time per return": "430.29s"
+      },
+      {
+        "Model": "GPT-5.6 Sol",
+        "Correct returns (strict)": "28.00%",
+        "Correct returns (lenient)": "40.00%",
+        "Correct (by line)": "80.38%",
+        "Correct (by line, lenient)": "84.21%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Fable 5",
+        "Correct returns (strict)": "28.00%",
+        "Correct returns (lenient)": "36.00%",
+        "Correct (by line)": "77.93%",
+        "Correct (by line, lenient)": "81.88%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "GPT-6 Sol",
+        "Correct returns (strict)": "26.00%",
+        "Correct returns (lenient)": "34.00%",
+        "Correct (by line)": "78.50%",
+        "Correct (by line, lenient)": "81.82%",
+        "Cost per return": "$0.24",
+        "Time per return": "189.58s"
+      },
+      {
+        "Model": "Gemini 3.7 Flash w/ Web Search",
+        "Correct returns (strict)": "24.00%",
+        "Correct returns (lenient)": "34.00%",
+        "Correct (by line)": "77.57%",
+        "Correct (by line, lenient)": "82.23%",
+        "Cost per return": "$0.30",
+        "Time per return": "34.66s"
+      },
+      {
+        "Model": "GPT-5.5",
+        "Correct returns (strict)": "24.00%",
+        "Correct returns (lenient)": "30.00%",
+        "Correct (by line)": "72.15%",
+        "Correct (by line, lenient)": "76.20%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Opus 5",
+        "Correct returns (strict)": "20.00%",
+        "Correct returns (lenient)": "30.00%",
+        "Correct (by line)": "72.78%",
+        "Correct (by line, lenient)": "78.26%",
+        "Cost per return": "$0.58",
+        "Time per return": "211.03s"
+      },
+      {
+        "Model": "Claude Opus 4.8",
+        "Correct returns (strict)": "18.00%",
+        "Correct returns (lenient)": "20.00%",
+        "Correct (by line)": "71.62%",
+        "Correct (by line, lenient)": "73.42%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.6 Flash w/ Web Search",
+        "Correct returns (strict)": "16.00%",
+        "Correct returns (lenient)": "24.00%",
+        "Correct (by line)": "71.75%",
+        "Correct (by line, lenient)": "75.84%",
+        "Cost per return": "$0.36",
+        "Time per return": "77.35s"
+      },
+      {
+        "Model": "Meta Muse Spark 1.2 w/ Web Search",
+        "Correct returns (strict)": "16.00%",
+        "Correct returns (lenient)": "22.00%",
+        "Correct (by line)": "67.42%",
+        "Correct (by line, lenient)": "71.81%",
+        "Cost per return": "$1.12",
+        "Time per return": "162.21s"
+      },
+      {
+        "Model": "Gemini 3.7 Flash",
+        "Correct returns (strict)": "12.00%",
+        "Correct returns (lenient)": "14.00%",
+        "Correct (by line)": "63.85%",
+        "Correct (by line, lenient)": "67.56%",
+        "Cost per return": "$0.07",
+        "Time per return": "37.15s"
+      },
+      {
+        "Model": "GPT-6 Luna",
+        "Correct returns (strict)": "12.00%",
+        "Correct returns (lenient)": "20.00%",
+        "Correct (by line)": "69.24%",
+        "Correct (by line, lenient)": "72.28%",
+        "Cost per return": "$0.03",
+        "Time per return": "412.43s"
+      },
+      {
+        "Model": "Gemini 3.6 Flash",
+        "Correct returns (strict)": "10.00%",
+        "Correct returns (lenient)": "12.00%",
+        "Correct (by line)": "61.79%",
+        "Correct (by line, lenient)": "65.29%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Meta Muse Spark 1.2",
+        "Correct returns (strict)": "8.00%",
+        "Correct returns (lenient)": "8.00%",
+        "Correct (by line)": "55.09%",
+        "Correct (by line, lenient)": "56.90%",
+        "Cost per return": "$0.06",
+        "Time per return": "53.55s"
+      },
+      {
+        "Model": "Meta Muse Spark 1.3",
+        "Correct returns (strict)": "8.00%",
+        "Correct returns (lenient)": "8.00%",
+        "Correct (by line)": "58.49%",
+        "Correct (by line, lenient)": "61.76%",
+        "Cost per return": "$0.07",
+        "Time per return": "62.42s"
+      },
+      {
+        "Model": "Kimi K3",
+        "Correct returns (strict)": "6.00%",
+        "Correct returns (lenient)": "12.00%",
+        "Correct (by line)": "64.64%",
+        "Correct (by line, lenient)": "68.54%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Claude Sonnet 5",
+        "Correct returns (strict)": "6.00%",
+        "Correct returns (lenient)": "10.00%",
+        "Correct (by line)": "62.68%",
+        "Correct (by line, lenient)": "65.13%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.8 Flash",
+        "Correct returns (strict)": "4.00%",
+        "Correct returns (lenient)": "6.00%",
+        "Correct (by line)": "60.37%",
+        "Correct (by line, lenient)": "63.32%",
+        "Cost per return": "$0.16",
+        "Time per return": "108.50s"
+      },
+      {
+        "Model": "Gemini 3.5 Flash",
+        "Correct returns (strict)": "4.00%",
+        "Correct returns (lenient)": "4.00%",
+        "Correct (by line)": "57.17%",
+        "Correct (by line, lenient)": "59.58%",
+        "Cost per return": "",
+        "Time per return": ""
+      },
+      {
+        "Model": "Gemini 3.1 Pro Preview",
+        "Correct returns (strict)": "2.00%",
+        "Correct returns (lenient)": "2.00%",
+        "Correct (by line)": "55.56%",
+        "Correct (by line, lenient)": "56.84%",
+        "Cost per return": "",
+        "Time per return": ""
+      }
+    ]
+  }
+}

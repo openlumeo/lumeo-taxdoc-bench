@@ -1,0 +1,32 @@
+COMMERCIAL INVOICE
+
+Faulkner LLC
+
+Address:841 Marshall Knolls
+Timothystad, SC 63653 US
+Invoice number INVI93-63/127
+
+Invoice Date: 13-Nov-2007
+Due Date : 09-May-2014
+
+Buyer :Aaron Griffin
+
+368 Wheeler Skyway Apt. 955
+
+Curtisfort, VI 19120 US
+
+(685)041-1564
+igreen@example.com
+
+Site:https://peterson-humphrey.com/
+
+Not. $68.20 4.00 $272.80
+Away too, $69.38 6.00 $416.28
+Bar partner. $49.79 5.00 $248.95
+
+DISCOUNT(1.21%): (-) 11.35
+
+TOTAL : 986.71 USD
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.

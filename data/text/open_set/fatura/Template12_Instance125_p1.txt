@@ -1,0 +1,50 @@
+INVOICE
+
+INVOICE ID INVI41-14/793,
+Date: 21-Oct-2005
+Due Date : 15-Feb-1998
+
+Richardson-Davis
+‘Address:6479 Smith Causeway
+East Camerontown, AS 38212 US
+
+Bill to:Denise Medina
+8681 Bell Stream Suite 695
+North Jimburgh, MA 89126 US
+Tel:+(688)957-2388,
+Email:robertboyer@example.org
+Site:http://farmer.com/
+
+ty 0 Description Unitprice [Amount
+5.00 653165 | Hold oss, 4142 207.10
+6.00 88254 | quite 4427, 265.62
+5.00 598761__| Head because, 36.75 18875
+5.0) 458501 | Morning wht. 592% 296.05.
+4.00 110887 | Look plant he. 721 2884
+BankName _ State Bank of Europe SUB_TOTAL : 961.36 §
+
+Branch Name Raf CAMP.
+Bank Account Number 12839566
+Bank Swift Code SBININBB250
+
+‘Thank you for your business!
+
+‘Terms & Conditions
+
+DISCOUNT(4.12%): (-) 40.43
+TAX:VAT (5.70%): 55.89 $
+
+TOTAL : 993.38 §
+
+Total in words:
+-three point thre
+
+e hundred and ninety-
+ht
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will bo a 2.5% intrest charge per month on late invoices.
+
+2. Please include the Invo
+
+‘number in your payment notes.

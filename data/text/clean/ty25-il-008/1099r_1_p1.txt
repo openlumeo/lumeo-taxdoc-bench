@@ -1,0 +1,44 @@
+                                                             CORRECTED (if checked)
+PAYER’S name, street address, city or town, state or province,           1 Gross distribution          OMB No. 1545-0119             Distributions From
+country, ZIP or foreign postal code, and telephone no.                                                                             Pensions, Annuities,
+                                                                                                                                          Retirement or
+                                                                         $ 3,000
+                                                                                                          2025
+Retirement Payer
+15 Main St                                                                                                                         Profit-Sharing Plans,
+                                                                         2a Taxable amount
+Evanston, IL 60201                                                                                                                      IRAs, Insurance
+                                                                                                                                         Contracts, etc.
+                                                                         $ 3,000                          Form 1099-R
+                                                                         2b Taxable amount                  Total                                   Copy B
+                                                                            not determined                  distribution
+                                                                                                                                                 Report this
+PAYER’S TIN                           RECIPIENT’S TIN                    3 Capital gain (included in 4 Federal income tax
+                                                                           box 2a)                     withheld
+                                                                                                                                           income on your
+                                                                                                                                                 federal tax
+                                                                                                                                               return. If this
+12-3456789                         900-45-6789                           $                            $ 300                                     form shows
+RECIPIENT’S name                                                         5 Employee contributions/ 6 Net unrealized                         federal income
+Wanda ILATSA                                                               Designated Roth           appreciation in                         tax withheld in
+                                                                           contributions or          employer’s securities
+                                                                           insurance premiums
+                                                                                                                                               box 4, attach
+                                                                         $                            $                                         this copy to
+                                                                                                IRA/                                            your return.
+Street address (including apt. no.)                                      7 Distribution                8 Other
+                                                                           code(s)              SEP/
+1410 Chicago Ave                                                                                SIMPLE
+                                                                                                                                           This information is
+                                                                         7                       X    $                           %
+                                                                                                                                           being furnished to
+City or town, state or province, country, and ZIP or foreign postal code 9a Your percentage of total 9b Total employee contributions                  the IRS.
+Evanston, IL 60201                                                          distribution          %$
+10 Amount allocable to IRR        11 1st year of desig. 12 FATCA filing 14 State tax withheld         15 State/Payer’s state no. 16 State distribution
+   within 5 years                    Roth contrib.         requirement $ 30                           IL/123456789                     $ 3,000
+$                                                                        $                                                             $
+Account number (see instructions)                       13 Date of       17 Local tax withheld        18 Name of locality              19 Local distribution
+                                                           payment       $                                                             $
+                                                                         $                                                             $
+Form 1099-R                                      www.irs.gov/Form1099R                                    Department of the Treasury - Internal Revenue Service
+

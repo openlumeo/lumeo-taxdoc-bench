@@ -1,0 +1,73 @@
+i
+
+PAYER'S name, street address,
+F foreign postal code, and telephone no.
+
+NEC 1
+191 S Main
+Wichita, KS 67207
+
+PAYER'S TIN
+
+RECIPIENT'S name
+Polysackarride ALongnamefortestingB
+
+Street address (including apt. no.)
+123 Blackberry Street
+
+Miami, IL 60085
+
+(keep for your records)
+
+RECIPIENT'S TIN
+12-3456789 '900-45-6789
+
+City or town, state or province, country, and ZIP or foreign postal code
+
+CORRECTED (if checked)
+
+city or town, state or province, country, ZIP |
+
+1 Nonemployee compensation
+1$ 100
+2 Payer made direct sales totaling $5,000 or more of
+consumer products to recipient for resale x)
+3 Excess golden parachute payments
+4 Federal income tax withheld
+IS 15
+5
+
+$
+
+www.irs.gov/Form1099NEC
+
+23456789
+
+OMB No. 1545-0116
+Form 1099-NEC
+
+(Rev. April 2025)
+
+For calendar year
+
+5 State tax withheld [6 State/Payer's state no.
+
+Nonemployee
+Compensation
+
+Copy B
+
+For Recipient
+This is important tax
+information and is
+fumished to the IRS. f you are
+required to file aretum, a
+negligence penalty or other
+‘sanction may be imposed on
+You if this income is taxable
+and the IRS determines that it
+ted.
+
+7 State income
+
+Department of the Treasury - internal Revenue Service

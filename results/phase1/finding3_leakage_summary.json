@@ -1,0 +1,21 @@
+{
+  "code_path": {
+    "criteria_ids": 261,
+    "manifest_ids": 261,
+    "ids_identical": false,
+    "build_criteria_writes_criteria_and_manifest": true,
+    "build_criteria_reads_eval_corpus_blank": true,
+    "download_ts_writes_eval_corpus_blank_from_manifest_urls": true
+  },
+  "forms_downloaded": 261,
+  "forms_page_count_matches_manifest": 257,
+  "on_matching_forms": {
+    "forms_with_title": 257,
+    "title_verbatim_in_eval_pdf": 26,
+    "title_token_share_mean": 0.997,
+    "title_all_tokens_in_eval_pdf": 255,
+    "forms_with_boxes": 45,
+    "box_labels_total": 305,
+    "box_labels_verbatim_in_eval_pdf": 305
+  }
+}

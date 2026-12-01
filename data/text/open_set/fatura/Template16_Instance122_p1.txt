@@ -1,0 +1,26 @@
+INVOICE
+
+‘Woods-Gibbs
+‘Address:696 Thompson Forest lnvolge number 4216-877
+Ashleybury, AR 73994 US. Date: 09-Aug-1995
+
+Email:amanda25@example.org
+
+Bill to:Susan Jimenez
+
+574 Ramos Way
+
+West Douglasland, WY 76315 US
+Tel:+(225)043-1194
+Email:igoodman@example.net
+Site:https://duncan-white.info!
+
+‘Something per fear. 2.00 $2.67 $5.34
+
+Religious today. 6.00 $52.23 $313.38
+Much professional magazine. 1.00 $51.36 $51.36
+Staff lead. 2.00 $15.14 $30.28
+
+SUB_TOTAL : 400.36 EUR
+
+TOTAL : 408.44 EUR

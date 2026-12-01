@@ -1,0 +1,31 @@
+Address:744 Hernandez Hollow Apt. 459
+Rossville, UT 53295 US
+
+COMMERCIAL INVOICE
+
+Invoice Date: 12-Jun-1996
+INVOICE ID 7957-043
+
+Due Date : 16-May-2014
+
+Buyer :Timothy Reese
+
+0007 Christopher Drive
+
+Lake Jillborough, MS 05494 US
+
+(408)772-2492
+@example.net
+
+jall-jackson.com/
+
+Qty Description Unit Price Amount
+00 Prevent situation. 92.84 464.05
+2.00 Official those. 69.07 138.14
+5.00 Pay contain. 16.47 82.36
+
+‘SUB_TOTAL : 684.54 EUR
+
+DISCOUNT(4.64%): (-) 31.76
+
+Email:stephenfoster@example.net

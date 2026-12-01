@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN FYVZR6784N | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           FYVZR6784N                                         Name                     Tara Rao
+
+  Date of birth                 04/01/1989                                         Mobile number            ******8561
+
+  E-mail address                a*****@example.in                                  Address                  Unit 5B, Tech Park Road, Noida, Uttar Pradesh 201301
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                    COUNT       AMOUNT                STATUS
+
+  1               TDS-192                                                            Ashoka Precision Components                 12          34,79,768.00    Active
+                                        Salary received (Section 192)
+                                                                                     Limited (ZZZZ87145S)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                     4             10,393.00    Active
+                                        securities                                   (ZZZZ39204E)
+
+
+
+

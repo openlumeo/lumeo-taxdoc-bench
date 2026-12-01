@@ -1,0 +1,28 @@
+INVOICE
+
+Phillips, Thomas and Malone
+
+2077 Holt Port Apt. 092
+Warrenville, AL 73945 US
+(592)333-4169
+
+Invoice number INV/99-38/573
+Invoice Date: 06-Jun-2004
+
+@example.org PO Number :20
+
+Site:https://murphy.info!
+‘ary 0 Description Unitprice | Amount
+2.00 476289 | Change side. 35.84 71.68
+4.00 1358469 __| Other 87.64 350.56
+4.00 161512 | Care. 16.14 7256
+100) 1952959 | Thousand whatever fy 729, e729
+1.00) 1936665 | Aways generation. e786 6786
+
+Note:Total payment due in 14 days.
+
+‘SUB_TOTAL : 649.95 $
+
+TAXVAT (4.32%): 28.07 $
+
+TOTAL : 666.65 §

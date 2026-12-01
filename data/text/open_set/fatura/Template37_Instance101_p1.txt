@@ -1,0 +1,31 @@
+COMMERCIAL INVOICE
+
+| aa.
+ay,
+Date: 24-Feb-2003
+Address:05866 Velazquez Mount PO Number :39
+
+North Diane, NJ 20651 US
+Due Date : 06-Mar-2015
+
+Bill to:David Parks
+4379 Alec Courts Suite 193
+Jeremiahstad, OK 19324 US
+Tel:+(169)603-4578
+Email:catherinemedina@example.com
+Site:https://morrow.org/
+
+TEMS QUANTITY, PRICE
+Heath stock may, 3.00 S517
+‘Aways relationship former ome. 2.00 $8569
+Increase seem. 6.00 $44.99
+Defense two clear 3.00 $23.06
+
+Price wit, 4.00 $894
+
+‘SUB_TOTAL : 700.55 USD
+
+TAX:VAT (6.04%): 42.29 USD
+
+DUE_AMOUNT : 728.55 USD
+

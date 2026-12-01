@@ -1,0 +1,61 @@
+‘a Employee's social security number Safe, accurate,
+
+90-45-6789 OMB No. 1545-0029 FAST! Use
+'b Employer identification number (EIN) 1) Wages, tips, other compensation
+12-3456789 67,550
+© Employer's name, address, and ZIP code 3 Social security wages
+Bondo Magic Co 0
+felch ta aoaet tens 5 Medicare wages and tips
+0
+7 Social security tips
+0
+Control number 9
+© Employee's first name and initial Last name Sutf.] 11 Nonqualified plans
+Khaled Kahn 0
+145 NW Valentine Ln 13 eos ae pe
+Yonkers, NY 10705 C4
+14 Other
+
+1 Employee's address and ZIP code
+15 State Employer's state ID number
+
+16 State wages, tips, etc.
+Ny __ | 123456780
+
+167,550
+
+17 State income tax
+
+21,800
+
+Form W-2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+e025
+
+18 Local wages, tips, etc. 19 Local income tax
+
+Visit the IRS website at
+www.irs.gov/efile.
+
+2 Federal income tax withheld
+0
+4 Social security tax withheld
+0
+6 Medicare tax withheld
+0
+8 Allocated tips
+lo
+10 Dependent care benefits
+0
+12a See instructions for box 12
+
+12b
+te
+12d
+20 Locality name|
+1,869 Yonkers
+
+Department of the Treasury—Intemal Revenue Service

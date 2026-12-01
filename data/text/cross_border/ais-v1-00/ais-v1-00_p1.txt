@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              KNFZD9839B
+
+                Aadhaar Number                                              XXXX XXXX 6356
+
+                Name of Assessee                                            ARJUN DESAI
+
+                Date of Birth                                               05/12/1975
+
+                Mobile Number                                               XXXXXX3802
+
+                E-mail Address                                              aXXXXXXX@example.in
+
+                Address                                                     Flat 302, Lotus Residency, Hyderabad, Telangana - 500081
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     SAPTARISHI ANALYTICS PRIVATE LIMITED            12                12,26,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ58003Q)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                   54,136.00
+                                                                                                    NARMADA SAHAKARI BANK (ZZZZ48068M)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     NARMADA SAHAKARI BANK                           2                   54,992.00
+
+            2           SFT-005                 Purchase of time deposits                           NARMADA SAHAKARI BANK                           1                  5,49,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                   15,806.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

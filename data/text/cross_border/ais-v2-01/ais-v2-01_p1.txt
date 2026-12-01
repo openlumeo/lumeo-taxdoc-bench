@@ -1,0 +1,47 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          VIVAAN PILLAI | PAN BDBZP8580D | Aadhaar XXXX XXXX 1325
+
+          TDS-192 Salary received (Section 192)
+          Information source: TAMRAPARNI DIGITAL SERVICES PRIVATE LIMITED (ZZZZ99668H)                     Reported on: 11/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED         TDS DEPOSITED      STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           19/07/2023                                     3,43,500.00            34,350.00            34,350.00   Active        3,43,500.00          3,43,500.00     -
+
+2           Q2           26/10/2023                                     3,43,500.00            34,350.00            34,350.00   Active        3,43,500.00          3,43,500.00     -
+
+3           Q3           12/01/2023                                     3,43,500.00            34,350.00            34,350.00   Active        3,43,500.00          3,43,500.00     -
+
+4           Q4           27/04/2024                                     3,43,500.00            34,350.00            34,350.00   Active        3,43,500.00          3,43,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: KAVERI CO-OPERATIVE BANK (ZZZZ70380F)              Reported on: 25/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED         TDS DEPOSITED      STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           13/07/2023                                        8,172.00              817.00                817.00   Active           8,172.00            8,172.00      -
+
+2           Q2           06/10/2023                                        8,172.00              817.00                817.00   Active           8,172.00            8,172.00      -
+
+3           Q3           25/01/2023                                        8,172.00              817.00                817.00   Active           8,172.00            8,172.00      -
+
+4           Q4           13/04/2024                                        8,172.00              817.00                817.00   Active           8,172.00            8,172.00      -
+
+
+          SFT-016 Interest income
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 24/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED         TDS DEPOSITED      STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           02/07/2023                                       16,726.00                 0.00                 0.00   Active          16,726.00           16,726.00      -
+
+2           Q2           15/10/2023                                       16,726.00                 0.00                 0.00   Active          16,726.00           16,726.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 15/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED         TDS DEPOSITED      STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           27/07/2023                                     2,99,000.00                 0.00                 0.00   Active        2,99,000.00          2,99,000.00     -
+
+
+
+

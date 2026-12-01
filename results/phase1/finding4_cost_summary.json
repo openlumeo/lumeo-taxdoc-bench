@@ -1,0 +1,30 @@
+{
+  "readme_bench_pages": 314,
+  "readme_bench_forms": 15,
+  "readme_bench_cost_usd": 0.36,
+  "readme_per_page_cost_usd": 0.00115,
+  "score_ts_usd_per_million_tokens": 0.042,
+  "implied_total_input_tokens": 8571429,
+  "implied_tokens_per_page_from_total": 27298,
+  "implied_tokens_per_page_from_per_page_cost": 27381,
+  "cost_total_over_pages_usd": 0.001146,
+  "note": "README $0.36 is rounded to cents, so tokens/page from it carries +/-0.005/0.042e-6/314 = +/-379 tokens",
+  "payload_script_form_instructions_match_vendor": true,
+  "criteria_forms": 261,
+  "first_list_forms_python_count": 231,
+  "first_list_options_incl_not_in_this_list_python_count": 232,
+  "readme_claims_first_list": "230 + not_in_this_list",
+  "payload_first_list_options": 232,
+  "payload_kind_options": 7,
+  "payload_questions_bytes": 62589,
+  "payload_pages_total": 314,
+  "payload_pages_skipped": {
+    "blank": 0,
+    "cover_sheet": 0
+  },
+  "payload_body_bytes_mean": 67542,
+  "payload_body_bytes_min": 65608,
+  "payload_body_bytes_max": 67940,
+  "payload_state_bytes_mean": 4909,
+  "payload_questions_share_of_body_mean": 0.927
+}

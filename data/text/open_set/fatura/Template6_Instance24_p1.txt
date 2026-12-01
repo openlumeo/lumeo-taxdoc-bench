@@ -1,0 +1,24 @@
+TAX INVOICE
+
+Phillips, Thomas and Malone
+
+Bill to:Lisa Woods
+
+94844 Bennett Rapids s INVOICE 1D 0821-026
+Andreburgh, KS 52828 U:
+Tel:+(885)048-6122 Invoice Date: 25-Aug-1995
+Email:smithjenna@example PO Number :92
+Site:http://mack-huynh.com/
+ay 10 Description Unitprice | Amount
+3.00 952106 | Bulking need best 76.12 228.36
+5.00 1928295 | Young imagine 20.10 400.50
+2.00 ‘314444 | Happen know. 10.62 2124
+
+‘SUB_TOTAL : 650.10 EUR
+
+TAX:VAT (5.86%): 38.10 EUR
+
+TOTAL : 679.88 EUR
+
+Note:
+This order is shipped through blue dart courier

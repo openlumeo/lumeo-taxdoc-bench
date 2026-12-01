@@ -1,0 +1,58 @@
+‘Stein-Fernandez
+
+‘Address:0344 Jonathan Club
+Port Patriciashire, PW 72063 US
+
+Item
+
+Serious.
+Stage nation.
+Require least.
+
+‘Terms and Conditions
+
+BILL_To:
+
+Courtney Montoya
+4055 Olivia Manor
+Scottshire, DC 44455 US
+Tel:+(485)574-7581
+
+TAX INVOICE
+
+Date: 04-May-2021
+Due Date : 24-Dec-2011
+
+Email:rlawrence@example.com
+Site:https://smith.com!
+
+Price
+22.02
+48.17
+74.75
+
+will be charged if payment is not made within the due date.
+
+Note:Total payment due in 14 days.
+
+Bank Name
+Branch Name Raf CAMP.
+Bank Account Number 18980077
+Bank Swift Code SBININBB250
+
+State Bank of California
+
+Quantity Amount
+3.00 66.06
+3.00 144.51
+3.00 224.25
+
+SUB_TOTAL : 434.62 USD
+DISCOUNT(1.05%): () 4.57
+TAXVAT (3.50%): 15.24 USD
+TOTAL : 438.67 USD
+
+Total in words: four hundred and thirt-
+y-eight point six seven
+
+Email:houstonjoyce@example.net

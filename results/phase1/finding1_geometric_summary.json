@@ -1,0 +1,78 @@
+{
+  "pages": 314,
+  "definition": {
+    "row_rule": "vertical overlap >= 0.5 x smaller height",
+    "primary_band": 0.15,
+    "source": "pdftotext -bbox"
+  },
+  "primary": {
+    "full: footer>header | bottom-up": {
+      "correct": 314,
+      "wrong_label": 0,
+      "no_match": 0
+    },
+    "no footer: header | bottom-up": {
+      "correct": 190,
+      "wrong_label": 0,
+      "no_match": 124
+    },
+    "body only | bottom-up": {
+      "correct": 48,
+      "wrong_label": 100,
+      "no_match": 166
+    },
+    "full: footer>header | top-down": {
+      "correct": 264,
+      "wrong_label": 50,
+      "no_match": 0
+    },
+    "no footer: header | top-down": {
+      "correct": 169,
+      "wrong_label": 21,
+      "no_match": 124
+    },
+    "body only | top-down": {
+      "correct": 48,
+      "wrong_label": 100,
+      "no_match": 166
+    }
+  },
+  "band_grid_correct": [
+    {
+      "band": 0.1,
+      "full: footer>header | bottom-up": 314,
+      "no footer: header | bottom-up": 105,
+      "body only | bottom-up": 133,
+      "full: footer>header | top-down": 264,
+      "no footer: header | top-down": 105,
+      "body only | top-down": 133
+    },
+    {
+      "band": 0.15,
+      "full: footer>header | bottom-up": 314,
+      "no footer: header | bottom-up": 190,
+      "body only | bottom-up": 48,
+      "full: footer>header | top-down": 264,
+      "no footer: header | top-down": 169,
+      "body only | top-down": 48
+    },
+    {
+      "band": 0.2,
+      "full: footer>header | bottom-up": 314,
+      "no footer: header | bottom-up": 204,
+      "body only | bottom-up": 34,
+      "full: footer>header | top-down": 264,
+      "no footer: header | top-down": 183,
+      "body only | top-down": 34
+    },
+    {
+      "band": 0.25,
+      "full: footer>header | bottom-up": 314,
+      "no footer: header | bottom-up": 222,
+      "body only | bottom-up": 16,
+      "full: footer>header | top-down": 264,
+      "no footer: header | top-down": 201,
+      "body only | top-down": 16
+    }
+  ]
+}

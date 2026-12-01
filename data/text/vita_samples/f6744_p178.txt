@@ -1,0 +1,79 @@
+Scenario 4: Sonya Ivanov
+Use the following information to prepare 2025 Form 1040-NR.
+
+• Sonya Ivanov is a resident of Bulgaria (visa number 38755219). She arrived in the United States in F-1
+  immigration status on September 1, 2023 as a full-time student. Sonya is 26 years old, single, born on July
+  11, 1998. Her address in Bulgaria is Vna 74117 Varna, Grand Mol Varna, 9021 Bulgaria.
+• Sonya has not taken any steps to apply for permanent residence in the United States. Sonya did not file a
+  Form 1040-NR in 2024 as she did not work that year. She started a new job with the university bookstore
+  on January 20, 2025.
+• If she is entitled to a refund, she wants a direct deposit to her checking account. The routing number is
+  789654321 and the account number is 011233456789. She will not be taxed by the Bulgarian government
+  on the income she has earned in the United States. Assume Sonya has already completed her Form 8843,
+  and prepare her federal income tax return with the following Form W-2. College Town University reports all
+  student income on Form W-2. Miss Ivanov failed to respond to the university in time for them to properly
+  issue Form 1042-S for her treaty-exempt income. However, she is still entitled to take her treaty benefit on
+  her tax return instead.
+• After completing the required tax form, review the scenario and resource materials, and answer each of the
+  test questions.
+
+                                            a Employee’s social security number    For Official Use Only
+        22222               VOID                     XXX-XX-XXXX                   OMB No. 1545-0008
+      b Employer identification number (EIN)                                                        1 Wages, tips, other compensation               2 Federal income tax withheld
+                                          XX-XXXXXXX                                                                 24,000.00                                         2,500.00
+      c Employer’s name, address, and ZIP code                                                      3 Social security wages                         4 Social security tax withheld
+
+         College Town University
+                                                                                                    5 Medicare wages and tips                       6 Medicare tax withheld
+         23 Southwest Street
+         Your City, Your State XXXXX
+                                                                                                    7 Social security tips                          8 Allocated tips
+
+
+      d Control number                                                                              9                                           10 Dependent care benefits
+
+
+      e Employee’s first name and initial        Last name                                 Suff.   11 Nonqualified plans                        12a See instructions for box 12
+                  Sonya                                      Ivanov                                                                             C
+                                                                                                                                                o
+                                                                                                                                                d
+                                                                                                                                                e
+
+                                                                                                   13    Statutory   Retirement   Third-party   12b
+                                                                                                         employee    plan         sick pay      C
+                2375 Linwood Blvd.                                                                                                              o
+                                                                                                                                                d
+                                                                                                                                                e
+
+                Your City, Your State XXXXX                                                        14 Other                                     12c
+                                                                                                                                                C
+                                                                                                                                                o
+                                                                                                                                                d
+                                                                                                                                                e
+
+                                                                                                                                                12d
+                                                                                                                                                C
+                                                                                                                                                o
+                                                                                                                                                d
+                                                                                                                                                e
+
+      f Employee’s address and ZIP code
+     15 State    Employer’s state ID number             16 State wages, tips, etc. 17 State income tax        18 Local wages, tips, etc. 19 Local income tax              20 Locality name
+      YS               XX-XXXXXXX                             24,000.00               1,500.00
+
+
+
+
+    Form   W-2 Wage and Tax Statement                                               2025                                     Department of the Treasury—Internal Revenue Service
+                                                                                                                                     For Privacy Act and Paperwork Reduction
+                                                                                                                                     Act Notice, see the separate instructions.
+    Copy A—For Social Security Administration. Send this entire page with
+    Form W-3 to the Social Security Administration; photocopies are not acceptable.                                                                                      Cat. No. 10134D
+
+                                                     Do Not Cut, Fold, or Staple Forms on This Page
+
+
+
+
+                                                                                           173
+

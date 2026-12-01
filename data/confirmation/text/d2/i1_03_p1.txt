@@ -1,0 +1,42 @@
+  Vindhya Commercial Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                BWRZB1041G                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Vivaan Banerjee                            Address                          Plot 14, Sector 7, Pune, Maharashtra 411014
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted      Total TDS deposited
+
+  1         Ashoka Precision Components Limited                          ZZZZ78985L                           4,18,931.00              32,698.20               32,698.20
+
+  2         Tamraparni Digital Services Private Limited                  ZZZZ42945X                          21,46,784.00             1,43,302.44            1,43,302.44
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted            TDS deposited
+
+  1         194A            28-Jun-2025                F                   10-Jul-2025                        1,04,732.75               8,174.55                8,174.55
+
+  2         194A            19-Sep-2025                F                   17-Oct-2025                        1,04,732.75               8,174.55                8,174.55
+
+  3         194A            02-Dec-2025                F                   05-Jan-2026                        1,04,732.75               8,174.55                8,174.55
+
+  4         194J            03-Mar-2026                F                   10-Apr-2026                        1,04,732.75               8,174.55                8,174.55
+
+  5         194A            04-Jun-2025                F                   19-Jul-2025                        5,36,696.00              35,825.61               35,825.61
+
+  6         194A            17-Sep-2025                F                   05-Oct-2025                        5,36,696.00              35,825.61               35,825.61
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

@@ -1,0 +1,28 @@
+INVOICE
+
+INVOICE # 8Y1M54-440
+Date: 20-Jul-1996
+
+SHIP_TO:
+
+Jacob Allen
+
+25282 Cynthia Mission
+
+East Jacob, Hl 69768 US
+Tel:+(760)022-2945
+Email:lawrencebrian@example.net
+Site:https:wow.stephens-tanner.com!
+
+y Amount
+5.00 Interest. 61.52 307.60,
+00 ___ Many fall strong nation. 93.63 93.63
+2.00 Ball second. 132.18
+3.00 Anyone. _ 254.04
+
+Total in words: eight hundred and - ‘SUB_TOTAL : 787.45 USD
+ten point zero two
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intorest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.

@@ -1,0 +1,21 @@
+INVOICE
+
+Invoice number INV/48-44/201
+Date: 25-Aug-1995
+Due Date : 22-Sep-1996
+
+Of carry standard $9.14 5.00 $45.70
+Attention author candidate. $81.20 4.00 $324.80
+
+DISCOUNT(2.72%): (-) 10.08
+‘SUB_TOTAL : 370.50 EUR
+TAXVAT (5.21%): 19.32 EUR
+
+TOTAL : 382.11 EUR
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+Note:
+
+This order is shipped through blue art FAutigt oe xample.org

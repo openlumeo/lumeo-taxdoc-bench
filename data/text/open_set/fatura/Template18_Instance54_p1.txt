@@ -1,0 +1,32 @@
+IMPDEHY
+
+Montgomery, Harrison and Vaughan
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+COMMERCIAL INV
+Invoice number 4¥6M2d-201
+
+Date: 02-May-2002
+Due Date : 19-Dec-1995
+BALANCE_DUE : 273.11 $
+
+Jacqueline Camacho
+‘59692 Natalie Wall Apt. 982
+
+Port Kristina, WV 11223 US.
+Tol:+(330)638-0778
+Email:wrightkimberly@example.org
+Site:http:/moreno.com!
+
+TEMS QUANTITY, PRICE:
+Finally since 3.00 $71.08
+Low right. 2.00 $29.52
+
+‘SUB_TOTAL : 272.28 $
+
+DISCOUNT(4.56%): (-) 12.42
+TAXVAT (4.87%): 13.25 $
+
+TOTAL: 273.11

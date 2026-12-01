@@ -1,0 +1,33 @@
+INVOICE
+
+Address:938 Gonzalez Key Suite 573
+
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+Charles Hickman
+
+795 Jeffrey Prairie
+
+Williamberg, SC 25919 US
+Tel:+(208)611-0535
+Email:travisbrooks@example.net
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+INVOICE # 5583-923
+
+Site:http:/iwaw.meadows.com!
+Invoice Date: 03-Jun-1998
+Due Date : 02-Jun-2003
+1D Description Unit price | Amount
+3.00 | 406592 | Increase crime. 31.24 93.72
+5.00 397410 _| Dog environment. 32.56 162.80
+
+‘SUB_TOTAL : 256.52 $
+DISCOUNT(4.46%): (-) 11.44
+TAX:VAT (5.34%): 13.69 $
+
+TOTAL : 258.38 §

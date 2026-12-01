@@ -1,0 +1,78 @@
+‘a Employee's social security number
+90-45-6789
+b Employer identification number (EIN)
+12-3456789
+© Employer's name, address, and ZIP code
+Starbucks
+
+401 Cape Canaveral Way
+Cape Canaveral, FL 32920
+
+‘Control number
+
+@ Employee's first name and initial Last name’
+Jimny
+
+389 Davant Street
+Cape Canaveral, CA 94117
+
+1 Employee's address and ZIP code
+75 State Employer's state ID number
+
+rom W 2 Wage and Tax Statement
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+
+This information is being furnished to the Internal Revenue Service.
+
+76 State wages, tips, etc.] 17 State income tax
+
+Safe, accurate,
+‘OMB No. 1545-0029 FAST! Use
+
+7 Wages, tips, other compensation
+54,600
+
+3 Social security wages
+54,600
+
+Medicare wages and tips
+54,600
+
+7 Social security tips
+
+‘Suff. | 11 Nonqualified plans
+
+Farement— Thwe-party
+sick
+
+14 Other
+
+e0e5
+
+78 Local wages, tips, etc.] 19 Local income tax
+
+Visit the IRS website at
+www.irs.gov/efile.
+
+2 Federal income tax withheld
+4,510
+
+4 Social security tax withheld
+3,385
+
+6 Medicare tax withheld
+791
+
+8 Allocated tips
+
+40 Dependent care benefits
+‘2a See instructions for box 12
+
+2c
+
+2d
+caso! |546
+
+20 Locality name
+
+Department of the Treasury—Internal Revenue Service

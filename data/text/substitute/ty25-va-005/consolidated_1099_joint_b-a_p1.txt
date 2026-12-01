@@ -1,0 +1,17 @@
+                                                                 Meridian Harbor Investments
+  2025 Consolidated Form 1099 Tax Statement                               Account 3952-1490
+  Recipient: Married Withholdingtest          Recipient TIN: XXX-XX-6872
+
+
+  Summary of reportable income
+     Form                                Description                                             Amount
+
+     Form 1099-INT                       Interest Income                                                  11.00
+
+     Form 1099-DIV                       Dividends and Distributions                                      14.00
+
+     Form 1099-B                         Proceeds From Broker and Barter Exchange Transactions            21.00
+
+
+
+

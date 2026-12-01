@@ -1,0 +1,24 @@
+INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com \riveles number INV/1e-45/964
+
+Date: 16-Aug-2007
+
+‘Support every. 5.00 73.36 366.80
+Bill audience catch. 6.00 39.73 238.38
+
+‘SUB_TOTAL : 605.18 USD
+TAX:VAT (6.35%): 38.41 USD
+TOTAL : 618.48 USD
+
+Bank Name _ State Bank of USA.
+Branch Name Raf CAMP
+
+Bank Account Number 13342867
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US
+

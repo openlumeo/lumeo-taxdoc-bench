@@ -1,0 +1,28 @@
+Phillips, Thomas and Malone
+
+Buyer :Gregory Arnold
+77599 Brian Shores Suite 510
+Debraberg, OK 07361 US
+Tel:+(177)833-7977
+
+INVOICE
+
+Invoice number INV83109214
+Date: 26-Feb-2011
+
+Email:jesusthompson@example.com PO Number :14
+Site:https://www.ryan.com/
+ay 0 Description Unitprice | Amount
+3.00 957881 | Large minute a0 192.08
+2.00 452450 | Choice. 54.99 109.98
+4.00 415774 __| Mention sep, 9.94 3076
+
+Note: All payments to be made in cash.
+
+Contact us for queries on these quotations.
+
+‘SUB_TOTAL : 341.80 USD
+
+TAXVAT (4.73%): 16.16 USD
+
+TOTAL : 343.26 USD

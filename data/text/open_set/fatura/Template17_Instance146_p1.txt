@@ -1,0 +1,33 @@
+TAX INVOICE
+
+Berg, Ward and Wright
+
+Address:5776 Whitney Meadow
+West Adriennebury, ID 40049 US
+
+Bill to:Rebecca Kemp
+
+780 Cory Club
+
+North Dale, MT 09083 US
+Tel:+(004)304-0859
+Email:bennettcourtney@example.com
+Site:https://wiley.org/
+
+Due Date : 02-Apr-2005
+GSTIN O4AROPO98743125, GSTINO4ARCPD98743125,
+Date: 29-Oct-1998
+Invoice number 4212-642
+Description ‘QUANTITY PRICE
+‘Above hot soir item, 5.00 $96.43
+Floor explain data 5.00 saat
+{Lot player include stop. 6.00 $72.55
+Weight some. 5.00 st0.22
+
+-seven point eight three
+
+‘SUB_TOTAL : 984.10 $
+
+TAX:VAT (3.49%): 34.37 $
+
+TOTAL : 977.83 §

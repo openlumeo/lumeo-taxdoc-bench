@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              OCKZM6449F
+
+                Aadhaar Number                                              XXXX XXXX 3844
+
+                Name of Assessee                                            TARA MENON
+
+                Date of Birth                                               02/01/1971
+
+                Mobile Number                                               XXXXXX2025
+
+                E-mail Address                                              tXXXXXXX@example.in
+
+                Address                                                     Unit 5B, Tech Park Road, Pune, Maharashtra - 411014
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     BRAHMAPUTRA LOGISTICS PRIVATE LIMITED           12                19,60,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ24468Y)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                   28,516.00
+                                                                                                    NARMADA SAHAKARI BANK (ZZZZ04365F)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     NARMADA SAHAKARI BANK                           2                   28,841.00
+
+            2           SFT-005                 Purchase of time deposits                           NARMADA SAHAKARI BANK                           1                  8,09,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                   21,053.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

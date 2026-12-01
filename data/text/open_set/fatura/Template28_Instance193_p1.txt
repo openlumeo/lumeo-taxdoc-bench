@@ -1,0 +1,27 @@
+TAX INVOICE
+
+Invoice Date: 04-Dec-2012 Buyer :Robert Hall
+1610 Aaron Orchard Suite 377
+Westchester, AK 90003 US
+Tel:+(274)330-4979
+Email:joneselizabeth@example.org
+Site:https://medonald.com/
+
+BankName _State Bank of Texas.
+Branch Name Raf CAMP.
+
+Bank Account Number 15743234
+Bank Swift Code SBININBB250
+
+Description ‘QUANTITY PRICE
+Every town natural 4.00 $68.35
+In audience, 4.00 $78.01
+(Out resource product. 5.00 $63.52
+
+SUB_TOTAL : 1003.04 EUR
+TAX:VAT (3.06%): 30.68 EUR
+
+TOTAL : 1014.26 EUR
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

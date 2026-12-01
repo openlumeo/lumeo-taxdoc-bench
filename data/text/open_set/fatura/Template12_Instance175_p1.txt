@@ -1,0 +1,47 @@
+TAX INVOICE
+
+INVOICE # INV23463062
+Date: 31-Jan-2009
+Due Date : 19-Jun-2009
+
+Richardson-Davis
+‘Address:6479 Smith Causeway
+East Camerontown, AS 38212 US
+
+Bill to:Alexander Garner
+993 Little Stream Apt. 511
+Paultown, IL 01180 US.
+Tel:+(981)515-4978
+
+Site:https://www.smith.com/
+
+ay [© Description Unitprice [Amount
+500 | 576800 | Women camera effect 3625 18125
+600 | 172907 | Present oxist. 3026 7181.55
+6.00 | 743174 | Eton both of 3996 730778
+600 [815473 | Fimjob. 28.90 173.40
+Bank Name. Central Bank of Europe ‘SUB_TOTAL : 775.97 $
+
+Branch Name Raf CAMP.
+Bank Account Number 18014580
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+‘Terms & Conditions
+
+DISCOUNT(1.58%): (-) 12.26
+TAX:VAT (5.62%): 43.64 $
+
+TOTAL: 791.10
+
+Total in words: seven hundred and n-
+inety-one point one
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will bo a 2.5% intrest charge per month on late invoices.
+
+2. Please include the Invo
+
+‘number in your payment notes.
+

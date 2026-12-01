@@ -1,0 +1,24 @@
+TAX INVOICE
+
+Date: 05-Jul-2014
+
+INVOICE # 6Y3M7d-155
+
+BILL_TO: SHIP_TO:
+‘Andrew Leo Thomas Smith
+
+911 Allen Burg 42216 Howell Extension
+
+West Deanstad, ID 92009 US Port Rickymouth, IL 19710 US
+Tel:+(440)718-9632 Tel:+(960)809-6229
+Email:mariawagner@example.net Email:wooddana@example.org
+Site:https:/iwww.agullar.com/ si valentine.net!
+
+GSTIN Code
+‘T2ABCDEI24322E4
+LID Description. Unit price | Amount
+4.00 |372997 | Quickly price. 93.19 372.76
+2.00 | 484178 | Forget surface. 81.30 162.60
+5.00 | 993852 | Door reach mair 33.89 169.45
+1035 _| Culture statement. 82.80 165.60
+

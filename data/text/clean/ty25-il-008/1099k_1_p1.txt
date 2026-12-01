@@ -1,0 +1,42 @@
+                                                                    CORRECTED (if checked)
+ FILER’S name, street address, city or town, state or province, country, ZIP    FILER’S TIN                   OMB No. 1545-2205
+ or foreign postal code, and telephone no.                                      12-3456789                                             Payment Card and
+K Payer
+1427 W Chase Ave
+                                                                                PAYEE’S TIN                   Form   1099-K                  Third Party
+Chicago, IL 60626                                                               900-45-6789
+                                                                                1a Gross amount of payment
+                                                                                                               (Rev. March 2024)               Network
+                                                                                   card/third party network
+                                                                                   transactions                 For calendar year          Transactions
+                                                                                $ 1,200                               2025
+
+                                                                                1b Card Not Present           2 Merchant category code
+                                                                                   transactions                                                              Copy B
+ Check to indicate if FILER is a (an):     Check to indicate transactions       $                                                                         For Payee
+                                           reported are:
+  Payment settlement entity (PSE)           Payment card                        3 Number of payment           4 Federal income tax
+                                                                                  transactions                  withheld                          This is important tax
+  Electronic Payment Facilitator                                                                                                                      information and is
+  (EPF)/Other third party                   Third party network                                               $6                                      being furnished to
+ PAYEE’S name                                                                   5a January                    5b February                             the IRS. If you are
+                                                                                                                                                        required to file a
+Wanda ILATSA                                                                    $                             $                                    return, a negligence
+                                                                                5c March                      5d April                                   penalty or other
+                                                                                                                                                        sanction may be
+ Street address (including apt. no.)                                            $                             $                                       imposed on you if
+1410 Chicago Ave                                                                5e May                        5f June                                    taxable income
+                                                                                                                                                        results from this
+                                                                                $                             $                                     transaction and the
+                                                                                5g July                       5h August                          IRS determines that it
+                                                                                                                                                           has not been
+ City or town, state or province, country, and ZIP or foreign postal code       $                             $                                                reported.
+Evanston, IL 60201                                                              5i September                  5j October
+ PSE’S name and telephone number                                                $                             $
+                                                                                5k November                   5l December
+                                                                                $                             $
+ Account number (see instructions)                                              6 State                       7 State identification no.       8 State income tax withheld
+                                                                                IL                            123456789                        $4
+                                                                                                                                               $
+Form 1099-K (Rev. 3-2024)                (Keep for your records)               www.irs.gov/Form1099K              Department of the Treasury - Internal Revenue Service
+

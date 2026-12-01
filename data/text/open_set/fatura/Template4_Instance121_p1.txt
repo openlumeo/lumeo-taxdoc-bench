@@ -1,0 +1,28 @@
+Huff-Bryan
+
+Address:2180 Michael Ridges Apt. 385
+Port Lindsey, MP 98258 US
+
+INVOICE
+
+BILL_TO:
+‘Chery! Nas
+42995 Kelsey Hollow Apt. 317
+New Shawnbury, MH 56418 US
+34(271)473-0437
+‘oodshawn@example.com
+
+TOTAL : 379.38 EUR
+
+Due Date : 21-Nov-2003
+
+Invoice Date: 03-Jul-1994
+
+| Description
+
+‘QUANTITY
+
+SUB_TOTAL : 376.70 EUR
+DISCOUNT(1.62%): (-) 6.1
+
+‘Thank you for your business!

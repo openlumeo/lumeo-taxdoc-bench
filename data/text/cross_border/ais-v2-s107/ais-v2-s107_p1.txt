@@ -1,0 +1,58 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          KABIR DESAI | PAN SSWZD2524Y | Aadhaar XXXX XXXX 5750
+
+          TDS-192 Salary received (Section 192)
+          Information source: TAMRAPARNI DIGITAL SERVICES PRIVATE LIMITED (ZZZZ85731S)                     Reported on: 23/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           07/07/2023                                     6,37,500.00            63,750.00            63,750.00   Active        6,37,500.00          6,37,500.00     -
+
+2           Q2           07/10/2023                                     6,37,500.00            63,750.00            63,750.00   Active        6,37,500.00          6,37,500.00     -
+
+3           Q3           24/01/2023                                     6,37,500.00            63,750.00            63,750.00   Active        6,37,500.00          6,37,500.00     -
+
+4           Q4           25/04/2024                                     6,37,500.00            63,750.00            63,750.00   Active        6,37,500.00          6,37,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: GODAVARI URBAN BANK (ZZZZ15877V)             Reported on: 21/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           15/07/2023                                       18,187.00             1,819.00             1,819.00   Active          18,187.00           18,187.00      -
+
+2           Q2           19/10/2023                                       18,187.00             1,819.00             1,819.00   Active          18,187.00           18,187.00      -
+
+3           Q3           02/01/2023                                       18,187.00             1,819.00             1,819.00   Active          18,187.00           18,187.00      -
+
+4           Q4           11/04/2024                                       18,187.00             1,819.00             1,819.00   Active          18,187.00           18,187.00      -
+
+
+          SFT-016 Interest income
+          Information source: GODAVARI URBAN BANK          Reported on: 06/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           22/07/2023                                       36,498.00                 0.00                 0.00   Active          36,498.00           36,498.00      -
+
+2           Q2           03/10/2023                                       36,498.00                 0.00                 0.00   Active          36,498.00           36,498.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: GODAVARI URBAN BANK          Reported on: 25/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           26/07/2023                                     1,24,000.00                 0.00                 0.00   Active        1,24,000.00          1,24,000.00     -
+
+
+          SFT-015 Dividend income
+          Information source: REGISTRAR AND TRANSFER AGENT              Reported on: 20/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           25/07/2023                                          273.00                 0.00                 0.00   Active            273.00               273.00      -
+
+2           Q2           15/10/2023                                          273.00                 0.00                 0.00   Active            273.00               273.00      -
+
+3           Q3           10/01/2023                                          273.00                 0.00                 0.00   Active            273.00               273.00      -
+
+
+
+

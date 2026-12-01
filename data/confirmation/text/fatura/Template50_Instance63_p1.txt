@@ -1,0 +1,57 @@
+BILL_To:
+Keith Ortiz
+
+‘Stein-Fernandez
+
+INVOICE
+
+Date: 30-Aug-2004
+
+811 Franklin Port Suite 241,
+
+‘Address:0344 Jonathan Club
+Port Patriciashire, PW 72063 US
+Emailwi
+
+Davidbury, GU 15274 US
+Tel:+(359)134-9631
+lee@example.net
+
+Due Date : 01-Feb-2000
+
+Site:http:/iwww johnson.biz}
+
+Item Price
+Without film production which. 58.63,
+News huge. 6.32
+
+Bed simple follow. 34.31
+
+Terms & Conditions:
+4. Please send payment within 8 days of receiving this invoice.
+‘There willbe a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+‘Thank you for your business!
+
+Bank Name Central Bank of Europe
+Branch Name Raf CAMP.
+
+Bank Account Number 19350030
+
+Bank Swift Code SBININBB250
+
+Quantity Amount
+2.00 117.26
+1.00 6.32
+2.00 68.62
+
+‘SUB_TOTAL : 192.20 USD
+DISCOUNT(4.52%): (-) 8.69
+TAX:VAT (6.94%): 13.35 USD
+TOTAL : 203.03 USD
+
+Total in words: two hundred and thr-
+ee point zero three
+
+Email:houstonjoyce@example.net

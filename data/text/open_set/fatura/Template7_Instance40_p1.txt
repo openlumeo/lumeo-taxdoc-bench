@@ -1,0 +1,27 @@
+White and Sons
+
+Email:cpetersen@example.com
+
+www.WhiteandSons.org
+
+INVOICE
+
+Bill to:James West INVOICE ID INV46184304
+95191 Dominguez Glen Suite 377
+
+Lopezland, NM 39520 US Invoice Date: 05-Sep-2009
+Tel:+(885)274-9214 Due Date : 03-Mar-2015
+Email:george64@example.org
+Site:https://www.randolph-white.com/
+
+TEMS (QUANTITY, PRICE:
+
+When language, 4.00 369,70
+Lawyer American sign pick 2.00 $95.19
+‘Occur water production. 6.00 $3075
+
+‘SUB_TOTAL : 653.68 $
+
+GST(9%) : 58.83,
+
+TOTAL : 672.17

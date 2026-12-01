@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN XCMZM5871A | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           XCMZM5871A                                         Name                      Nisha Mehta
+
+  Date of birth                 08/05/1985                                         Mobile number             ******5524
+
+  E-mail address                a*****@example.in                                  Address                   No. 9, Temple Street, Pune, Maharashtra 411014
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                      COUNT      AMOUNT                STATUS
+
+  1               TDS-192                                                            Brahmaputra Logistics Private Limited        12          33,84,026.00    Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ64437A)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                      4             12,435.00    Active
+                                        securities                                   (ZZZZ54024L)
+
+
+
+

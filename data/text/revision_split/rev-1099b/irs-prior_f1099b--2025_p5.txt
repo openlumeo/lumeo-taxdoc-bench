@@ -1,0 +1,42 @@
+Instructions for Recipient
+Brokers and barter exchanges must report proceeds from (and in               Box 1b. This box may be blank if box 5 is checked or if the securities
+some cases, basis for) transactions to you and the IRS on Form               sold were acquired on a variety of dates. For short sales, the date
+1099-B. Reporting is also required when your broker knows or has             shown is the date you acquired the security delivered to close the
+reason to know that a corporation in which you own stock has had a           short sale.
+reportable change in control or capital structure. You may be required       Box 1c. Shows the trade date of the sale or exchange. For short
+to recognize gain from the receipt of cash, stock, or other property         sales, the date shown is the date the security was delivered to close
+that was exchanged for the corporation’s stock. If your broker               the short sale. For aggregate reporting in boxes 8 through 11, no entry
+reported this type of transaction to you, the corporation is identified in   will be present.
+box 1a.
+                                                                             Box 1d. Shows the cash proceeds, reduced by any commissions or
+Recipient’s taxpayer identification number (TIN). For your                   transfer taxes related to the sale, for transactions involving stocks,
+protection, this form may show only the last four digits of your TIN         debt, commodities, forward contracts, non-Section 1256 option
+(social security number (SSN), individual taxpayer identification            contracts, or securities futures contracts. May show the proceeds
+number (ITIN), adoption taxpayer identification number (ATIN), or            from the disposition of your interest(s) in a widely held fixed
+employer identification number (EIN)). However, the issuer has               investment trust. May also show the aggregate amount of cash and
+reported your complete TIN to the IRS.                                       the fair market value (FMV) of any stock or other property received in a
+Account number. May show an account or other unique number the               reportable change in control or capital structure arising from the
+payer assigned to distinguish your account.                                  corporate transfer of property to a foreign corporation. Losses on
+CUSIP number. Shows the CUSIP (Committee on Uniform Security                 forward contracts or non-Section 1256 option contracts are shown in
+Identification Procedures) number or other applicable identifying            parentheses. This box does not include proceeds from regulated
+number.                                                                      futures contracts or Section 1256 option contracts. Report this
+                                                                             amount on Form 8949 or on Schedule D (Form 1040) (whichever is
+FATCA filing requirement. If the FATCA filing requirement box is             applicable) as explained in the Instructions for Schedule D (Form
+checked, the payer is reporting on this Form 1099 to satisfy its             1040).
+account reporting requirement under chapter 4 of the Internal
+Revenue Code. You may also have a filing requirement. See the                Box 1e. Shows the cost or other basis of securities sold. If the
+Instructions for Form 8938.                                                  securities were acquired through the exercise of a noncompensatory
+                                                                             option granted or acquired on or after January 1, 2014, the basis has
+Applicable checkbox on Form 8949. Indicates where to report this             been adjusted to reflect your option premium. If the securities were
+transaction on Form 8949 and Schedule D (Form 1040), and which               acquired through the exercise of a noncompensatory option granted
+checkbox is applicable. See the instructions for your Schedule D             or acquired before January 1, 2014, your broker is permitted, but not
+(Form 1040) and/or Form 8949.                                                required, to adjust the basis to reflect your option premium. If the
+Box 1a. Shows a brief description of the item or service for which           securities were acquired through the exercise of a compensatory
+amounts are being reported. For regulated futures contracts and              option, the basis has not been adjusted to include any amount related
+forward contracts, “RFC” or other appropriate description may be             to the option that was reported to you on a Form W-2. If box 5 is
+shown. For Section 1256 option contracts, “Section 1256 option” or           checked, box 1e may be blank. See the Instructions for Form 8949,
+other appropriate description may be shown. For a corporation that           the Instructions for Schedule D (Form 1040), or Pub. 550 for details.
+had a reportable change in control or capital structure, this box may
+                                                                                                                 (Continued on the back of Copy 2.)
+show the class of stock as C (common), P (preferred), or O (other).
+

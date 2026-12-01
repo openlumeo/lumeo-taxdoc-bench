@@ -1,0 +1,36 @@
+King, Richards and Roy
+
+Email:smithjeffrey@example.net
+Buyer :Jane James
+
+556 John Plaza
+
+New Christine, SC 40984 US
+Tel:+(169)290-0072
+Email:Iscott@example.com
+Site:http:/wilson.com/
+
+Item
+
+Billion social.
+Financial month.
+Buy dog
+
+Total in words: two hundred and elev-
+‘en point three eight
+
+INVOICE
+
+INVOICE ID 7568-390
+
+Note:
+This order is shipped through blue dart courier
+
+Invoice Date: 27-Feb-1996
+
+Price Quantity Amount
+32.18 3.00 96.54
+5.72 5.00 28.60
+79.38 1.00 79.38
+
+TOTAL : 211.38 EUR

@@ -1,0 +1,37 @@
+Duran, Morgan and Lopez
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+GSTIN 336SPTNO37LG120
+
+‘563 Steven Forge
+Banksburgh, Ri 15398 US
+Tel:+(739)930-3005
+Email:ddalton@example.com
+Sitezhttpsi//carpenter.com/
+
+GSTIN 22AAAAADOO0A125,
+
+Invoice Date: 20-May-2005
+
+INVOICE
+
+Invoice number INV/80-44/469
+
+Due Date : 11-Dec-1994
+
+TEMS (QUANTITY, PRICE,
+Their keep prepare, 6.00 $20.48
+College phon. 2.00 $5831
+‘Glose growth summer. 4.00 $76.06
+Interesting ton value 3.00 S176
+‘Adult which, 2.00 $6071
+
+‘SUB_TOTAL : 682.44 EUR
+
+GST(18%) : 122.84
+
+BALANCE DUE :
+
+08.34 EUR

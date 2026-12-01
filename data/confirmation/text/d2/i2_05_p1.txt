@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN HOBZK6229G | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           HOBZK6229G                                         Name                      Pooja Kulkarni
+
+  Date of birth                 03/12/1993                                         Mobile number             ******4409
+
+  E-mail address                a*****@example.in                                  Address                   House 11, 2nd Cross, Bengaluru, Karnataka 560037
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                       COUNT    AMOUNT                   STATUS
+
+  1               TDS-192                                                            Sahyadri Medisys Private Limited            12          15,52,652.00       Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ70949C)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                      4            28,226.00       Active
+                                        securities                                   (ZZZZ44494V)
+
+
+
+

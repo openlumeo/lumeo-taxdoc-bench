@@ -1,0 +1,63 @@
+TAX INVOICE
+
+INVOICE # 3Y1MB4-502
+
+BILL_TO:
+David Hart
+
+428 Randall Shore
+
+East Scott, CA 50404 US
+Tel:+(082)701-9977
+Email:rayshelby@example.net
+Site:http:/simmons.com!
+
+irems
+ski
+
+Employee student
+Produce meeting series.
+Maybe design,
+
+Increase go.
+
+Bank Name State Bank of India
+Branch Name Raf CAMP.
+
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+Date: 21-Jul-2004
+
+‘quanty
+
+6.00
+
+3.00
+
+200
+
+3.00
+
+3.00
+
+Morton-Leach
+
+‘Address:98324 Espinoza View
+North Olivia, NY 66612 US
+
+PRICE TAK AMOUNT
+$50.00 $000 $300.00
+$7973 $000 $239.19
+$3645 $0.00 s7290
+
+$6435 $000 $193.08
+$3814 $000 sit4ae
+
+‘SUB_TOTAL : 919.59 $
+
+TAX:VAT (4.36%): 40.07 $
+
+TOTAL : 946.05 §

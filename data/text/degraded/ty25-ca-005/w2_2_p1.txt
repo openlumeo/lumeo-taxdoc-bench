@@ -1,0 +1,80 @@
+a Employee's social security number
+90-45-6789
+b Employer identification number (EIN)
+12-3456789
+] Employer's name, address, and ZIP code
+Temp agency
+
+222 California Ave
+San Francisco, CA 94102
+
+‘d Control number
+
+Last name
+‘Slone
+
+"@ Employee's first name and initial
+Salvester
+
+1111 Grove Park Rd
+Los Angeles, CA 90210
+
+f Employee's address and ZIP code
+75 State Employer's state ID number
+
+34,000
+
+tore W. 2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+76 State wages, tips, etc.| 17 State income tax
+
+Safe, accurate,
+FAST! Use
+
+‘OMB No. 1545-0029
+T Wages, tips, other compensation
+34,000
+"3 Social security wages
+40,000
+& Medicare wages and tips
+40,000
+7 Social security tips
+
+9
+Suff.| 11 Nonqualified plans
+San Faremen—Tara-party
+13 Srpoyee sick pay
+14 Other
+
++ file
+
+Visit the IRS website at
+www.irs.gov/efile
+
+2 Federal income tax withheld
+3,400
+
+4 Social security tax withheld
+2,480
+
+@ Medicare tax withheld
+580
+
+8 Allocated tips
+
+JO Dependent care benefits
+
+{2a See instructions for box 12
+12b
+1
+
+2c
+
+t2d
+
+TB Local wages. tips, etc.| 19 Local income tax | 20 Locality name!
+
+Department of the Treasury—Interal Revenue Service

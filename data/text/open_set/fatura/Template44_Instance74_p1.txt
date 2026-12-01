@@ -1,0 +1,24 @@
+TAX INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com INVOIGE ID SYpMSH 305:
+
+Invoice Date: 29-Jul-2014
+
+‘So morning benefit. 4.00 20.86 83.44
+Act smile space. 3.00 74.40 223.20
+
+‘SUB_TOTAL : 306.64 $
+TAXVAT (3.11%): 9.53 §
+TOTAL: 305.71 §
+
+BankName _ State Bank of Europe
+Branch Name Raf CAMP
+
+Bank Account Number 11318864
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US
+

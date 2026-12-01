@@ -1,0 +1,43 @@
+  Sindhu Federal Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                PAOZK0198S                                 Current status of PAN               Active
+
+  Financial Year                                2025-26                                    Assessment Year                     2026-27
+
+  Name of assessee                              Diya Kulkarni                              Address                             Plot 14, Sector 7, Bengaluru, Karnataka
+                                                                                                                               560037
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted          Total TDS deposited
+
+  1         Tamraparni Digital Services Private Limited                  ZZZZ34552Q                          12,84,056.00                1,08,626.66             1,08,626.66
+
+  2         Kalpataru Fintech Services LLP                               ZZZZ10505V                           2,23,479.00                 13,660.56                13,660.56
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited          Tax deducted             TDS deposited
+
+  1         192             18-Jun-2025                F                   10-Jul-2025                        3,21,014.00                 27,156.67                27,156.67
+
+  2         194A            17-Sep-2025                F                   08-Oct-2025                        3,21,014.00                 27,156.67                27,156.67
+
+  3         194A            12-Dec-2025                F                   13-Jan-2026                        3,21,014.00                 27,156.67                27,156.67
+
+  4         192             28-Mar-2026                F                   08-Apr-2026                        3,21,014.00                 27,156.67                27,156.67
+
+  5         194A            18-Jun-2025                F                   06-Jul-2025                             55,869.75               3,415.14                 3,415.14
+
+  6         192             12-Sep-2025                F                   16-Oct-2025                             55,869.75               3,415.14                 3,415.14
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

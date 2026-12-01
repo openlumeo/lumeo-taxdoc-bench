@@ -1,0 +1,45 @@
+  Tungabhadra Bank Limited | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                LCMZM7146L                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Meera Mehta                                Address                          Flat 302, Lotus Residency, Kochi, Kerala
+                                                                                                                            682030
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted       Total TDS deposited
+
+  1         Ashoka Precision Components Limited                          ZZZZ49861G                          24,61,708.00              95,159.32                95,159.32
+
+  2         Tamraparni Digital Services Private Limited                  ZZZZ42679W                          17,43,687.00              92,830.57                92,830.57
+
+  3         Nilgiri Cloudworks Private Limited                           ZZZZ87329X                          20,70,894.00              67,428.56                67,428.56
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted             TDS deposited
+
+  1         194J            17-Jun-2025                F                   15-Jul-2025                        6,15,427.00              23,789.83                23,789.83
+
+  2         194A            19-Sep-2025                F                   27-Oct-2025                        6,15,427.00              23,789.83                23,789.83
+
+  3         194J            10-Dec-2025                F                   02-Jan-2026                        6,15,427.00              23,789.83                23,789.83
+
+  4         192             23-Mar-2026                F                   13-Apr-2026                        6,15,427.00              23,789.83                23,789.83
+
+  5         192             21-Jun-2025                F                   16-Jul-2025                        4,35,921.75              23,207.64                23,207.64
+
+  6         192             23-Sep-2025                F                   27-Oct-2025                        4,35,921.75              23,207.64                23,207.64
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

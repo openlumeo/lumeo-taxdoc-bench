@@ -1,0 +1,29 @@
+INVOICE
+
+Invoice number INV/51-83/097
+Invoice Date: 28-Oct-2021
+
+Di
+6.00 Rock perhaps plant.
+1.00 None information against.
+
+Total in words: two hundred and ninety-
+-five point three three
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intorest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+SHIP_TO:
+Joshua Dominguez
+50307 St
+Douglasfurt, PW 45176 US.
+Tol:+(098)277-9698
+Email:qvilla@example.com
+
+en Villages Suite 588
+
+Site:https:/iwww.martinez.com/
+
+‘SUB_TOTAL : 285.59 $
+

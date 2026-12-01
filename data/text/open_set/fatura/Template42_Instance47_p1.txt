@@ -1,0 +1,35 @@
+TAX INVOICE
+
+White-Owens
+
+Address:84945 Watson Greens Suite 097
+Maryshire, TX 73257 US
+
+PUIGESISIO|
+
+BILL_T0:
+Michao! Willis
+
+4185 Pittman Mountain Apt. 138
+Johnsonbury, MD 89113 US
+Tol:s(756)211-2880
+
+Emait:milleramanda@example.com
+PO Number :06
+
+INVOICE # 8891-199
+
+Invoice Date: 24-Jan-2017
+
+Email:oellis@example.com
+Site:https:liwww.stevens.com/
+Due Date : 13-Apr-2010
+
+Qty Description Unit Price Amount
+
+1.00. ater. 79.54 79.54
+1.00 Medical open. 75.69 75.69
+
+1.00. Activity poor. 37.50 37.50
+15.00 Free cut. 82.33 411.68
+

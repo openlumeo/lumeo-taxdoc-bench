@@ -1,0 +1,26 @@
+COMMERCIAL INVOICE
+
+| aa.
+ay,
+Date: 01-Jun-1994
+Address:05866 Velazquez Mount PO Number 49
+
+North Diane, NJ 20651 US
+Due Date : 30-Aug-2022
+
+Buyer :Megan Hammond
+6836 Jackson River
+Amberburgh, KS 96261 US
+Tel:+(130)763-7051
+Email:yrogers@example.com
+Site:http://www.jones.net!
+
+TEMS QUANTITY, PRICE
+‘Story into ada 3.00 $53.48
+{Gi possible national position, 2.00 $1196
+
+‘SUB_TOTAL : 184.24 USD
+TAX:VAT (3.61%): 6.66 USD
+
+DUE_AMOUNT : 184.93 USD
+

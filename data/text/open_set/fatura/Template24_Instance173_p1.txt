@@ -1,0 +1,47 @@
+INVOICE
+
+Patel-Reid
+
+Address:223 Kristen Mission Suite 986
+Hernandezport, DE 40016 US
+
+Email:rivassarah@example.org
+
+Buyer :Linda Cardenas
+018 Webb Ferry
+
+East Davidton, MS 54389 US
+Tel:+(397)095-7450
+Email:melissa83@ex
+Site:https://mack-bennett.com/
+
+# ID
+
+1 591745
+005324
+859019
+553288
+
+Item name
+Plant later story.
+Two one.
+
+Look,
+
+soln
+
+Religious against space.
+
+Invoice number 3068-454
+Note:Total payment due in 14 days.
+
+Date: 30-May-1999
+
+Quantity Unit price Amount
+
+2.00 $57.97 $115.94
+5.00 $61.43 $307.15
+3.00 $82.74 $248.22
+6.00 $84.05 $504.30
+
+‘SUB_TOTAL : 1175.61 §

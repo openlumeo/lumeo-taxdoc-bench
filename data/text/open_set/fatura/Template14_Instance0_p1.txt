@@ -1,0 +1,32 @@
+TAX INVOICE
+
+Faulkner LLC
+
+Address:841 Marshall Knolls
+Timothystad, SC 63653 US
+INVOICE # INV/S7-22/068
+
+Invoice Date: 17-Jan-2010
+Due Date : 19-Jun-2011
+
+Bill to:Michael Greene
+841 Marshall Knolls
+Timothystad, SC 63653 US
+Tel:+(755)659-2112
+Email:malonejerry@example.net
+
+‘Camera thought board system $55.20 3.00 $165.60
+Cost painting, $2.06 1.00 $2.06
+
+Between character east. $64.60 3.00 $193.80
+‘Sure training program. $55.08 5.00 $275.40
+Beyond police sinale. $66.69 5.00 $333.45
+
+DISCOUNT(2.65%): (-) 25.74
+
+TOTAL : 998.28 USD
+
+Terms & Conditions:
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,

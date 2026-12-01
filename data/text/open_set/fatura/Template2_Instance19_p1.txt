@@ -1,0 +1,41 @@
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Bill to:Jose Lucero
+2672 Vasquez Island Apt. 429
+
+‘South Katrinachester, AL 34140 US
+Tel:+(813)800-1115
+Email:khenderson@example.com
+Site:http://www.guerrero-hampton.com/
+
+Description ‘QUANTITY
+‘Ahead mouth property. 6.00
+‘Themselves. 6.00
+(Can future, 1.00
+Tough. 400
+‘Leader condition bili, 6.00
+
+INVOICE
+
+INVOICE # INV/58-33/914
+Invoice Date: 22-Aug-1999
+
+PRICE
+$65.94
+67-50
+$67.26
+$16.53
+$46.31
+
+‘SUB_TOTAL : 1330.68 §
+
+GST(7%) : 93.45
+
+TOTAL : 1338.68 §

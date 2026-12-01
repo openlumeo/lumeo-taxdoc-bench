@@ -1,0 +1,30 @@
+INVOICE
+
+Date: 22-Dec-1993
+
+Address:05866 Velazquez Mount PO Number :96
+North Diane, NJ 20651 US
+Due Date : 20-May-1994
+
+Buyer :Joanne Powell
+1381 Sampson Parks
+Obrienburgh, PW 04329 US
+Tel:+(920)284-6525
+Email:edwardsdan@example.org
+Site:https://evans.com!
+
+TEMS QUANTITY, PRICE
+‘School guy, 4.00 $22.56
+Foreign range 2.00 $69.90
+wa 4.00 s145t
+
+Tota 2.00 $89.27
+
+vist occur often, 3.00 $582
+
+SUB_TOTAL : 484.08 EUR
+
+TAX:VAT (6.98%): 33.81 EUR
+
+BALANCE_DUE : 500.66 EUR
+

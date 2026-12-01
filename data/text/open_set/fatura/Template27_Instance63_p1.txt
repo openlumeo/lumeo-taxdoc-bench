@@ -1,0 +1,35 @@
+BILL_TO:
+Joff Steele:
+
+064 Justin Knoll
+Houstontown, MN 63206 US
+Tel:+(077)709-9454
+Email:davidé2@example.org
+Site:http:/Imebride-eaton.com!
+
+COMMERCIAL INVOICE
+
+Invoice Date: 01-Jun-2015
+
+INVOICE ID 1Y6M3d-384
+
+SHIP_TO:
+
+Kurt Watts.
+
+12389 Logan Plaza
+
+Courtneyville, PW 76334 US
+
+Tel:+(991)950-8147
+sfoster@example.org
+
+ips:/lwww.johnson.com!
+
+GSTIN Code
+‘T2ABCDEI24322E4
+
+LD Description. Unit price | Amount
+4.00 | 915570 | Bill woman. 62.29 249.16
+5.00 | 836274 | Study away baby debate. 67.59 337.95
+

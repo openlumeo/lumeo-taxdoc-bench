@@ -1,0 +1,50 @@
+Address:61959 Fernando Island Apt. 694
+‘South Jessica, CT 86255 US
+GSTIN: 200X0C0C9424D1Z5
+
+Bill to:Kevin Pham Jr.
+
+4590 Amber Roads
+Ewingport, RI 31628 US
+
+Site:http://www.long.com/
+
+Item
+
+Decade white.
+
+Feel successful our.
+Turn.
+
+Gun improve.
+
+Total in words: one thousand, two hundred ar
+
+INVOICE
+
+INVOICE # INV/26-95/240
+Date: 15-May-2016
+
+SHIP_TO:
+Gregory Harris
+
+'5809 Donald Prairie Apt. 382
+
+East Lisamouth, WA 05681 US.
+Tel:+(450)288-4339
+Email:brittanypayne@example.com
+Site:https:/iwww.brewer-holland.com!
+
+Price Quantity Amount
+92.19 4.00 368.76
+97.39 4.00 389.56
+69.28 6.00 415.68
+20.02 2.00 40.04
+
+TOTAL : 1245.89 EUR
+
+d forty-five point eight nine
+
+Note: All payments to be made in cash.
+
+Contact us for queries on these quotations.

@@ -1,0 +1,38 @@
+TAX INVOICE
+
+Murphy-Gallegos
+
+Address:045 David Walk Suite 362
+East Robert, NV 70596 US
+
+Note:
+a
+
+order is shipped through blue dart courier
+
+Due Date : 24-Sep-2022
+
+INVOICE ID INVi21-18/872
+
+SHIP_TO:
+Stove Lopez
+
+47649 Young Glens Suite 840
+
+Lake Sarah, CA 96375 US
+Tel:+(041)992-5008,
+Email:kimberlymora@example.com
+Site:http:/iwww.green.com/
+
+Date: 18-Nov-1996
+
+TEMS QUANTITY PRICE
+Stage. 2.00 $8485
+Fim public walk 5.00 saa
+
+Total in words: three hundred and thir-
+ty-nine point one three
+
+TAX:VAT (6.62%): 21.62 $
+TOTAL : 339.13 §
+

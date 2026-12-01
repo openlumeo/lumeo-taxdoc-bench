@@ -1,0 +1,67 @@
+ ^Annual Tax Statement^
+
+ File Creation Date^Permanent Account Number (PAN)^Current Status of PAN^Financial Year^Assessment Year^Name of Assessee^Address Line 1^Address Line 2
+ 01-05-2025^QDVZD3318B^ACTIVE^2024-2025^2025-2026^AARAV DESAI^HOUSE 11^KOLKATA
+
+ ^PART-I - Details of Tax Deducted at Source^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)^Total Tax Deducted(Rs.)^Total TDS Deposited(Rs.)
+ 1^NILGIRI CLOUDWORKS PRIVATE LIMITED^ZZZZ08309D^^^^^797004.00^33456.00^33456.00^
+ ^Sr. No.^Section^Transaction Date^Status of Booking^Date of Booking^Remarks^Amount Paid / Credited(Rs.)^Tax Deducted(Rs.)^TDS Deposited(Rs.)
+ ^1^192^30-Apr-2024^F^28-Apr-2024^-^66417.00^2788.00^2788.00^
+ ^2^192^29-May-2024^F^28-May-2024^-^66417.00^2788.00^2788.00^
+ ^3^192^29-Jun-2024^F^28-Jun-2024^-^66417.00^2788.00^2788.00^
+ ^4^192^29-Jul-2024^F^28-Jul-2024^-^66417.00^2788.00^2788.00^
+ ^5^192^29-Aug-2024^F^28-Aug-2024^-^66417.00^2788.00^2788.00^
+ ^6^192^26-Sep-2024^F^28-Sep-2024^-^66417.00^2788.00^2788.00^
+ ^7^192^29-Oct-2024^F^28-Oct-2024^-^66417.00^2788.00^2788.00^
+ ^8^192^29-Nov-2024^F^28-Nov-2024^-^66417.00^2788.00^2788.00^
+ ^9^192^27-Dec-2024^F^28-Dec-2024^-^66417.00^2788.00^2788.00^
+ ^10^192^28-Jan-2025^F^28-Jan-2025^-^66417.00^2788.00^2788.00^
+ ^11^192^25-Feb-2025^F^28-Feb-2025^-^66417.00^2788.00^2788.00^
+ ^12^192^27-Mar-2025^F^28-Mar-2025^-^66417.00^2788.00^2788.00^
+ 2^KAVERI CO-OPERATIVE BANK^ZZZZ59372F^^^^^34892.00^3488.00^3488.00^
+ ^Sr. No.^Section^Transaction Date^Status of Booking^Date of Booking^Remarks^Amount Paid / Credited(Rs.)^Tax Deducted(Rs.)^TDS Deposited(Rs.)
+ ^1^194A^31-Jun-2024^F^28-Jun-2024^-^8723.00^872.00^872.00^
+ ^2^194A^31-Sep-2024^F^28-Sep-2024^-^8723.00^872.00^872.00^
+ ^3^194A^31-Dec-2024^F^28-Dec-2024^-^8723.00^872.00^872.00^
+ ^4^194A^31-Mar-2025^F^28-Mar-2025^-^8723.00^872.00^872.00^
+
+ ^PART-II - Details of Tax Deducted at Source for 15G / 15H^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-III - Details of Transactions under Proviso to section 194B/First Proviso to sub-section (1) of section 194R/ Proviso to sub-section(1) of section 194S/Sub-section (2) of section 194BA^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-IV - Details of Tax Deducted at Source u/s 194IA/ 194IB / 194M/ 194S (For Seller/Landlord of Property/Contractors or Professionals/ Seller of Virtual Digital Asset)^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-V - Details of Transactions under Proviso to sub-section(1) of section 194S as per Form-26QE (For Seller of Virtual Digital Asset)^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-VI - Details of Tax Collected at Source^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-VII - Details of Paid Refund (For which source is CPC TDS. For other details refer AIS at E-filing portal)^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-VIII - Details of Tax Deducted at Source u/s 194IA/ 194IB /194M/194S (For Buyer/Tenant of Property /Person making payment to contractors or Professionals / Buyer of Virtual Digital Asset)^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-IX - Details of Transactions/Demand Payments under Proviso to sub-section(1) of section 194S as per Form 26QE (For Buyer of Virtual Digital Asset)^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+ ^PART-X - TDS/TCS Defaults* (Processing of Statements)^
+ Sr. No.^Name of Deductor^TAN of Deductor^^^^^Total Amount Paid / Credited(Rs.)
+ ^^^^^^^^^^^^^^ No Transactions Present ***********^
+
+
+
+

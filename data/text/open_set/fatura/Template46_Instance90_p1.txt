@@ -1,0 +1,70 @@
+COMMERCIAL INVOICE
+
+INVOICE # INVI37-48/785 Date: 11-Jun-2016
+
+BILL_TO:
+‘Sherri Hooper
+
+3805 Megan Avenue
+
+Kristenmouth, WA 58361 US
+Tel:+(394)949-0168,
+Email:fergusonchristopher@example.org
+Site:https:iwww.barnes.com/
+
+ems ‘quantity
+capital hotel quality receive, 200
+Magazine special national shake 4.00
+Student hard 1.00
+Foreign characte. 4.00
+BankName _State Bank of India
+
+Branch Name Raf CAMP.
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+Due Date : 24-May-1996
+
+Morton-Leach
+
+‘Address:98324 Espinoza View
+
+North Olivia, NY 66612 US
+
+PRICE
+
+star
+
+$96.26
+
+$32
+
+$85.56
+
+SUB_TOTAL : 215.88 EUR
+
+Tax
+
+$30.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+AMOUNT
+
+$29.54
+
+$96.28
+
+$352
+
+$86.56
+
+TAX:VAT (3.88%): 8.38 EUR
+
+TOTAL : 214.76 EUR

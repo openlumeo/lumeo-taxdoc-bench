@@ -1,0 +1,345 @@
+{
+  "rows": 2055,
+  "errors": [],
+  "tiers": {
+    "clean": {
+      "pages": 314,
+      "documents": 264,
+      "groups": 50,
+      "split_pages": {
+        "test": 89,
+        "train": 156,
+        "dev": 69
+      },
+      "gold_labels": {
+        "form-1040": 100,
+        "form-w-2": 56,
+        "form-1099-int": 24,
+        "form-1099-b": 21,
+        "form-1099-div": 20,
+        "form-1099-r": 18,
+        "form-1099-misc": 14,
+        "form-1099-g": 13,
+        "form-1099-nec": 11,
+        "form-1098-t": 10,
+        "form-1098": 7,
+        "form-1098-e": 6,
+        "form-1099-k": 6,
+        "form-w-2g": 5,
+        "form-1099-sa": 3
+      },
+      "owner": {
+        "taxpayer/page": 213,
+        "joint/page": 56,
+        "spouse/page": 33,
+        "unknown/page": 2,
+        "joint/intake": 10
+      },
+      "jurisdiction": {
+        "US-federal": 314
+      },
+      "origin": {
+        "synthetic": 314
+      },
+      "regex_baseline_correct": "314/314",
+      "regex_returns_a_form_id": "314/314",
+      "text_chars_median": 5587
+    },
+    "id_masked": {
+      "pages": 314,
+      "documents": 264,
+      "groups": 50,
+      "split_pages": {
+        "test": 89,
+        "train": 156,
+        "dev": 69
+      },
+      "gold_labels": {
+        "form-1040": 100,
+        "form-w-2": 56,
+        "form-1099-int": 24,
+        "form-1099-b": 21,
+        "form-1099-div": 20,
+        "form-1099-r": 18,
+        "form-1099-misc": 14,
+        "form-1099-g": 13,
+        "form-1099-nec": 11,
+        "form-1098-t": 10,
+        "form-1098": 7,
+        "form-1098-e": 6,
+        "form-1099-k": 6,
+        "form-w-2g": 5,
+        "form-1099-sa": 3
+      },
+      "owner": {
+        "taxpayer/page": 213,
+        "joint/page": 56,
+        "spouse/page": 33,
+        "unknown/page": 2,
+        "joint/intake": 10
+      },
+      "jurisdiction": {
+        "US-federal": 314
+      },
+      "origin": {
+        "synthetic": 314
+      },
+      "regex_baseline_correct": "0/314",
+      "regex_returns_a_form_id": "0/314",
+      "text_chars_median": 5587
+    },
+    "degraded": {
+      "pages": 314,
+      "documents": 264,
+      "groups": 50,
+      "split_pages": {
+        "test": 89,
+        "train": 156,
+        "dev": 69
+      },
+      "gold_labels": {
+        "form-1040": 100,
+        "form-w-2": 56,
+        "form-1099-int": 24,
+        "form-1099-b": 21,
+        "form-1099-div": 20,
+        "form-1099-r": 18,
+        "form-1099-misc": 14,
+        "form-1099-g": 13,
+        "form-1099-nec": 11,
+        "form-1098-t": 10,
+        "form-1098": 7,
+        "form-1098-e": 6,
+        "form-1099-k": 6,
+        "form-w-2g": 5,
+        "form-1099-sa": 3
+      },
+      "owner": {
+        "taxpayer/page": 213,
+        "joint/page": 56,
+        "spouse/page": 33,
+        "unknown/page": 2,
+        "joint/intake": 10
+      },
+      "jurisdiction": {
+        "US-federal": 314
+      },
+      "origin": {
+        "synthetic": 314
+      },
+      "regex_baseline_correct": "204/314",
+      "regex_returns_a_form_id": "243/314",
+      "text_chars_median": 1293
+    },
+    "substitute": {
+      "pages": 154,
+      "documents": 93,
+      "groups": 48,
+      "split_pages": {
+        "test": 43,
+        "train": 76,
+        "dev": 35
+      },
+      "gold_labels": {
+        "form-w-2": 56,
+        "form-1099-int": 33,
+        "form-1099-b": 25,
+        "form-1099-div": 24,
+        "form-1099-b;form-1099-div;form-1099-int": 8,
+        "form-1099-div;form-1099-int": 7,
+        "form-1099-b;form-1099-div": 1
+      },
+      "owner": {
+        "taxpayer/page": 112,
+        "spouse/page": 28,
+        "joint/intake": 14
+      },
+      "jurisdiction": {
+        "US-federal": 154
+      },
+      "origin": {
+        "synthetic": 154
+      },
+      "regex_baseline_correct": "98/154",
+      "regex_returns_a_form_id": "98/154",
+      "text_chars_median": 539
+    },
+    "cross_border": {
+      "pages": 226,
+      "documents": 168,
+      "groups": 168,
+      "split_pages": {
+        "train": 110,
+        "dev": 25,
+        "test": 91
+      },
+      "gold_labels": {
+        "in-form-26as": 91,
+        "in-form-16": 75,
+        "in-ais": 60
+      },
+      "owner": {
+        "taxpayer/page": 226
+      },
+      "jurisdiction": {
+        "IN": 226
+      },
+      "origin": {
+        "synthetic": 226
+      },
+      "regex_baseline_correct": "0/226",
+      "regex_returns_a_form_id": "0/226",
+      "text_chars_median": 3557
+    },
+    "open_set": {
+      "pages": 616,
+      "documents": 606,
+      "groups": 156,
+      "split_pages": {
+        "train": 408,
+        "dev": 82,
+        "test": 126
+      },
+      "gold_labels": {
+        "not_in_this_list": 616
+      },
+      "owner": {
+        "unknown/none": 565,
+        "unknown/page": 51
+      },
+      "jurisdiction": {
+        "none": 551,
+        "US-CA": 6,
+        "US-IL": 2,
+        "US-NY": 4,
+        "US-VA": 2,
+        "US-federal": 51
+      },
+      "origin": {
+        "synthetic": 602,
+        "real": 14
+      },
+      "regex_baseline_correct": "0/616",
+      "regex_returns_a_form_id": "31/616",
+      "text_chars_median": 611
+    },
+    "revision_split": {
+      "pages": 89,
+      "documents": 15,
+      "groups": 15,
+      "split_pages": {
+        "test": 89
+      },
+      "gold_labels": {
+        "form-w-2": 11,
+        "form-1099-r": 9,
+        "form-w-2g": 8,
+        "form-1099-int": 7,
+        "form-1099-b": 7,
+        "form-1099-div": 6,
+        "form-1099-misc": 6,
+        "form-1099-g": 6,
+        "form-1099-nec": 6,
+        "form-1099-k": 6,
+        "form-1098": 4,
+        "form-1098-t": 4,
+        "form-1098-e": 4,
+        "form-1099-sa": 3,
+        "form-1040": 2
+      },
+      "owner": {
+        "unknown/none": 89
+      },
+      "jurisdiction": {
+        "US-federal": 89
+      },
+      "origin": {
+        "real": 89
+      },
+      "regex_baseline_correct": "64/89",
+      "regex_returns_a_form_id": "77/89",
+      "text_chars_median": 4467
+    },
+    "vita_samples": {
+      "pages": 28,
+      "documents": 1,
+      "groups": 1,
+      "split_pages": {
+        "test": 28
+      },
+      "gold_labels": {
+        "(pending)": 28
+      },
+      "owner": {
+        "/": 28
+      },
+      "jurisdiction": {
+        "": 28
+      },
+      "origin": {
+        "synthetic": 28
+      },
+      "regex_baseline_correct": "0/0",
+      "regex_returns_a_form_id": "28/28",
+      "text_chars_median": 7186
+    }
+  },
+  "samples": {
+    "clean": [
+      "clean/ty25-ca-007/1099div_1/p1",
+      "clean/ty25-ca-002/1040_2024/p2",
+      "clean/ty25-us-004/w2_1/p1",
+      "clean/ty25-il-004/w2_1/p1",
+      "clean/ty25-va-001/1040_2024/p1"
+    ],
+    "id_masked": [
+      "id_masked/ty25-il-009/1040_2024/p2",
+      "id_masked/ty25-ca-008/1040_2024/p2",
+      "id_masked/ty25-ny-006/1040_2024/p2",
+      "id_masked/ty25-ca-004/w2_1/p1",
+      "id_masked/ty25-va-007/1098t_1/p1"
+    ],
+    "degraded": [
+      "degraded/ty25-va-010/1099int_1/p1",
+      "degraded/ty25-ny-006/w2_1/p1",
+      "degraded/ty25-us-006/1099div_1/p1",
+      "degraded/ty25-il-010/1040_2024/p1",
+      "degraded/ty25-va-008/1040_2024/p2"
+    ],
+    "substitute": [
+      "substitute/ty25-il-001/w2_1_w2-b/p1",
+      "substitute/ty25-il-007/w2_1_w2-a/p1",
+      "substitute/ty25-us-003/w2_1_w2-b/p1",
+      "substitute/ty25-ca-002/consolidated_1099_taxpayer_b-a/p2",
+      "substitute/ty25-ny-001/w2_1_w2-b/p1"
+    ],
+    "cross_border": [
+      "cross_border/26as-v2-11/26as-v2-11/p1",
+      "cross_border/ais-v2-09/ais-v2-09/p1",
+      "cross_border/form16-v2-s101/form16-v2-s101/p1",
+      "cross_border/26as-v1-13/26as-v1-13/p1",
+      "cross_border/form16-v1-11/form16-v1-11/p1"
+    ],
+    "open_set": [
+      "open_set/engagement-e1-07/engagement-e1-07/p1",
+      "open_set/state-US-NY/ny_it201_2025/p2",
+      "open_set/notice-n3-02/notice-n3-02/p1",
+      "open_set/notice-n1-s100/notice-n1-s100/p1",
+      "open_set/fatura/Template50_Instance126/p1"
+    ],
+    "revision_split": [
+      "revision_split/rev-1099k/irs-prior_f1099k--2024/p5",
+      "revision_split/rev-1099sa/irs-prior_f1099sa--2025/p3",
+      "revision_split/rev-1040/irs-prior_f1040--2025/p2",
+      "revision_split/rev-1099misc/irs-prior_f1099msc--2025/p3",
+      "revision_split/rev-1098/irs-prior_f1098--2025/p3"
+    ],
+    "vita_samples": [
+      "vita_samples/f6744/p59",
+      "vita_samples/f6744/p93",
+      "vita_samples/f6744/p108",
+      "vita_samples/f6744/p198",
+      "vita_samples/f6744/p48"
+    ]
+  }
+}

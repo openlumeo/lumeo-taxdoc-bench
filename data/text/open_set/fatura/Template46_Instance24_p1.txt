@@ -1,0 +1,63 @@
+TAX INVOICE
+
+INVOICE # INV/17-60/960
+
+BILL_TO:
+
+Barbara Boyd
+
+{666 Victor Spur Suite 282
+
+Craigborough, WA 55922 US
+
+Tel:+(919)729-3471
+jomas@example.org
+
+Site:https:/iwiliams.com/
+
+irems
+
+Sate,
+
+Protect admit practice
+
+Date: 20-Jul-2019
+
+‘quantiy
+
+1.00
+
+1.00
+
+Bank Name State Bank of India
+
+Branch Name Raf CAMP.
+
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+Note:Total payment due in 14 days.
+
+Due Date : 08-Jan-2003
+
+Morton-Leach
+
+‘Address:98324 Espinoza View
+
+North Olivia, NY 66612 US
+
+PRICE TAK
+$5993 $0.00
+$4236 $0.00
+
+‘SUB_TOTAL : 102.29 $
+
+TAXVAT (6.37%): 6.51
+
+TOTAL : 104.55 §
+
+Amount
+
+$5993
+
+$42.36

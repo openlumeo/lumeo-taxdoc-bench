@@ -1,0 +1,35 @@
+INVOICE
+
+Stein Fernandez BILL_TO:
+‘Amy Hines
+66053 Marquez Tunnel Apt. 172 Deen Sep 2006
+‘Address:0344 Jonathan Club East Paula, FM 57540 US Due Date : 10-Feb-2013
+Port Patriciashire, PW 72063 US _Tel:+(292)541-9508
+
+Email:heatherbrown@example.net
+Site:https:/iwww.shaffer.biz!
+
+Item Price Quantity Amount
+
+Religious director job. 79.35 6.00 476.10
+
+Truth some once. 74.57 5.00 372.85
+‘Terms and Conditions ‘SUB_TOTAL : 848.95 $
+
+will be charged if payment is not made within the due date.
+DISCOUNT(1.0%): (-) 8.49
+
+TAX:VAT (3.24%): 27.50 §
+Note:Total payment due in 14 days. TOTAL : 834.26 $
+
+Total in words: eight hundred and thi-
+‘ty-four point two six
+
+Bank Name State Bank of California
+Branch Name Raf CAMP.
+
+Bank Account Number 12083961
+
+Bank Swift Code SBININBB250
+
+Email:houstonjoyce@example.net

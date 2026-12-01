@@ -1,0 +1,78 @@
+0
+
+PAYER'S name, street address, city or town, sale or Province, country, ZIP
+or foreign postal code, and telephone no.
+
+Bank
+
+PAYER'S TIN RECIPIENT'S TIN
+
+900-45-6789
+
+RECIPIENT'S name
+Sam Smoldoubleutwo
+
+Street address (including apt. no.)
+301 Wacker Drive
+
+City or town, state or Province, country, and ZIP r foreign postal code
+Chicago, IL 60613
+
+Account number (see instructions)
+
+CUSIP number FATCA filing
+requirement
+14 State name 16 State identifcation no]16 State tax withheld
+
+(Keep for your records)
+
+CORRECTED (if checked)
+
+Applicable checkbox on Form 6949 | OMB No- 1845-0715
+
+Proceeds From
+
+B Broker and
+2 025 Barter Exchange
+fom1099-B | Transactions
+
+1a Description of Property (Example: 100 sh. XYZ Co.)
+
+‘Short B2
+
+1b Date acquired 1¢ Date sold or disposed
+05/05/2025 06/06/2025
+1d Proceeds Je Cost or other basis Copy B
+$_5,000 $ For Recipient
+1f Accrued market discount 19 Wash sale loss disallowed
+$ $
+
+2 Short-term gain or loss Ix] | 3 it checked, proceeds from:
+
+Long-term gain or loss[_] Collectibles o
+Ordinary Oi} aor O Ithis is important tax
+4 Federal income tax withheld] 5 7 checked, noncovered information and is
+ls security being furnished to
+6 Reported to IRS: 7M checked, loss isnot alowed | the IRS. If you are
+based on amount in 1d required to file a
+Gross proceeds Oo return, a negligence
+Net proceeds oO penalty or other
+8 Profit or oss) realizedin | © Unrealized prof or (loss) on Sanction may be
+2025 on closed contracts Open contracts — 12/31/2024 imposed on you if
+this income is
+
+$s $
+10 Unrealized profit or oss) on |11 Aggregate prot OF (loss)
+cts
+
+taxable and the IRS
+determines that it
+
+‘open contracts — 12/31/2025 | on contra has not been
+reported.
+Ss $ a
+12 If checked, basis reported [13 Bartering
+to IRS
+ols
+
+wwwirs.gov/Form1099B Department of the Treasury - Internal Revenue Service

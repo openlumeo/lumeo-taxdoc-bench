@@ -1,0 +1,30 @@
+COMMERCIAL INVOICE
+
+INVOICE # INVi/88-891991 Invoice Date: 14-Jan-2000 Due Date : 25-Feb-2007
+BILL_TO:
+Shelly Knight Morton-Leach
+
+‘8985 Brandi Springs
+Jetfreytown, AK 37812 US
+Tel:+(393)188-5733 ‘Address:98324 Espinoza View
+
+Email:tarawilliams@example.net North Olivia, NY 66612 US
+Site:http:/barron.info!
+
+irems ‘quantiy PRICE TAK AMOUNT
+Improve recent 200 $97.00 $0.00 $198.00
+‘Mouth daughter. 300 $27.50 $0.00 $82.50
+
+SUB_TOTAL : 276.50 EUR
+
+TAX:VAT (3.98%): 11.00 EUR
+
+TOTAL : 275.91 EUR
+
+Bank Name State Bank of India
+Branch Name Raf CAMP.
+
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+Note:Total payment due in 14 days.

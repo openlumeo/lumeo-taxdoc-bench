@@ -1,0 +1,27 @@
+COMMERCIAL INVOICE
+
+| aa.
+ay,
+Date: 01-Jul-2005,
+Address:05866 Velazquez Mount PO Number 13
+
+North Diane, NJ 20651 US
+Due Date : 07-Aug-2018
+
+Buyer :Morgan Alexander
+37914 Maureen Court Suite 393
+
+Port Hannah, NV 50467 US
+Tel:+(009)499-3624
+Email:carpenterjerome@example.org
+Site:http://johnson. biz!
+
+TEMS QUANTITY, PRICE
+Bath someone. 5.00 st72
+Future morning last 2.00 S316
+
+SUB_TOTAL : 121.88 §
+TAXVAT (6.51%): 7.94$
+
+BALANCE_DUE : 127.08 $
+

@@ -1,0 +1,28 @@
+TAX INVOICE
+
+| aa.
+ay,
+Invoice Date: 10-Mar-2019
+Address:05866 Velazquez Mount PO Number :30
+
+North Diane, NJ 20651 US
+Due Date : 11-Nov-2007
+
+Bill to:Trevor Robertson
+‘5398 Andrew Stravenue Apt. 926
+Port Denisebury, CT 46807 US
+Tel:+(856)664-2477
+Email:vtran@example.net
+Site:http://www.whitehead.com!
+
+TEMS QUANTITY, PRICE
+
+ead stand wrong ad 5.00 $92.10
+
+Determine range 5.00 $73.14
+
+‘SUB_TOTAL : 826.20 USD
+TAX:VAT (6.39%): 52.78 USD
+
+AMOUNT_DUE : 867.00 USD
+

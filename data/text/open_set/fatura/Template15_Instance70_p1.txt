@@ -1,0 +1,24 @@
+INVOICE
+
+Address:744 Hernandez Hollow Apt. 459
+Rossville, UT 53295 US INVOICE # INV49445805
+
+Due Date : 06-Feb-2020
+
+Bill to:Willie Ball
+161 Rebecca Fall Apt. 656
+
+Foxstad, ID 41082 US
+Tel:+(702)377-1019
+Emailslindseygarrison@example.com
+Site:https:/iwww.cruz-larson.com!
+
+Qty Description Unit Price Amount
+2.00 Shoulder eye box. 99.51 199.02
+3.00 Become area anyone. 37.94 413.82
+
+‘SUB_TOTAL : 312.84 $
+
+DISCOUNT(1.84%): (-) 5.76
+
+Email:stephenfoster@example.net

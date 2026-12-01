@@ -1,0 +1,27 @@
+{
+  "pages_by_part": {
+    "A": 72,
+    "C": 26,
+    "B": 100,
+    "D2": 110,
+    "D1": 57
+  },
+  "design_effect_from_test": 1.13,
+  "scenarios": {
+    "A-D1 built": {
+      "pages": 365,
+      "binomial_half_width_pts": 2.24,
+      "expected_half_width_pts": 2.53
+    },
+    "A-D (D2 as specified, +110)": {
+      "pages": 475,
+      "binomial_half_width_pts": 1.96,
+      "expected_half_width_pts": 2.21
+    },
+    "A-E (+28 vita)": {
+      "pages": 503,
+      "binomial_half_width_pts": 1.9,
+      "expected_half_width_pts": 2.15
+    }
+  }
+}

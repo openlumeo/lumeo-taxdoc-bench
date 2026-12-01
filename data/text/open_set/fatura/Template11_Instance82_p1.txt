@@ -1,0 +1,24 @@
+TAX INVOICE
+
+INVOICE ID INVI05-96/295
+Invoice Date: 19-Jun-1995
+Due Date : 10-Dec-1996
+
+Less common country $72.06 5.00 $360.30
+Station computer. $65.11 2.00 $130.22
+
+DISCOUNT(2.08%): (-) 10.2
+‘SUB_TOTAL : 490.52 USD
+TAXVAT (4.14%): 20.33 USD
+
+TOTAL : $00.60 USD
+Terms & Conditions
+
+4. Please send payment within 8 days of receiving this invoice.
+
+‘There will be a 2.5% intrest charge per month on late invoices.
+
+2. Please include the Invoice number in your payment notes,
+
+Thank you for choosing us!
+Emailslisa97@example.org

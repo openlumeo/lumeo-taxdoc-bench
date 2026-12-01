@@ -1,0 +1,101 @@
+                                           a Employee’s social security number
+                22222                                                                    OMB No. 1545-0029
+                                                       328-00-XXXX
+     b Employer identification number (EIN)                                                                1 Wages, tips, other compensation                   2 Federal income tax withheld
+                                            34-800XXXX                                                                                     $37,000.00                                 $1,500.00
+     c Employer’s name, address, and ZIP code                                                              3 Social security wages                             4 Social security tax withheld
+
+    ROSEWOOD SCHOOL DISTRICT                                                                                                               $38,500.00                                 $2,387.00
+    1452 ROOSEVELT CIRCLE                                                                                  5 Medicare wages and tips                           6 Medicare tax withheld
+    YOUR CITY, YOUR STATE, ZIP                                                                                                             $38,500.00                                    $558.25
+                                                                                                           7 Social security tips                              8 Allocated tips
+
+
+     d Control number                                                                                      9                                               10 Dependent care benefits
+
+
+     e Employee’s first name and initial          Last name                                       Suff.   11 Nonqualified plans                            12a
+                                                                                                                                                           C
+                                                                                                                                                           o
+    CARL                                         GRAVES                                                                                                    d
+                                                                                                                                                           e        D                     $1,500
+                                                                                                          13   Statutory      Retirement     Third-party   12b
+    200 SKY WAY                                                                                                employee       plan           sick pay      C
+                                                                                                                                                           o
+    YOUR CITY, YOUR STATE, ZIP
+                                                                                                                                                           d
+                                                                                                                                                           e
+
+                                                                                                          14 Other                                         12c
+                                                                                                                                                           C
+                                                                                                                                                           o
+                                                                                                                                                           d
+                                                                                                                                                           e
+
+                                                                                                                                                           12d
+                                                                                                                                                           C
+                                                                                                                                                           o
+                                                                                                                                                           d
+                                                                                                                                                           e
+
+     f Employee’s address and ZIP code
+    15 State   Employer’s state ID number                16 State wages, tips, etc. 17 State income tax             18 Local wages, tips, etc. 19 Local income tax                  20 Locality name
+      YS                   57-200XXXX                                 $37,000.00                            $600
+
+
+
+
+   Form    W-2 Wage and Tax Statement
+   Copy 1—For State, City, or Local Tax Department
+                                                                                         2025                                         Department of the Treasury—Internal Revenue Service
+
+
+
+
+                                                VOID               CORRECTED
+ PAYER’S name, street address, city or town, state or province, country, ZIP      Payer’s RTN (optional)                     OMB No. 1545-0112
+ or foreign postal code, and telephone no.
+
+ NEW BANK AND TRUST                                                                                                         Form   1099-INT                              Interest
+ 8020 YONKERS BLVD
+ YOUR CITY, YOUR STATE, ZIP
+                                                                                  1 Interest income                          (Rev. January 2024)
+                                                                                                                                                                         Income
+                                                                                                                             For calendar year
+                                                                                 $                         160.00                  2025
+                                                                                  2 Early withdrawal penalty
+                                                                                                                                                                             Copy 1
+ PAYER’S TIN                            RECIPIENT’S TIN                          $                                                                   32.00
+                                                                                  3 Interest on U.S. Savings Bonds and Treasury obligations
+                                                                                                                                                                        For State Tax
+                                                                                                                                                                         Department
+            22-700XXXX                             328-00-XXXX
+                                                                                 $
+ RECIPIENT’S name                                                                 4 Federal income tax withheld 5 Investment expenses
+
+ CARL GRAVES
+                                                                                 $                                    $
+                                                                                  6 Foreign tax paid                  7 Foreign country or U.S. territory
+ Street address (including apt. no.)                                             $
+                                                                                  8 Tax-exempt interest               9 Specified private activity bond
+ 200 SKY WAY                                                                                                            interest
+
+ City or town, state or province, country, and ZIP or foreign postal code        $                                    $
+                                                                                 10 Market discount                   11 Bond premium
+ YOUR CITY, YOUR STATE, ZIP
+
+                                                                  FATCA filing $                                       $
+                                                                  requirement
+                                                                               12 Bond premium on Treasury obligations 13 Bond premium on tax-exempt bond
+                                                                                 $                                    $
+ Account number (see instructions)                                               14 Tax-exempt and tax credit         15 State 16 State identification no. 17 State tax withheld
+                                                                                    bond CUSIP no.
+                                                                                                                                                                $
+                                                                                                                                                                $
+Form 1099-INT (Rev. 1-2024)                                                      www.irs.gov/Form1099INT                   Department of the Treasury - Internal Revenue Service
+
+
+
+
+                                                                                      112
+

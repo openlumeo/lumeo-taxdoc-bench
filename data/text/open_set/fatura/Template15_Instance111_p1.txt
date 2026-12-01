@@ -1,0 +1,25 @@
+TAX INVOICE
+
+Address:744 Hernandez Hollow Apt. 459 Date: 10-Dec-1998
+Rossville, UT 53295 US Invoice number INV/16-38/643.
+
+Due Date : 21-Mar-2022
+
+Buyer :Timothy Campbell
+7183 Wells Brooks
+
+Erinton, RI 68232 US
+Tel:+(798)590-5475
+Email:matthew40@example.net
+Site:https://gilljohnson.com/
+
+Qty Description | Unit Price Amount
+1.00 __ Process institution open Congress. 50.76 80.76
+2.00 lake everything building. 62 93.24
+1,00 __| Themselves class magazine share. 1.65, 1.6:
+
+‘SUB_TOTAL : 195.65 USD
+
+DISCOUNT(3.7%): (-) 7.24
+
+Email:stephenfoster@example.net

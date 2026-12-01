@@ -1,0 +1,28 @@
+COMMERCIAL INVOICE
+
+Invoice number INV18241280
+‘Address:61959 Fernando Island Apt. 694 —_Invoice Date: 25-Jan-2014
+‘South Jessica, CT 86255 US
+GSTIN: 200X0C0C9424D1Z5
+
+Bill to:Rebecca Wright SHIP_TO:
+431 Wilson Inlet Apt. 464 Raymond King
+East Michaelburgh, SD 10870 US 408 Young Islands
+
+Tonyaview, VT 65605 US
+Tel:+(632)648-0507
+Email:robert45@example.net
+
+Site:http:/www.harrington-price.net/
+
+Site:http:/wmw.rowe.orgi
+Item Price Quantity Amount
+Argue. 69.93 5.00 349.65
+Environment. 37.91 4.00 151.64
+Home choose beautiful. 60.20 4.00 240.80
+
+TOTAL : 778.43 EUR
+Total in words: seven hundred and sevent-
+y-eight point four three
+
+‘Thank you for choosing us!

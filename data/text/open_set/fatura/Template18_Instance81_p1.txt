@@ -1,0 +1,33 @@
+IMPDEHY
+
+Montgomery, Harrison and Vaughan
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+COMMERCIAL INV
+
+INVOICE ID INVi64-29/264
+Date: 08-Dec-2014
+
+Due Date : 23-Jun-2003
+DUE_AMOUNT : 632.93 USD
+
+SHIP_TO:
+‘Adrienne Woods
+
+6185 Perez Villages
+Hernandezfurt, ND 60466 US
+Tel:+(863)356-4544
+Email:david62@example.com
+Site:http:/)www.banks-wells.com/
+
+TEMS QUANTITY, PRICE
+Local cla some. 5.00 $96.09
+Officer. 2.00 $68.58
+
+‘SUB_TOTAL : 617.61 USD
+
+DISCOUNT(4.05%): (-) 25.04
+TAX:VAT (6.91%): 42.68 USD
+

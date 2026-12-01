@@ -1,0 +1,65 @@
+TAX INVOICE
+
+Fernandez PLC
+
+Address:2942 Gary
+
+1ge Suite 237
+
+New Yolandaland, IL 18166 US
+
+Date: 11-Mar-2000
+
+Bank Name
+
+Branch Name
+
+Due Date : 28-Jun-2012
+
+State Bank of Texas
+Raf CAMP,
+
+Bank Account Number 17906466
+
+Bank Swift Code
+
+# ID
+
+1 104899
+854381
+091572
+
+Item name
+Remember nor lot.
+Pay line simple.
+Receive sort.
+168133
+259098
+
+Degree present.
+
+os en
+
+Tax.
+
+Total in words: one thousand, one hundred an-
+4d fifty-three point six three
+
+‘Terms & Conditions
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+‘SBININBB250
+
+Quantity Unit price Amount
+
+4.00 $85.97 $343.88
+4.00 $21.87 $87.48
+3.00 $40.12 $120.36
+6.00 $24.50 $147.00
+5.00 $82.16 $410.80
+
+TOTAL : 1153.63 USD
+
+‘Thank you for your business!

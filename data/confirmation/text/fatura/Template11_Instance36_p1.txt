@@ -1,0 +1,25 @@
+INVOICE
+
+Invoice number 3625-105
+Date: 28-Jul-2012
+Due Date : 28-Mar-2015
+
+Response management why. $53.97 5.00 $269.85
+Science. $78.73 5.00 $393.65
+Everything such. $78.09 5.00 $390.45
+Green son hot. $66.43 3.00 $199.29
+Know chil $33.87 5.00 $169.35
+
+DISCOUNT(4.12%): (-) 58.64
+‘SUB_TOTAL : 1422.59 §
+TAXVAT (3.74%): 53.14 $
+
+TOTAL : 1430.35 §
+
+‘Terms and Conditions
+
+will be charged if payment is not made within the due date.
+
+Note: All payments to be made in cash.
+
+Contact us for queries on these qugtatiqns.se7@example.org

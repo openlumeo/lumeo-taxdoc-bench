@@ -1,0 +1,35 @@
+COMMERCIAL INVOICE
+
+Berg, Ward and Wright
+
+Address:5776 Whitney Meadow
+West Adriennebury, ID 40049 US
+
+GSTIN O4AROPO98743125,
+
+Bill to:Alison Smith
+0861 Marissa Roads
+
+South Denisemouth, TX 36164 US
+Tel:+(202)941-8829
+Email:hughesrobert@example.org
+Site:https://henderson.infol
+
+Due Date : 24-Apr-2015
+
+GSTINO4ARCPD98743125,
+
+Invoice Date: 01-Nov-2003,
+
+INVOICE # INVI71-25/412
+
+Hospital son,
+
+Total in words: one hundred and eight-
+y-six point one seven
+
+‘SUB_TOTAL : 181.61 USD
+
+TAX:VAT (4.66%): 8.46 USD
+
+TOTAL : 186.17 USD

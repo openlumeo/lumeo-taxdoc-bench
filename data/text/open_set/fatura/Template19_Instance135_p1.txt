@@ -1,0 +1,45 @@
+INVOICE # 8YIM14-616
+
+Invoice Date: 15-Mar-2021
+Due Date : 31-Oct-2020
+
+Bill to:Jennifer Barrett
+
+27684 Lauren Roads
+istineshire, KS 33783 US
+
+Site:http://stewart.org/
+
+Item
+Finish.
+Billion evidence.
+
+Foot loss.
+
+Note:
+
+ad
+
+Yoder LLC
+GSTIN: GSTIN4321AAD22
+
+Address:010 Jeffrey Glens
+Port Toddport, DC 16594 US
+
+Price
+42.78
+6.15
+
+84.55
+
+This order is shipped through blue dart courier
+
+Quantity
+5.00
+3.00
+2.00
+
+Amount
+213.90
+18.45
+169.10

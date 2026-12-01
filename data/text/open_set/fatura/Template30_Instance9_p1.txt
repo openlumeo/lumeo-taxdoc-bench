@@ -1,0 +1,24 @@
+TAX INVOICE
+
+INVOICE # INV/47-42/546
+Invoice Date: 22-Sep-1995
+
+‘Angela Simmons
+411 Bryan Pine Suite 737
+Garciabury, IL 88179 US
+Tel:+(993)150-2247
+Email:blewis@example.com
+
+iption Unit Price Amount
+
+Deseri
+5.00 Nor more. 35.20 176.00
+5.00 _Require increase. 61.27 306.35,
+5.00 Gas. 71.08 ___ 355.40
+4.00 Five. 82.88 331.52.
+Total in words: one thousand, one hundred an- --« SUB_TOTAL : 1169.27 USD
+
+d seventy-two point six seven’
+
+‘Terms and Conditions
+will bo charged if payment is not made within the due date.

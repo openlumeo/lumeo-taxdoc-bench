@@ -1,0 +1,23 @@
+COMMERCIAL INVOICE
+INVOICE # INV/08-49/817
+
+Patel-Reid
+Address:223 Kristen Mission Suite 986 Note:
+Hernandezport, DE 40016 US This order is shipped through blue dart courier
+
+Invoice Date: 12-Apr-1999
+
+Email:rivassarah@example.org
+
+Buyer :Jamie Walton
+67923 Aguirre Rapid
+Christopherberg, DE 35716 US
+Tel:+(876)841-8411
+Email:gonzalezmark@example.org
+Site:http://williams.com!
+
+# ID Item name Quantity Unit price Amount
+1 971600 Smile often interest set. 3.00 $36.53 $109.59
+2 224632 System. 4.00 $51.88 $207.52
+
+SUB_TOTAL : 317.11 USD

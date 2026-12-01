@@ -1,0 +1,40 @@
+Address:61959 Fernando Island Apt. 694
+‘South Jessica, CT 86255 US
+
+GSTIN: 200X0C0C9424D1Z5
+
+Buyer :Kathleen Craig
+
+1327 Howard Mission Suite 386
+
+West Kellystad, SD 84806 US
+
+Site:http://wood-thomas.com/
+
+Item
+Property pass other.
+Tell use director.
+
+Total in words: three hundred and
+
+INVOICE
+
+INVOICE # INV/77-89/049
+Date: 27-Sep-2017
+
+SHIP_TO:
+Gary Levine
+
+3034 Michael Estates
+Lucastown, NE 48996 US
+Tel:+(501)382-1069
+Email:npayne@example.net
+
+Site:https:/iwww.baker.com!
+Price Quantity Amount
+28.85 6.00 173.10
+73.24 3.00 219.72
+
+TOTAL : 399.16 EUR
+
+‘Thank you for your business!

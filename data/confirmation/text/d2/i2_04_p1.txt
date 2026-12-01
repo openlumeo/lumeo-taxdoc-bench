@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN IDWZJ2789M | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           IDWZJ2789M                                         Name                       Tara Joshi
+
+  Date of birth                 28/06/1995                                         Mobile number              ******5606
+
+  E-mail address                a*****@example.in                                  Address                    B-204, Shanti Apartments, Chennai, Tamil Nadu 600042
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                      COUNT      AMOUNT                STATUS
+
+  1               TDS-192                                                            Tamraparni Digital Services Private           12           6,26,135.00   Active
+                                        Salary received (Section 192)
+                                                                                     Limited (ZZZZ69382R)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                       4             35,898.00   Active
+                                        securities                                   (ZZZZ21182R)
+
+
+
+

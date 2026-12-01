@@ -1,0 +1,29 @@
+INVOICE
+
+Date: 10-Nov-2014 Bill to:Ryan Huffman
+3832 Benjamin Wall
+Morganfurt, MA 94502 US
+Tel:(044)982.5242
+Email:plopez@example.com
+Site:https:i/chung.com!
+
+BankName Central Bank of California
+Branch Name Raf CAMP.
+
+Bank Account Number 19720994
+
+Bank Swift Code SBININBB250
+
+Description ‘QUANTITY PRICE
+Telit 6.00 $60.89
+‘Own face network 6.00 $18.35
+Voice @ whe, 6.00 $08.66
+‘Consider however. 3.00 $7579
+
+SUB_TOTAL : 1294.77 EUR
+TAXVAT (6.33%): 81.97 EUR
+
+TOTAL : 1335.70 EUR
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

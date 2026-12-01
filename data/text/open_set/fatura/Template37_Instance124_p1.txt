@@ -1,0 +1,36 @@
+COMMERCIAL INVOICE
+
+Address:05866 Velazquez Mount
+North Diane, NJ 20651 US
+
+Buyer :Cassidy Cunningham
+915 Barbara Curve
+
+New Allison, CA 58389 US
+Tel:+(607)509-0312
+
+Date: 03-Dec-2010
+
+PO Number :35
+
+Due Date : 07-Jan-2003
+
+Email:frobinson@example.com
+
+Site:http://allison.com!
+
+BALANCE_DUE : 372.32 EUR
+
+TEMS QUANTITY, PRICE
+‘Actually board director, 6.00 $7.40
+Include a 2.00 57538
+
+(Gose station tke 2.00 sta7
+Follow would scientist 2.00 $7527
+
+‘SUB_TOTAL : 368.04 EUR
+
+TAXVAT (4.83%):
+
+7.79 EUR
+

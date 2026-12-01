@@ -1,0 +1,23 @@
+TAX INVOICE
+
+INVOICE # 1¥4M10-512
+Invoice Date: 30-Sep-2019
+Due Date : 01-Aug-1999
+
+Service mind. $96.53 3.00 $289.59
+Sure drop. $80.62 4.00 $322.48
+
+DISCOUNT(3.36%): (-) 20.57
+‘SUB_TOTAL : 612.07 $
+TAXVAT (6.72%): 41.15 $
+
+TOTAL : 637.00§
+
+Terms & Conditions
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+
+Note: All payments to be made in cash.
+
+Contact us for queries on these qugtatiqns.se7@example.org

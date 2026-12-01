@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    UTQZM3350H                                 FY                                   2023-2024
+
+                        2       Name                              NEEL MEHTA
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              SAPTARISHI ANALYTICS PRIVATE LIMIT   12          2435000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   NARMADA SAHAKARI BANK (ZZZZ56189M)   4           89738.00
+
+                        6       SFT Information                   SFT-016                Interest income                            NARMADA SAHAKARI BANK                2           90329.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  NARMADA SAHAKARI BANK                1           565000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

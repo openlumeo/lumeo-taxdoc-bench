@@ -1,0 +1,48 @@
+COMMERCIAL INVOICE
+
+INVOICE # 0704-100 Date: 06-Sep-2006
+
+BILL_TO:
+Charles Dutty
+
+{883 Lopez Plains Apt. 715,
+
+East Jody, NM 96296 US
+Tel:+(079)742-8390
+Email:robert02@example.com
+Site:http:/krause.com/
+
+‘ems quantity
+series. 200
+Today night 200
+
+00
+
+‘Meeting team general
+
+Bank Name State Bank of India
+Branch Name Raf CAMP.
+
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+Note:Total payment due in 14 days.
+
+Due Date : 21-Feb-1998
+
+Morton-Leach
+
+‘Address:98324 Espinoza View
+North Olivia, NY 66612 US
+
+PRICE TAK AMOUNT
+$7313 $0.00 $4626
+$2672 $000 ss3.44
+
+$7928 $0.00 s2ar78
+
+‘SUB_TOTAL : 437.48 $
+
+TAX:VAT (5.88%): 25.73 $
+
+TOTAL : 450.83 §

@@ -1,0 +1,26 @@
+TAX INVOICE
+
+Address:744 Hernandez Hollow Apt. 459 Invoice Date: 01-Aug-2006
+Rossville, UT 53295 US INVOICE # 5865-267
+
+Due Date : 12-Nov-2017
+
+Buyer :Lisa Smith
+25963 Colton Brook
+
+Lake Elizabeth, WY 85162 US
+Tel:+(043)652-2069
+Email:david39@example.net
+Site:http://soto.com!
+
+Qty Description Unit Price Amount
+3.00 __ Especially. 7.19 1.57
+3.00 Situation eight window. 22.80 68.40
+5.00 Bag. 15.36. 76.80
+2.00 __ Upon official. 25.45 50.90
+
+SUB_TOTAL : 217.67 USD
+
+DISCOUNT(4.01%): (-) 8.73
+
+Email:stephenfoster@example.net

@@ -1,0 +1,52 @@
+Address:16424 Timothy Mission
+Markville, AK 58294 US
+
+Email:melvindo@example.net
+‘www.ThompsonandSons.org
+(GSTIN: 12345670 00070007
+
+COMMERCIAL INVOICE
+
+Date: 26-Mar-2005
+Due Date : 06-Apr-1998
+
+Bill to:Dana Edwards
+3358 Martinez Cove Apt. 741
+Loveview, CA 28306 US
+Tol:+(350)705-4369
+Email:courtney93@example.org
+Site:http:/iwww.davis.com/
+
+GSTIN: OG@AAMFCO376K124
+
+TEMS
+
+(QUANTITY, PRICE:
+
+Data Democrat project.
+
+6.00 $70.12
+
+Hold ready choose,
+
+4.00 $56.18
+
+Total in words: six hundred and sixty-
+-nine point zero seven
+
+Bank Name
+
+Branch Name Raf CAMP.
+Bank Account Number 17149517
+Bank Swift Code SBININBB250
+
+‘Thank you for your business!
+
+Central Bank of Europe
+
+‘SUB_TOTAL : 645.44 EUR
+DISCOUNT(1.85%): (.) 11.94
+TAX:VAT (6.82%): 44.03 EUR
+
+TOTAL : 669.07 EUR
+

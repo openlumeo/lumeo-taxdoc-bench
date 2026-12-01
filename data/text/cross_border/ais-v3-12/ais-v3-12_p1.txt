@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    TIQZR4734Y                                 FY                                   2024-2025
+
+                        2       Name                              ADITI RAO
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              KALPATARU FINTECH SERVICES LLP (ZZ   12          3067000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   KAVERI CO-OPERATIVE BANK (ZZZZ7740   4           12367.00
+
+                        6       SFT Information                   SFT-016                Interest income                            KAVERI CO-OPERATIVE BANK             2           12739.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  KAVERI CO-OPERATIVE BANK             1           490000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

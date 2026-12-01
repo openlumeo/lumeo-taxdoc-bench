@@ -1,0 +1,36 @@
+Invoice Date: 15-Nov-2013
+INVOICE ID 6598-797
+
+PO Number :21
+
+Bill to:Jennifer Hall
+
+09325 Gloria Mount Apt. 343
+
+Rojasstad, WA 14443 US.
+
+Tel:+(177)701-3152
+
+Email:jonathonsanchez@example.com
+
+Site:https://richmond.com/
+ay 0 Description Unitprice | Amount
+4.00 468538 | Guess other news: 2973 116.92
+6.00 (008340 | Research option society 562 33.72
+4.00 134449 | Edge both card 2007, 11628
+6.00 318354 | Soniastrate 329 499.74
+
+‘SUB_TOTAL : 768.66 EUR
+TAX:VAT (5.36%): 41.19 EUR
+BALANCE DUE : 796.32 EUR
+
+Total in words: seven hundred and ni
+ty-six point three two
+
+Note:Total payment due in 14 days.
+
+Address:233 Foster Gardens
+Johnburgh, ID 41900 US
+
+Bailey Group
+Email:paul73@example.com

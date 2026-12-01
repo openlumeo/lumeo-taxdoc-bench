@@ -1,0 +1,5 @@
+band,full: footer>header | bottom-up,no footer: header | bottom-up,body only | bottom-up,full: footer>header | top-down,no footer: header | top-down,body only | top-down
+0.1,314,105,133,264,105,133
+0.15,314,190,48,264,169,48
+0.2,314,204,34,264,183,34
+0.25,314,222,16,264,201,16

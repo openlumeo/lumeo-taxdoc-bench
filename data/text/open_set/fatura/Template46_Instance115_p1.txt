@@ -1,0 +1,41 @@
+COMMERCIAL INVOICE
+
+Invoice number INV/05-58/290 Date: 11-Mar-1998
+
+BILL_TO:
+Ashley Ford
+
+‘951 Wheeler Track Apt. 947
+
+West Glenda, NH 22701 US
+Tel:+(942)494-9753
+Email:ortizcrystal@example.net
+Site:https:/iwww.richards.com!
+
+irems ‘quantiy
+Response police 6.00
+Friend rise why. 5.00
+Bank Name State Bank of India
+
+Branch Name Raf CAMP.
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+Due Date : 09-Jul-2003
+
+Morton-Leach
+
+‘Address:98324 Espinoza View
+North Olivia, NY 66612 US
+
+PRICE TAK Amount
+$3116 $0.00 $196.96
+$1522 $0.00 $76.10
+
+‘SUB_TOTAL : 263.06 USD
+
+TAX:VAT (6.89%): 18.13 USD
+
+TOTAL : 270.14 USD

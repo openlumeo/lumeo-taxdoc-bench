@@ -1,0 +1,58 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          POOJA GUPTA | PAN VYLZG6775Z | Aadhaar XXXX XXXX 8234
+
+          TDS-192 Salary received (Section 192)
+          Information source: NILGIRI CLOUDWORKS PRIVATE LIMITED (ZZZZ72046S)                  Reported on: 26/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           19/07/2023                                     6,76,250.00             67,625.00         67,625.00     Active        6,76,250.00          6,76,250.00     -
+
+2           Q2           02/10/2023                                     6,76,250.00             67,625.00         67,625.00     Active        6,76,250.00          6,76,250.00     -
+
+3           Q3           25/01/2023                                     6,76,250.00             67,625.00         67,625.00     Active        6,76,250.00          6,76,250.00     -
+
+4           Q4           12/04/2024                                     6,76,250.00             67,625.00         67,625.00     Active        6,76,250.00          6,76,250.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: KAVERI CO-OPERATIVE BANK (ZZZZ97457K)              Reported on: 11/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           19/07/2023                                       11,831.00              1,183.00          1,183.00     Active          11,831.00           11,831.00      -
+
+2           Q2           02/10/2023                                       11,831.00              1,183.00          1,183.00     Active          11,831.00           11,831.00      -
+
+3           Q3           25/01/2023                                       11,831.00              1,183.00          1,183.00     Active          11,831.00           11,831.00      -
+
+4           Q4           02/04/2024                                       11,831.00              1,183.00          1,183.00     Active          11,831.00           11,831.00      -
+
+
+          SFT-016 Interest income
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 23/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           07/07/2023                                       23,936.00                  0.00                0.00   Active          23,936.00           23,936.00      -
+
+2           Q2           07/10/2023                                       23,936.00                  0.00                0.00   Active          23,936.00           23,936.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 03/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           13/07/2023                                     2,54,000.00                  0.00                0.00   Active        2,54,000.00          2,54,000.00     -
+
+
+          SFT-015 Dividend income
+          Information source: REGISTRAR AND TRANSFER AGENT              Reported on: 09/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           07/07/2023                                        9,480.00                  0.00                0.00   Active           9,480.00            9,480.00      -
+
+2           Q2           06/10/2023                                        9,480.00                  0.00                0.00   Active           9,480.00            9,480.00      -
+
+3           Q3           18/01/2023                                        9,480.00                  0.00                0.00   Active           9,480.00            9,480.00      -
+
+
+
+

@@ -1,0 +1,47 @@
+                       Annual Information Statement : Detailed Information for FY 2024-2025
+          RIYA JOSHI | PAN OAMZJ7526D | Aadhaar XXXX XXXX 6009
+
+          TDS-192 Salary received (Section 192)
+          Information source: NILGIRI CLOUDWORKS PRIVATE LIMITED (ZZZZ49570V)                  Reported on: 08/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           05/07/2024                                     4,25,500.00             42,550.00         42,550.00     Active        4,25,500.00          4,25,500.00     -
+
+2           Q2           26/10/2024                                     4,25,500.00             42,550.00         42,550.00     Active        4,25,500.00          4,25,500.00     -
+
+3           Q3           16/01/2024                                     4,25,500.00             42,550.00         42,550.00     Active        4,25,500.00          4,25,500.00     -
+
+4           Q4           22/04/2025                                     4,25,500.00             42,550.00         42,550.00     Active        4,25,500.00          4,25,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: GODAVARI URBAN BANK (ZZZZ11458E)             Reported on: 13/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           14/07/2024                                        4,401.00               440.00             440.00     Active           4,401.00            4,401.00      -
+
+2           Q2           23/10/2024                                        4,401.00               440.00             440.00     Active           4,401.00            4,401.00      -
+
+3           Q3           28/01/2024                                        4,401.00               440.00             440.00     Active           4,401.00            4,401.00      -
+
+4           Q4           20/04/2025                                        4,401.00               440.00             440.00     Active           4,401.00            4,401.00      -
+
+
+          SFT-016 Interest income
+          Information source: GODAVARI URBAN BANK          Reported on: 17/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           03/07/2024                                        9,237.00                  0.00                0.00   Active           9,237.00            9,237.00      -
+
+2           Q2           09/10/2024                                        9,237.00                  0.00                0.00   Active           9,237.00            9,237.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: GODAVARI URBAN BANK          Reported on: 10/05/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED        TDS DEPOSITED       STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           25/07/2024                                     7,89,000.00                  0.00                0.00   Active        7,89,000.00          7,89,000.00     -
+
+
+
+

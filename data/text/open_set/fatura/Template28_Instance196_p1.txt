@@ -1,0 +1,35 @@
+INVOICE
+
+Date: 09-Jan-1994
+
+Description
+
+‘Manager decide international
+
+Boy measure
+
+Bill to:Brandon Terry
+9713 Scott Road
+
+East Cynthiaburgh, IN 89750 US
+Tel:(242)006-2131
+Email:beckymeneil@example.org
+Site:http:/inewman-molina.com/
+
+Bank Name _State Bank of USA
+Branch Name Raf CAMP.
+
+Bank Account Number 11876361
+Bank Swift Code SBININBB250
+
+‘QUANTITY PRICE
+5.00 $75.13
+4.00 $48.10
+
+SUB_TOTAL : 568.05 USD
+TAXVAT (5.61%): 31.87 USD
+
+TOTAL : 591.57 USD
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

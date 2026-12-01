@@ -1,0 +1,45 @@
+  Vindhya Commercial Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                LTAZS9656T                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Ishaan Sharma                              Address                          No. 9, Temple Street, Chennai, Tamil Nadu
+                                                                                                                            600042
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted      Total TDS deposited
+
+  1         Tamraparni Digital Services Private Limited                  ZZZZ22441E                          13,77,549.00              80,343.83               80,343.83
+
+  2         Sahyadri Medisys Private Limited                             ZZZZ46866E                          15,23,248.00              47,187.59               47,187.59
+
+  3         Tamraparni Digital Services Private Limited                  ZZZZ40706B                          24,76,308.00             1,25,562.71            1,25,562.71
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted            TDS deposited
+
+  1         192             04-Jun-2025                F                   05-Jul-2025                        3,44,387.25              20,085.96               20,085.96
+
+  2         194J            22-Sep-2025                F                   27-Oct-2025                        3,44,387.25              20,085.96               20,085.96
+
+  3         194A            24-Dec-2025                F                   04-Jan-2026                        3,44,387.25              20,085.96               20,085.96
+
+  4         194A            22-Mar-2026                F                   24-Apr-2026                        3,44,387.25              20,085.96               20,085.96
+
+  5         192             19-Jun-2025                F                   23-Jul-2025                        3,80,812.00              11,796.90               11,796.90
+
+  6         192             20-Sep-2025                F                   12-Oct-2025                        3,80,812.00              11,796.90               11,796.90
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

@@ -1,0 +1,35 @@
+INVOICE
+
+Bill to:Tammy Graves
+‘5366 Benson Road Apt. 205
+‘Andersonborough, MI 85572 US
+Tel:+(270)120-3037
+Email:uritter@example.net
+Site:https://knight.com/
+
+Berg, Ward and Wright
+
+Address:5776 Whitney Meadow
+West Adriennebury, ID 40049 US
+
+Due Date : 10
+GSTIN O4AROPO98743125, GSTINO4ARCPD98743125,
+
+Invoice Date: 25-Nov-1993
+
+Invoice number INVO3648288
+
+‘QUANTITY PRICE
+
+2.00 so2.s7
+Majority sister relate 2.00 $46.43
+Prepare authority. 400 $53.02,
+
+‘SUB_TOTAL : 489.68 EUR
+
+TAX:VAT (6.74%): 32.99 EUR
+
+TOTAL : $01.47 EUR
+
+Total in words: five hundred and o-
+ne point four seven

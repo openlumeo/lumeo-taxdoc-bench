@@ -1,0 +1,37 @@
+IMPDEHY
+
+Montgomery, Harrison and Vaughan
+
+‘Address:840 Anderson Locks
+Mariatown, AL 01838 US
+
+INVOICE
+
+Invoice number INVI46-07/488
+Invoice Date: 19-Oct-2004
+
+Due Date : 07-Dec-2012
+AMOUNT_DUE : 789.72 USD
+
+SHIP_TO:
+Julie Campbell
+
+452 Coffey Harbors Suite 331
+
+Port Debramouth, TN 16566 US.
+Tel:+(602)000-1400
+Emailsleachalex@example.com
+Site:https:/iwww.hernandez-holmes. info!
+
+TEMS QUANTITY, PRICE
+Majority middle, 3.00 $2691
+Pariner force around. 1100) $8562
+Mind nice community 6.00 S474
+‘Season shor. 4.00 St0t
+Laugh best 4.00 $80.14
+
+‘SUB_TOTAL : 777.99 USD
+
+DISCOUNT(2.77%): (-) 21.55
+TAX:VAT (4.99%): 38.80 USD
+

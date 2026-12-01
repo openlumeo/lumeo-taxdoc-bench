@@ -1,0 +1,122 @@
+                                       a Employee’s social security number
+            22222                                 127-00-XXXX                 OMB No. 1545-0029
+ b Employer identification number (EIN)                                                         1 Wages, tips, other compensation               2 Federal income tax withheld
+                                        40-600XXXX                                                                           $20,000.00                                   $2,000.00
+ c Employer’s name, address, and ZIP code                                                       3 Social security wages                         4 Social security tax withheld
+ DEFENSE FINANCE AND ACCOUNTING SERVICE                                                                                      $39,000.00                                   $2,418.00
+                                                                                                5 Medicare wages and tips                       6 Medicare tax withheld
+ PO BOX 999
+                                                                                                                             $39,000.00                                    $565.50
+ IOWA CITY, IA 52240
+                                                                                                7 Social security tips                          8 Allocated tips
+
+
+ d Control number                                                                               9                                           10 Dependent care benefits
+                                                                                               11 Nonqualified plans
+ e Employee’s first name and initial        Last name                                 Suff.                                                 12a
+                                                                                                                                            C
+                                                                                                                                            o
+ DANIEL                                     GOODE                                              13   Statutory
+                                                                                                    employee
+                                                                                                                Retirement
+                                                                                                                plan
+                                                                                                                              Third-party
+                                                                                                                              sick pay
+                                                                                                                                            d
+                                                                                                                                            e
+                                                                                                                                                    Q                  $19,000.00
+                                                                                                                                            12b
+                                                                                                                                            C
+ 623 CENTRAL AVENUE                                                                            14a Other
+                                                                                                                                            o
+                                                                                                                                            d
+                                                                                                                                            e
+ YOUR CITY, YOUR STATE, YOUR ZIP                                                                                                            12c
+                                                                                                                                            C
+                                                                                                                                            o
+                                                                                                                                            d
+                                                                                                                                            e
+
+                                                                                                                                            12d
+                                                                                                                                            C
+                                                                                                                                            o
+                                                                                               14b Treasury Tipped Occupation Code(s)       d
+                                                                                                                                            e
+
+ f Employee’s address and ZIP code
+15 State   Employer’s state ID number              16 State wages, tips, etc. 17 State income tax         18 Local wages, tips, etc. 19 Local income tax             20 Locality name
+  YS                   34-800XXXX                               $20,000.00                 $1,000.00
+
+
+
+
+       W-2 Wage and Tax Statement                                              2026
+                                                                                                                        Department of the Treasury—Internal Revenue Service
+Form
+Copy 1—For State, City, or Local Tax Department
+
+
+
+
+                                       a Employee’s social security number
+            22222                                 128-00-XXXX                 OMB No. 1545-0029
+ b Employer identification number (EIN)                                                         1 Wages, tips, other compensation               2 Federal income tax withheld
+                                        34-600XXXX                                                                           $8,000.00                                     $800.00
+ c Employer’s name, address, and ZIP code                                                       3 Social security wages                         4 Social security tax withheld
+HELP4U CORP                                                                                                                   $8,000.00                                    $496.00
+                                                                                                5 Medicare wages and tips                       6 Medicare tax withheld
+2250 DELTA AVE
+                                                                                                                              $8,000.00                                    $116.00
+YOUR CITY, YOUR STATE, YOUR ZIP
+                                                                                                7 Social security tips                          8 Allocated tips
+
+
+ d Control number                                                                               9                                           10 Dependent care benefits
+                                                                                               11 Nonqualified plans
+ e Employee’s first name and initial        Last name                                 Suff.                                                 12a
+                                                                                                                                            C
+                                                                                                                                            o
+RUTH                                        GOODE                                              13   Statutory
+                                                                                                    employee
+                                                                                                                Retirement
+                                                                                                                plan
+                                                                                                                              Third-party
+                                                                                                                              sick pay
+                                                                                                                                            d
+                                                                                                                                            e
+
+                                                                                                                                            12b
+                                                                                                                                            C
+623 CENTRAL AVENUE                                                                             14a Other
+                                                                                                                                            o
+                                                                                                                                            d
+                                                                                                                                            e
+YOUR CITY, YOUR STATE, YOUR ZIP                                                                                                             12c
+                                                                                                                                            C
+                                                                                                                                            o
+                                                                                                                                            d
+                                                                                                                                            e
+
+                                                                                                                                            12d
+                                                                                                                                            C
+                                                                                                                                            o
+                                                                                               14b Treasury Tipped Occupation Code(s)       d
+                                                                                                                                            e
+
+ f Employee’s address and ZIP code
+15 State   Employer’s state ID number              16 State wages, tips, etc. 17 State income tax        18 Local wages, tips, etc. 19 Local income tax              20 Locality name
+  YS                   34-600XXXX                                $8,000.00                    $400.00
+
+
+
+
+       W-2 Wage and Tax Statement                                              2026
+                                                                                                                        Department of the Treasury—Internal Revenue Service
+Form
+Copy 1—For State, City, or Local Tax Department
+
+
+
+
+                                                                                     140
+

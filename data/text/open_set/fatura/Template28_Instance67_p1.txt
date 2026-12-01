@@ -1,0 +1,27 @@
+TAX INVOICE
+
+Date: 13-Nov-2000 Buyer :Sherri Mccormick
+45278 Prince Glen
+North Wendy, ND 90568 US
+Tel:+(002)395-7637
+Email:jennifer80@example.net
+Site:http://gentry.net!
+
+BankName _ State Bank of Europe
+Branch Name Raf CAMP.
+
+Bank Account Number 18816552
+Bank Swift Code SBININBB250
+
+Description ‘QUANTITY PRICE
+Wiite fee! huge. 4.00 ‘$60.80
+Develop professor point. 3.00 sor.i7
+County 5.00 $241
+
+SUB_TOTAL : 736.26 EUR
+TAXVAT (6.82%): 50.18 EUR
+
+TOTAL : 753.31 EUR
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

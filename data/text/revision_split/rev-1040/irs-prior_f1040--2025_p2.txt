@@ -1,0 +1,81 @@
+ Form 1040 (2025)                                                                                                                                                                           Page 2
+
+ Tax and              11b    Amount from line 11a (adjusted gross income) .               .       .    . . . . . . . . .                        .   .     .    .     11b
+ Credits              12a    Someone can claim          You as a dependent                            Your spouse as a dependent
+                        b      Spouse itemizes on a separate return       c                           You were a dual-status alien
+                        d    You:        Were born before January 2, 1961                              Are blind
+                             Spouse:     Was born before January 2, 1961                               Is blind
+Standard
+deduction for—          e    Standard deduction or itemized deductions (from Schedule A) . . .                               .   .     .    .   .   .     .    .     12e
+• Single or           13a    Qualified business income deduction from Form 8995 or Form 8995-A .                             .   .     .    .   .   .     .    .     13a
+  Married filing
+  separately,           b    Additional deductions from Schedule 1-A, line 38 . . . . . . .                                  .   .     .    .   .   .     .    .     13b
+  $15,750             14     Add lines 12e, 13a, and 13b       . . . . . . . . . . . . . . . .                                              .   .   .     .    .      14
+• Married filing
+  jointly or          15     Subtract line 14 from line 11b. If zero or less, enter -0-. This is your taxable income                        .   .   .     .    .      15
+  Qualifying          16     Tax (see instructions). Check if any from Form(s):               1         8814         2       4972           3                         16
+  surviving
+  spouse,             17     Amount from Schedule 2, line 3        . . . . . . . . . . .                                 .   .   .     .    .   .   .     .    .      17
+  $31,500
+                      18     Add lines 16 and 17 . . . . . . . . . . . . . . .                                           .   .   .     .    .   .   .     .    .      18
+• Head of
+  household,          19     Child tax credit or credit for other dependents from Schedule 8812 .                        .   .   .     .    .   .   .     .    .      19
+  $23,625
+                      20     Amount from Schedule 3, line 8       . . . . . .                     .    .     .   .   .   .   .   .     .    .   .   .     .    .      20
+• If you checked
+  a box on line       21     Add lines 19 and 20 . . . . . . . . . .                              .    .     .   .   .   .   .   .     .    .   .   .     .    .      21
+  12a, 12b, 12c,      22     Subtract line 21 from line 18. If zero or less, enter -0-            .    .     .   .   .   .   .   .     .    .   .   .     .    .      22
+  or 12d, see inst.
+                      23     Other taxes, including self-employment tax, from Schedule 2, line 21                        .   .   .     .    .   .   .     .    .      23
+                      24     Add lines 22 and 23. This is your total tax . . . . . . . .                                 .   .   .     .    .   .   .     .    .      24
+ Payments             25     Federal income tax withheld from:
+ and                    a    Form(s) W-2 . . . . . .                  .   .   .   .   .   .       .    .     .   .   .   .       25a
+ Refundable             b    Form(s) 1099 . . . . . .                 .   .   .   .   .   .       .    .     .   .   .   .       25b
+ Credits                c    Other forms (see instructions) .         .   .   .   .   .   .       .    .     .   .   .   .       25c
+                        d    Add lines 25a through 25c . . . . . . . . . . . . .                                         .   .   .     .    .   .   .     .    .     25d
+                      26     2025 estimated tax payments and amount applied from 2024 return .                           .   .   .     .    .   .   .     .    .      26
+                             If you made estimated tax payments with your former spouse in 2025,
+If you have a                enter their SSN (see instructions):
+qualifying child,
+you may need to       27a    Earned income credit (EIC) . . . . .                 .   .   .       .    .     .   .   .   .       27a
+attach Sch. EIC.        b    Clergy filing Schedule SE (see instructions)         .   .   .       .    .     .   .   .   .   .    . .       .   .   .     .
+                        c    If you do not want to claim the EIC, check here .            .       .    .     .   .   .   .   .   .     .    .   .   .     .
+                      28     Additional child tax credit (ACTC) from Schedule 8812. If you do not want
+                             to claim the ACTC, check here . . . . . . . . . . . .                                               28
+                      29     American opportunity credit from Form 8863, line 8 .                 .    .     .   .   .   .       29
+                      30     Refundable adoption credit from Form 8839, line 13                   .    .     .   .   .   .       30
+                      31     Amount from Schedule 3, line 15 . . . . . .                          .    .     .   .   .   .       31
+                      32     Add lines 27a, 28, 29, 30, and 31. These are your total other payments and refundable credits                                     .      32
+                      33     Add lines 25d, 26, and 32. These are your total payments      . . . . . . . . . . .                                               .      33
+ Refund               34     If line 33 is more than line 24, subtract line 24 from line 33. This is the amount you overpaid                              .    .      34
+                   35a       Amount of line 34 you want refunded to you. If Form 8888 is attached, check here .                                 .   .     .          35a
+ Direct deposit?     b       Routing number                                               c Type:      Checking                                         Savings
+ See instructions.
+                     d       Account number
+                      36     Amount of line 34 you want applied to your 2026 estimated tax .                         .   .       36
+ Amount               37     Subtract line 33 from line 24. This is the amount you owe.
+ You Owe                     For details on how to pay, go to www.irs.gov/Payments or see instructions .                         .     .    .   .   .     .    .      37
+                      38   Estimated tax penalty (see instructions) . . . . . . . . . .                   38
+ Third Party          Do you want to allow another person to discuss this return with the IRS? See instructions.                                    Yes. Complete below.                   No
+ Designee             Designee’s                                                              Phone                                             Personal identification
+                      name                                                                    no.                                               number (PIN)
+
+ Sign                 Under penalties of perjury, I declare that I have examined this return and accompanying schedules and statements, and to the best of my knowledge and
+                      belief, they are true, correct, and complete. Declaration of preparer (other than taxpayer) is based on all information of which preparer has any knowledge.
+ Here
+                      Your signature                                              Date                     Your occupation                                    If the IRS sent you an Identity
+                                                                                                                                                              Protection PIN, enter it here
+                                                                                                                                                              (see inst.)
+ Joint return?     Spouse’s signature. If a joint return, both must sign.         Date                     Spouse’s occupation                                If the IRS sent your spouse an
+ See instructions.                                                                                                                                            Identity Protection PIN, enter it here
+ Keep a copy for
+                                                                                                                                                              (see inst.)
+ your records.
+                      Phone no.                                                   Email address
+
+ Paid                 Preparer’s name                            Preparer’s signature                                                Date                 PTIN                 Check if:
+ Preparer                                                                                                                                                                           Self-employed
+ Use Only             Firm’s name                                                                                                                         Phone no.
+                      Firm’s address                                                                                                                      Firm’s EIN
+ Go to www.irs.gov/Form1040 for instructions and the latest information.                                                                                                     Form 1040 (2025)
+

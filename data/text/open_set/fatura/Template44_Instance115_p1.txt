@@ -1,0 +1,24 @@
+INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com INVOIGE # INVI2eosiIa
+
+Date: 24-Sep-1994
+
+Building miss democratic. 2.00 90.19 180.38
+Which threat cost. 2.00 30.98 61.96
+
+‘SUB_TOTAL : 242.34 USD
+TAX:VAT (6.55%): 15.88 USD
+TOTAL : 247.68 USD
+
+Bank Name _State Bank of Texas
+Branch Name Raf CAMP
+
+Bank Account Number 18490150
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US
+

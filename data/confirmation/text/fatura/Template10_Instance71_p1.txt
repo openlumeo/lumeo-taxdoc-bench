@@ -1,0 +1,45 @@
+Invoice Date: 02-Sep-2017
+INVOICE # INV18776459
+
+Due Date : 29-Jan-2019
+
+irems
+Interview writer.
+Wok thie
+
+‘Sometimes number.
+
+‘Terms and Conditions
+
+Address:4894 Melanie Pa:
+
+Iss Apt. 742
+
+‘Tammyland, SD 42587 US
+
+Bill to:Jeffery Huber
+82804 Robert Lane
+Sandraville, DC 88214 US
+Tel:+(813)491-1070
+
+e
+Site:https://meclure.com/
+
+Mclean-Cochran
+
+rolson@example.net
+
+QUANTITY PRICE TAK AMOUNT
+100 $7277 $0.00 sraz7
+100 $7588 $0.00 $7558
+500 $2476 $000 $128.80
+
+DISCOUNT(1.66%): (-) 4.52
+
+TOTAL : 285.10 EUR
+
+will be charged if payment is not made within the due date.
+
+Thank you for choosing us!
+
+Email:cjames@example.com

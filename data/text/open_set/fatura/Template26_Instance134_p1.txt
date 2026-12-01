@@ -1,0 +1,26 @@
+Jensen Grou INVOICE
+‘Address:496 Buck Rest Suite 598
+Jenningsburgh, UT 95460 US
+
+Invoice number INV/69-65/571
+
+Invoice Date: 11-Jun-2019
+Due Date : 07-Nov-2013
+
+‘SHIP_TO:
+David Aguilar
+
+‘796 Saunders Heights Apt. 236
+Underwoodfurt, IL 90613 US
+Tol:+(259)808-4360
+Email:brandongarcia@example.org
+Site:https:/iwww-williams.com/
+
+Description ‘QUANTITY PRICE
+Stage face 6.00 $16.28
+‘Campaign answer 3.00 $62.74
+Note suffer. 1.00 $68.97
+Finish there fom, 6.00. S726)
+
+‘Terms and Conditions
+will b charged if payment is not made within the due date.

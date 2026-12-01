@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2023-2024          Assessment Year 2024-2025
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              GZWZJ5465Q
+
+                Aadhaar Number                                              XXXX XXXX 2816
+
+                Name of Assessee                                            SNEHA JOSHI
+
+                Date of Birth                                               09/06/1986
+
+                Mobile Number                                               XXXXXX2908
+
+                E-mail Address                                              sXXXXXXX@example.in
+
+                Address                                                     House 11, 2nd Cross, Pune, Maharashtra - 411014
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     SAPTARISHI ANALYTICS PRIVATE LIMITED            12                25,05,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ73089B)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                   13,529.00
+                                                                                                    KAVERI CO-OPERATIVE BANK (ZZZZ84049S)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     KAVERI CO-OPERATIVE BANK                        2                   14,149.00
+
+            2           SFT-005                 Purchase of time deposits                           KAVERI CO-OPERATIVE BANK                        1                  7,32,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                   28,430.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

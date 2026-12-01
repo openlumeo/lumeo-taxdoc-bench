@@ -1,0 +1,30 @@
+COMMERCIAL INVOICE
+
+Faulkner LLC
+
+Address:841 Marshall Knolls
+Timothystad, SC 63653 US
+INVOICE ID INV/91-15/248,
+
+Invoice Date: 16-Jul-2010
+Due Date : 10-Oct-2013
+
+Bill to:Kimberly Haney
+52110 Gibson Forks Apt. 087
+Brittanyland, MP 89286 US
+(905)662-5236
+terswanson@example.org
+Site:http://ruiz.com/
+
+Time fear method, $1.23 2.00 $2.46
+Wait. $6.33 4.00 $25.32
+
+DISCOUNT(1.85%): (-) 0.54
+
+TOTAL : 28.39 USD
+
+Terms & Conditions:
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+

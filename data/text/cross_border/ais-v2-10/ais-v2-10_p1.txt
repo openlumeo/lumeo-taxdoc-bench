@@ -1,0 +1,47 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          AARAV GUPTA | PAN YLLZG1801P | Aadhaar XXXX XXXX 2134
+
+          TDS-192 Salary received (Section 192)
+          Information source: SAHYADRI MEDISYS PRIVATE LIMITED (ZZZZ39150N)                Reported on: 08/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED        STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           06/07/2023                                     3,40,500.00            34,050.00         34,050.00      Active        3,40,500.00          3,40,500.00     -
+
+2           Q2           17/10/2023                                     3,40,500.00            34,050.00         34,050.00      Active        3,40,500.00          3,40,500.00     -
+
+3           Q3           28/01/2023                                     3,40,500.00            34,050.00         34,050.00      Active        3,40,500.00          3,40,500.00     -
+
+4           Q4           24/04/2024                                     3,40,500.00            34,050.00         34,050.00      Active        3,40,500.00          3,40,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: KAVERI CO-OPERATIVE BANK (ZZZZ57568N)              Reported on: 25/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED        STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           17/07/2023                                       10,772.00             1,077.00             1,077.00   Active          10,772.00           10,772.00      -
+
+2           Q2           24/10/2023                                       10,772.00             1,077.00             1,077.00   Active          10,772.00           10,772.00      -
+
+3           Q3           11/01/2023                                       10,772.00             1,077.00             1,077.00   Active          10,772.00           10,772.00      -
+
+4           Q4           14/04/2024                                       10,772.00             1,077.00             1,077.00   Active          10,772.00           10,772.00      -
+
+
+          SFT-016 Interest income
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 21/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED        STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           01/07/2023                                       21,698.00                 0.00                0.00    Active          21,698.00           21,698.00      -
+
+2           Q2           27/10/2023                                       21,698.00                 0.00                0.00    Active          21,698.00           21,698.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: KAVERI CO-OPERATIVE BANK           Reported on: 10/05/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED        STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           16/07/2023                                     7,67,000.00                 0.00                0.00    Active        7,67,000.00          7,67,000.00     -
+
+
+
+

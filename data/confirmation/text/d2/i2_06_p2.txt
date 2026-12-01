@@ -1,0 +1,35 @@
+  AIS | PAN YAIZS2842A | FY 2025-26
+
+
+  Part B2 - SFT Information
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             SFT-005                 Time deposits                                Kaveri Co-operative Bank       2       7,41,736.00     Active
+
+  2             SFT-016                 Interest income                              Godavari Urban Bank            1        14,506.00      Active
+
+
+  Part B3 - Payment of Taxes
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             TAX-ADV                 Advance tax                                  Challan                        1        99,291.00      Active
+
+
+  Part B4 - Demand and Refund
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             RFD                     Refund                                       CPC Bengaluru                  1            2,770.00   Active
+
+
+  Part B5 - Other Information
+  SR. NO.       INFORMATION CODE
+                               INFORMATION DESCRIPTION                               INFORMATION SOURCE         COUNT   AMOUNT              STATUS
+
+  1             OTH-DIV                 Dividend (other information)                 Registrar                      2            4,950.00   Active
+
+
+
+

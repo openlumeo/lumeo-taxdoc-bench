@@ -1,0 +1,27 @@
+COMMERCIAL INVOICE
+
+INVOICE # INV32394420
+Date: 01-Nov-2011
+
+SHIP_TO:
+‘Steven Woodward
+451 Hall Camp
+
+Marcberg, SD 03325 US
+Tol:+(830)119-4108
+Email:stevensfrederick@example.net
+Site:http:lfhicks.com!
+
+Amount
+Large agree. 124.56
+Nor stock. _ 302.92
+Imagine unit. 141,04
+Memory task take. 10.56.
+
+Total in words: six hundred p- ‘SUB_TOTAL : 579.08 $
+
+int three two
+
+‘Terms and Conditions
+
+will bo charged if payment is not made within the due date.

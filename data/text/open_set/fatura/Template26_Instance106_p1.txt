@@ -1,0 +1,25 @@
+Soda ie TAX INVOICE
+‘Adaress:496 Buck Rest Suite 598
+Jenningsburgh, UT 95460 US.
+
+INVOICE # INV/27-94/685
+Date: 27-Jan-2011
+Due Date : 15-Sep-2011
+
+‘SHIP_TO:
+‘Anne Hill
+
+2685 Roberts Shore
+Taylorberg, VI 91596 US.
+Tel:+(496)478-3220
+Email:scottbrown@example.net
+Site:https:/iwww.ingram.biz!
+
+Description ‘QUANTITY PRICE
+Lead bese, 2.00. $51.58
+‘Sell name best. 1.00) [so42
+‘Terms & Conditions:
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,

@@ -1,0 +1,45 @@
+  Tungabhadra Bank Limited | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                ZFNZM0856P                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Sneha Menon                                Address                          No. 9, Temple Street, Bengaluru, Karnataka
+                                                                                                                            560037
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted      Total TDS deposited
+
+  1         Kalpataru Fintech Services LLP                               ZZZZ53264H                           9,96,466.00              73,919.60               73,919.60
+
+  2         Sahyadri Medisys Private Limited                             ZZZZ23719C                           8,50,858.00              97,980.07               97,980.07
+
+  3         Tamraparni Digital Services Private Limited                  ZZZZ11376W                          12,08,212.00             1,00,706.15            1,00,706.15
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted            TDS deposited
+
+  1         192             22-Jun-2025                F                   07-Jul-2025                        2,49,116.50              18,479.90               18,479.90
+
+  2         192             13-Sep-2025                F                   14-Oct-2025                        2,49,116.50              18,479.90               18,479.90
+
+  3         194A            11-Dec-2025                F                   09-Jan-2026                        2,49,116.50              18,479.90               18,479.90
+
+  4         194J            06-Mar-2026                F                   04-Apr-2026                        2,49,116.50              18,479.90               18,479.90
+
+  5         192             20-Jun-2025                F                   16-Jul-2025                        2,12,714.50              24,495.02               24,495.02
+
+  6         192             01-Sep-2025                F                   18-Oct-2025                        2,12,714.50              24,495.02               24,495.02
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

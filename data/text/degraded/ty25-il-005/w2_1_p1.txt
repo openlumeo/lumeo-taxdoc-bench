@@ -1,0 +1,89 @@
+a Employee's social security number
+90-45-6789
+
+'b Employer identification number (EIN)
+
+12-3456789
+
+¢ Employer's name, address, and ZIP code
+
+Smol Employer
+301 N Wacker Bivd
+Northwestern, IL 60613
+
+d Control number
+
+@ Employee's first name and initial
+Sam
+
+301 Wacker Drive
+Chicago, IL 60613
+
+£ Employee's address and ZIP code
+15 State Employer's state ID number
+wu ___ [123456780
+
+Last name’
+‘Smoldoubleutwo
+
+16 State wages, tips, etc.] 17 State income tax
+28,921
+
+Form Ww-2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+Safe, accurate,
+
+OMB No. 1545-0029 FAST! Use
+
+Suff
+
+e0es
+
+1 Wages, tips, other compensation
+28,921
+
+3 Social security wages
+28,921
+
+5 Medicare wages and tips
+28,921
+
+7 Social security tips
+
+11 Nonqualified plans
+
+Sian Rot Th
+13, Stautoy a Taper
+14 Other
+
+18 Local wages, tips, etc.]19 Local income tax
+
+Visit the IRS website at
+www. irs.gov/efile.
+2 Federal income tax withheld
+1,023
+4 Social security tax withheld
+1,793
+6 Medicare tax withheld
+419
+8 Allocated tips
+
+10 Dependent care benefits
+
+12a See instructions for box 12
+
+8
+
+1
+1
+
+g
+
+12d
+
+20 Locality name
+
+Department of the Treasury—Intemal Revenue Service

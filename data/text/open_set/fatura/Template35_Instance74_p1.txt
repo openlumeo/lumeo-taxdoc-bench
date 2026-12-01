@@ -1,0 +1,29 @@
+INVOICE
+
+INVOICE ID INV/10-02/358
+‘Address:61959 Fernando Island Apt. 694 Invoice Date: 29-Nov-2013
+‘South Jessica, CT 86255 US
+GSTIN: 200X0C0C9424D1Z5
+
+Bill to:Brian Armstrong SHIP_TO;
+88138 Jennifer Meadows Amanda Dixon
+‘South Becky, ME 19392 US 415849 Ramirez Fields
+
+Leachburgh, TX 69899 US
+
+(381)437-5958
+Aer! Tel:+(005)890-5358
+
+ila Email:sandra93@example.org
+Site:https:/www.long-lewis.com/ Lita skaparrhiy
+
+Item Price Quantity Amount
+Despite same property. 67.23 1.00 67.23
+Affect house. 7.92 5.00 39.60
+
+TOTAL : 107.46 §
+
+Total in words: one hundred and se-
+ven point four six
+
+Note:Total payment due in 14 days.

@@ -1,0 +1,23 @@
+Buyer :Kathryn Smith
+14805 James Terrace Suit
+Joshuaberg, PR 29492 US
+Tel:+(108)003-1162
+
+GSTIN No, 24AADCP1453)/AZZ Site:https
+
+‘Address:047 Jackson Meadows Apt. 391
+Pearsonmouth, OH 83042 US
+
+INVOICE INVOICE # 0098-325
+Date: 07-Apr-2015
+Item Price Quantity Amount
+‘American. 42.74 5.00 213.70
+Already born the. 24.84 1.00 24.84
+
+AMOUNT_DUE : 243.25 $
+Total in words: two hundred and forty-
+-three point two five
+
+‘SUB_TOTAL : 238.54 §
+
+‘Thank you for choosing us!

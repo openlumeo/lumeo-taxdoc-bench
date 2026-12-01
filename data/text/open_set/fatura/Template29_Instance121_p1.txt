@@ -1,0 +1,32 @@
+COMMERCIAL INVOICE
+
+‘Address:03449 Andrade Hill Suite 722
+‘Campbeliville, PW 02320 US
+
+Email:choieric@example.net
+
+Buyer :Charles Gallegos Date: 18-Dec-2004
+1481 Cross Meadow, INVOICE # 3037-723
+Port Ryanville, PW 14712 US
+Tel:
+Email:lcampbell@example.org
+Site:http:/iwww.glover.biz/
+
+Ob 1D Description Unit price | Amount
+11,00 | 972081 | Everybody sea speak. 4.56. 4.56
+16,00 | 248393 | Admit north, 2056 | 123.36 |
+15,00 | 781503 _| Realize person up. 46.40 232.00
+4.00 [578487 [official none. 99.57 398.28
+Bank Nami Stato Bank of Texas SUB TOTAL 28-20: EUR
+
+Branch Name Raf CAMP. GST(18%) : 149.08
+Bank Account Number 14436338
+
+Bank Swift Code SBININBB250 TAX:VAT (6.07%): 50.31 EUR
+
+TOTAL : 863.52 EUR
+
+Total in words: eight hundred and sixt-
+y-three point five two
+
+Note:Total payment due in 14 days.

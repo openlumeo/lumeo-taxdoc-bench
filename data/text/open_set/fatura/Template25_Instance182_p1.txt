@@ -1,0 +1,27 @@
+Buyer :Mr. Frank Blair
+
+478 Andre Turnpike
+Kelly-Moss Brownside, TX 95295 US
+Address:6030 Willie Shores Suite 354 Tal:e(G24)508.2874
+
+Guerraton, TX 60058 US bertjennifer@example.org
+
+Email:meghan88@example.net
+
+Invoice number SY7M2d-827 Due Date : 25-Mar-1993
+Date: 16-Aug-2016
+
+Course board total. $52.92 3.00 $158.76
+Only director. $98.01 2.00 $196.02
+Trial prepare. $49.25 2.00 $98.50
+
+SUB_TOTAL : 453.28 EUR
+
+GST(5%) : 22.66
+
+GST(18%) : 81.59
+
+GST(20%) : 90.66
+GST(1%) : 4.53,
+
+TOTAL : 472.86 EUR

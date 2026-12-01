@@ -1,0 +1,46 @@
+Address:16424 Timothy Mission
+Markville, AK 58294 US
+
+Email:melvindo@example.net
+‘www.ThompsonandSons.org
+(GSTIN: 12345670 00070007
+
+INVOICE
+
+Date: 21-May-2019
+Due Date : 24-Nov-2006
+PO Number 94
+
+Buyer Jerome Cooper
+1637 Shawn Forest Apt. 944
+Rosalesshire, ND 30133 US
+Tol:+(623)828-4753
+Email:garciajesus@example.net
+Site:http://www.yu.com!
+
+GSTIN: OG@AAMFCO376K124
+
+TEMS (QUANTITY, PRICE
+Me unititem issue. 6.00 S775
+‘Science mission 1.00 $48.99
+{Give article deep. 5.00 s77.02
+Ready TV perform, 4.00 $65.63
+‘Statement Congress find 3.00 $9.19
+
+Total in words: one thousand, two hundr-
+ed and one point two two
+
+Bank Name Central Bank of USA.
+Branch Name Raf CAMP.
+
+Bank Account Number 18569841
+
+Bank Swift Code SBININBB250
+
+Note:Total payment due in 14 days.
+
+‘SUB_TOTAL : 1190.68 EUR
+DISCOUNT(2.14%): (-) 25.48.
+TAX:VAT (3.61%): 42.93 EUR
+
+TOTAL : 1201.22 EUR

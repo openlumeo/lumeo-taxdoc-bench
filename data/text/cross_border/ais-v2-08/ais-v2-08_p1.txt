@@ -1,0 +1,47 @@
+                       Annual Information Statement : Detailed Information for FY 2024-2025
+          ADITI MEHTA | PAN FUEZM9761M | Aadhaar XXXX XXXX 5342
+
+          TDS-192 Salary received (Section 192)
+          Information source: ASHOKA PRECISION COMPONENTS LIMITED (ZZZZ50776Z)                   Reported on: 22/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           21/07/2024                                     6,69,500.00            66,950.00         66,950.00   Active        6,69,500.00          6,69,500.00     -
+
+2           Q2           06/10/2024                                     6,69,500.00            66,950.00         66,950.00   Active        6,69,500.00          6,69,500.00     -
+
+3           Q3           27/01/2024                                     6,69,500.00            66,950.00         66,950.00   Active        6,69,500.00          6,69,500.00     -
+
+4           Q4           12/04/2025                                     6,69,500.00            66,950.00         66,950.00   Active        6,69,500.00          6,69,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: GODAVARI URBAN BANK (ZZZZ68729J)             Reported on: 02/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           12/07/2024                                       10,734.00             1,073.00          1,073.00   Active          10,734.00           10,734.00      -
+
+2           Q2           14/10/2024                                       10,734.00             1,073.00          1,073.00   Active          10,734.00           10,734.00      -
+
+3           Q3           25/01/2024                                       10,734.00             1,073.00          1,073.00   Active          10,734.00           10,734.00      -
+
+4           Q4           04/04/2025                                       10,734.00             1,073.00          1,073.00   Active          10,734.00           10,734.00      -
+
+
+          SFT-016 Interest income
+          Information source: GODAVARI URBAN BANK          Reported on: 16/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           10/07/2024                                       21,706.00                 0.00              0.00   Active          21,706.00           21,706.00      -
+
+2           Q2           01/10/2024                                       21,706.00                 0.00              0.00   Active          21,706.00           21,706.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: GODAVARI URBAN BANK          Reported on: 27/06/2025
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED       TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           17/07/2024                                     3,88,000.00                 0.00              0.00   Active        3,88,000.00          3,88,000.00     -
+
+
+
+

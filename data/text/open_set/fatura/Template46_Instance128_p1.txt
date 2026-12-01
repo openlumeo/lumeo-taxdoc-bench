@@ -1,0 +1,30 @@
+TAX INVOICE
+
+INVOICE 1D 2900-870 Invoice Date: 08-Dec-1998 Due Date : 14-Jul-2000
+BILL_TO:
+Christopher Long Morton-Leach
+
+367 Hart Springs Suite 428
+Kimstad, 10 84452 US.
+
+Tel:+(197)531-3488 ‘Address:98324 Espinoza View
+Email:mitchelldalton@example.com North Olivia, NY 66612 US
+Site:https:/Imartinez.bizl
+
+irems ‘quantiy PRICE TAK AMOUNT
+‘Note far especialy 100 $63.21 $0.00 $6321
+Bed ess. 200 $2638 $0.00 $52.76
+
+‘SUB_TOTAL : 115.97 $
+
+TAXVAT (6.22%): 7.21§
+
+TOTAL: 119.30 §
+
+Bank Name State Bank of India
+Branch Name Raf CAMP.
+
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!

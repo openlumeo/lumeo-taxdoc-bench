@@ -1,0 +1,52 @@
+a Employee's social security number
+90-45-6789
+
+» Employer identification number (EIN)
+12-3456789
+
+¢ Employer's name, address, and ZIP code
+QA
+
+2 Terminal St
+Virginia Beach, VA 23450
+
+Safe, accurate, Visit the IRS website at
+OMB No. 1545-0029 FAST! Use www. irs.gov/efile.
+
+1 Wages, tips, other compensation | 2 Federal icone tax withheld
+ie
+3 Social security wages 4 Social security tax withheld
+ta
+5 Medicare wages and tips 6 Medicare tax withheld
+es
+7 Social security tips 8 Allocated tips
+.
+10 Dependent care benefits
+Se
+11 Nonqualified plans 12a See instructions for box 12
+13 ay = eae
+
+eri |
+
+© Employee's first name and initial Last name Suff.
+Taxpayer Tester
+
+1 Drone Lane
+Winchester, VA 22601
+
+VA SDI- E12
+
+# Employee's address and ZIP code
+15 State “Employer's state ID number
+vA _ | 123456789
+
+PT
+
+19 Local income tax
+
+18 Local wages, tips, etc] 1
+
+Form Ww 2 Wage and Tax Statement Ps 0 Ps) 5 Department of the Treasury— internal Revenue Service
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.

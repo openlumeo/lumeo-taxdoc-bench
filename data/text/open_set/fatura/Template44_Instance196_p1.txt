@@ -1,0 +1,29 @@
+TAX INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com \rivoles numbar 2799-298;
+
+Date: 28-Jul-2007
+
+Qi IC
+Project improve. 3.00 31.90 95.70
+Project same seven. 2.00 1.26 2.52
+
+‘Suddenly power. 3.00 6.78 20.34
+Under me. 6.00 10.87 65.22
+Health have down. 4.00 34.14 136.56
+
+‘SUB_TOTAL : 320.34 EUR
+TAX:VAT (4.36%): 13.95 EUR
+TOTAL : 329.74 EUR
+
+Bank Name Central Bank of England
+Branch Name Raf CAMP
+
+Bank Account Number 15333149
+
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US

@@ -1,0 +1,47 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Bill to:John Castro
+5844 Williams Forest
+Witsonstad, SC 11740 US
+Tol:+(828)777-7377
+Email:umorrison@example.com
+Site:https://watts-allen.org/
+
+Description
+Experience hotel somebody.
+“Third present consumer.
+Day stuff itary.
+
+Hither.
+
+‘QUANTITY
+400
+1.00
+2.00
+6.00
+
+COMMERCIAL INVOICE
+
+Invoice number INV/23-45/398
+Date: 30-Sep-2021
+
+PRICE
+$30.45
+$82.08
+star
+$73.66
+
+‘SUB_TOTAL : 654.78 $
+
+GST(7%) : 45.83,
+
+TOTAL : 690.83 §

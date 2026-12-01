@@ -1,0 +1,193 @@
+{
+  "archive": "$ARCHIVE_DIR",
+  "n_files": 40017,
+  "duplicates_md5": {
+    "f77f52feefe3688f0ed07d466c9c10ab": [
+      "f6744 (samples with qna).pdf",
+      "f6744 k.pdf",
+      "f6744.pdf"
+    ]
+  },
+  "pdf_form": {
+    "Schedule C (Form 1040)": 1,
+    "1099-K": 1,
+    "1099-MISC": 1,
+    "1099-NEC": 1,
+    "6744": 3,
+    "W-9": 1
+  },
+  "ext": {
+    "pdf": 8,
+    "json": 30001,
+    "xlsx": 2,
+    "csv": 4,
+    "(none)": 1,
+    "txt": 1,
+    "jpg": 10000
+  },
+  "Accounts-Payable.xlsx_currency": {
+    "EUR": 138,
+    "CAD": 145,
+    "GBP": 173,
+    "USD": 175,
+    "AUD": 169
+  },
+  "name_fields": {
+    "accounts_payable_distinct_vendors": 5,
+    "f6744_distinct_scenario_taxpayer_headings": 86,
+    "invoice_records_distinct_customer_names": 74,
+    "invoice_records_names_with_org_suffix": 37,
+    "invoice_records_email_role_mailbox_rows": 139,
+    "invoice_records_email_other_local_part_rows": 17,
+    "fatura_buyer_blocks": 6200
+  },
+  "General-Ledger.xlsx_currency": {
+    "GBP": 396,
+    "EUR": 382,
+    "AUD": 408,
+    "USD": 401,
+    "CAD": 413
+  },
+  "pii_total": {
+    "ssn_masked_with_X": 117,
+    "ein_valid_prefix": 3,
+    "email_other_domain": 192,
+    "phone_555_fictional": 71,
+    "phone_other": 9411,
+    "street_address_shape": 2400,
+    "email_reserved_example_domain": 13899
+  },
+  "pii_files": {
+    "ssn_masked_with_X": 3,
+    "ein_valid_prefix": 3,
+    "email_other_domain": 6,
+    "phone_555_fictional": 14,
+    "phone_other": 8606,
+    "street_address_shape": 2049,
+    "email_reserved_example_domain": 9107
+  },
+  "invoice_records_country": {
+    "USA": 58,
+    "UK": 19,
+    "France": 12,
+    "Germany": 18,
+    "Canada": 15,
+    "Australia": 14,
+    "Japan": 9,
+    "": 24,
+    "India": 15,
+    "China": 10,
+    "Switzerland": 5,
+    "Spain": 1
+  },
+  "invoice_records_currency": {
+    "USD": 78,
+    "GBP": 20,
+    "EUR": 33,
+    "CAD": 15,
+    "AUD": 15,
+    "JPY": 9,
+    "INR": 15,
+    "CNY": 10,
+    "CHF": 5
+  },
+  "fatura_annotation_format": {
+    "COCO_compatible_format": 10000,
+    "Original_Format": 10000,
+    "layoutlm_HF_format": 10000
+  },
+  "fatura_currency": {
+    "EUR": 3075,
+    "USD": 3051,
+    "none": 3871,
+    "\u20ac": 2,
+    "$": 1
+  },
+  "fatura_taxtype": {
+    "no TAX field": 6200,
+    "VAT": 3800
+  },
+  "fatura_has_gstin_field": {
+    "no": 9000,
+    "yes": 1000
+  },
+  "fatura_title": {
+    "none": 2600,
+    "TAX INVOICE": 2512,
+    "INVOICE": 2456,
+    "COMMERCIAL INVOICE": 2432
+  },
+  "fatura_template": {
+    "Template10": 200,
+    "Template11": 200,
+    "Template12": 200,
+    "Template13": 200,
+    "Template14": 200,
+    "Template15": 200,
+    "Template16": 200,
+    "Template17": 200,
+    "Template18": 200,
+    "Template19": 200,
+    "Template1": 200,
+    "Template20": 200,
+    "Template21": 200,
+    "Template22": 200,
+    "Template23": 200,
+    "Template24": 200,
+    "Template25": 200,
+    "Template26": 200,
+    "Template27": 200,
+    "Template28": 200,
+    "Template29": 200,
+    "Template2": 200,
+    "Template30": 200,
+    "Template31": 200,
+    "Template32": 200,
+    "Template33": 200,
+    "Template34": 200,
+    "Template35": 200,
+    "Template36": 200,
+    "Template37": 200,
+    "Template38": 200,
+    "Template39": 200,
+    "Template3": 200,
+    "Template40": 200,
+    "Template41": 200,
+    "Template42": 200,
+    "Template43": 200,
+    "Template44": 200,
+    "Template45": 200,
+    "Template46": 200,
+    "Template47": 200,
+    "Template48": 200,
+    "Template49": 200,
+    "Template4": 200,
+    "Template50": 200,
+    "Template5": 200,
+    "Template6": 200,
+    "Template7": 200,
+    "Template8": 200,
+    "Template9": 200
+  },
+  "fatura_filename_split_instances": {
+    "train": 7200,
+    "test": 1400,
+    "dev": 1400
+  },
+  "fatura_filename_split_templates": {
+    "train": 36,
+    "test": 7,
+    "dev": 7
+  },
+  "fatura_split_conflict": {
+    "strat2_train_templates": 40,
+    "filename_train_templates_also_in_strat2_train": 34,
+    "filename_test_templates_in_strat2_train": 4,
+    "strat2_test_equals_dev": 1
+  },
+  "fatura_format_text_overlap": {
+    "checked": 50,
+    "mean_share_of_original_tokens_in_hf_words": 0.741,
+    "min_share": 0.641
+  }
+}

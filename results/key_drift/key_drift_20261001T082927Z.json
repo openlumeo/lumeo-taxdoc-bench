@@ -1,0 +1,141 @@
+{
+  "pin": "b933af157480fa690d018a5b47020da009dbb825",
+  "upstream_head": "b933af157480fa690d018a5b47020da009dbb825",
+  "upstream_head_info": "2026-09-29 20:18:49 -0700 Add GPT-6.1 Sol support and TY25 results (#141)",
+  "commits_ahead": 0,
+  "changed_cases": [],
+  "key_changes": {},
+  "changed_input_files": [],
+  "pending_prs": [
+    {
+      "number": 139,
+      "title": "Correct the TY25 CA-007 retirement deduction and the CA-007/CA-008 depreciation input",
+      "url": "https://github.com/column-tax/tax-calc-bench/pull/139",
+      "head": "288a4f2f991d20b83304cd06b10b641c266dabb1",
+      "updated": "2026-10-01T02:32:48Z",
+      "merge_base": "b933af157480fa690d018a5b47020da009dbb825",
+      "merge_base_is_pin": true,
+      "changed_cases": [
+        "ty25-ca-007"
+      ],
+      "key_changes": {
+        "ty25-ca-007": {
+          "status": "M",
+          "n_changed_leaves": 20,
+          "changes": [
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540/Tax/StateIncomeTax",
+              "old": "960",
+              "new": "932"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540/TaxableIncome/CAAGI",
+              "old": "66748",
+              "new": "66083"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540/TaxableIncome/CADeductions",
+              "old": "26800",
+              "new": "26850"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540/TaxableIncome/CATaxableIncome",
+              "old": "39948",
+              "new": "39233"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540/TaxableIncome/FederalAGI",
+              "old": "42561",
+              "new": "41896"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540/TaxableIncome/SubtotalAfterCASubtractions",
+              "old": "42561",
+              "new": "41896"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/CADeductions",
+              "old": "26800",
+              "new": "26850"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/CAItemizedDeductions",
+              "old": "26800",
+              "new": "26850"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/FederalAmounts/FederalAGI",
+              "old": "42561",
+              "new": "41896"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/FederalAmounts/MedicalAndDentalAllowance",
+              "old": "3192",
+              "new": "3142"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/FederalAmounts/Total",
+              "old": "27868",
+              "new": "27918"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/FederalAmounts/TotalMedicalAndDentalExpenses",
+              "old": "5108",
+              "new": "5158"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/JobExpenseAndMiscDeductions/FederalAGI",
+              "old": "42561",
+              "new": "41896"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/JobExpenseAndMiscDeductions/FederalMiscDeductionAllowance",
+              "old": "851",
+              "new": "838"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/Total",
+              "old": "26800",
+              "new": "26850"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/TotalAdjustments",
+              "old": "26800",
+              "new": "26850"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/AdjToFederalItemizedDeductions/TotalItemizedDeductions",
+              "old": "26800",
+              "new": "26850"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/IncomeAdjSchedule/AdjustmentsToIncome/FederalAmounts/NetAdjustments",
+              "old": "3593",
+              "new": "4258"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/IncomeAdjSchedule/AdjustmentsToIncome/FederalAmounts/SEPSimpleQualifiedPlans",
+              "old": "605",
+              "new": "1270"
+            },
+            {
+              "path": "CA-Return/CA-ReturnData/CAForm540ScheduleCA/IncomeAdjSchedule/AdjustmentsToIncome/FederalAmounts/Total",
+              "old": "42561",
+              "new": "41896"
+            }
+          ]
+        }
+      },
+      "changed_input_files": [
+        {
+          "status": "M",
+          "path": "tax_calc_bench/ty25/test_data/ty25-ca-007/input/remaining_data.json"
+        },
+        {
+          "status": "M",
+          "path": "tax_calc_bench/ty25/test_data/ty25-ca-008/input/remaining_data.json"
+        }
+      ]
+    }
+  ]
+}

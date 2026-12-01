@@ -1,0 +1,32 @@
+INVOICE
+
+INVOICE # 6Y5M50-925 Invoice Date: 11-Apr-2021 Due Date : 30-Apr-2017
+BILL_TO:
+Jordan Wood Morton-Leach
+
+162891 Dominguez Divide
+Port Mary, NC 87938 US
+
+Tel:+(562)166-2016 ‘Address:98324 Espinoza View
+Email:walterserin@example.com North Olivia, NY 66612 US
+Site:https:lllong.net!
+
+ems QUANTITY PRICE TAK AMOUNT
+Gir. 200 $302 $0.00 $608
+Lose cal 400 $2057 $0.00 $8228
+‘Otwant record 600 © si1s2 $0.00 seo.t2
+Child hospital reflect reatment 600 $48.26 $0.00 $289.56
+
+‘SUB_TOTAL : 447.00 $
+
+TAXVAT (5.71%): 25.53 $
+
+TOTAL : 467.70 §
+
+Bank Name State Bank of India
+Branch Name Raf CAMP.
+
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+‘Thank you for your business!

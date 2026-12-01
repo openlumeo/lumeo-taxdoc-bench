@@ -1,0 +1,48 @@
+Graham, Carrillo and Stark
+
+110 Lee Haven
+le, IN 23979 US www.GrahamCarrilloandStark.com
+Email:ghodges@example.org
+
+GSTIN : 24HDE7487RESRTS
+
+INVOICE # 9194-243 Date: 14-Feb-1993,
+Buyer :Yolanda Clark
+20087 Ewing Viaduct Apt. 473
+Shirleychester, NY 80005 US
+Tel:+(850)677-6255
+Email:christensenkimberly@example.com
+Siterhttp:/iwww.soto.com/
+
+Due Date : 08-Jun-2005
+
+SHIP_TO:
+Guy Rogers
+
+3408 Reed Course
+Mekinneyland, 1A 94809 US
+Tel:4(056)774-6905
+Emall:pereztravis@example.com
+Site:http:/iwww.goodwin.org!
+
+TEMS QUANTITY, PRICE
+
+Recent ground: 3.00 $26.47
+Gan trouble brother 100) $31.35
+Sie standard imagine 100) $26.12,
+
+‘SUB_TOTAL : 136.88 USD
+
+TOTAL : 136.40 USD
+
+Total in words: one hundred and th-
+irty-six point four
+
+BankName _State Bank of Europe
+Branch Name Raf CAMP
+
+Bank Account Number 11406044
+Bank Swift Code  SBININBB250
+
+Terms and Conditions
+will be charged i payment is not made within the due date.

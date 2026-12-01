@@ -1,0 +1,25 @@
+COMMERCIAL INVOICE
+
+INVOICE ID 6Y8M7d-354
+‘Address:61959 Fernando Island Apt. 694 Date: 07-Mar-2004
+‘South Jessica, CT 86255 US
+
+GSTIN: 200X0C0C9424D1Z5
+
+SHIP_TO:
+
+6602 Frances Spring Apt. 585
+North Olivia, PR 03801 US
+Tel:+(747)927-2779 New Dobrastad, GU 47768 US
+Email:bryan03@example.net Tol:+(947)745-6449
+Site:http:/terry.com! Email:blake42@example.org
+
+Item Price Quantity Amount
+Protect them. 33.45 6.00 200.70
+In simply score always. 62.46 4.00 249.84
+
+TOTAL : 459.10 EUR
+Total in words: four hundred and f-
+ifty-nine point one
+
+‘Thank you for your business!

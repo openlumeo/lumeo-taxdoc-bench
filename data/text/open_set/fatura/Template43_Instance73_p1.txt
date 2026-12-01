@@ -1,0 +1,41 @@
+INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+
+Brandon Moore
+613 Aaron Turnpike
+Kempfort, LA 09259 US.
+Tol:+(763}484-6412
+Email:joezamora@example.org
+Site:https:lfiores-lopez.com!
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+INVOICE # 7¥3M1d-131
+
+Date: 09-Nov-2018
+
+Due Date : 28-Apr-2022
+
+Lory lip Description. Unit price | Amount
+4.00 | 352799 | Financial democratic mouth conferehoe. 31.79 127.16
+6.00 | 373555 _| Test Mrs campaign. 70.05 420.30
+4.00 | 555547 | Material. 76.18 304.72
+4.00 | 776437 | Member respond. 43.84 175.36
+1.00 _|.868164_| still 1.13 1.13
+
+‘SUB_TOTAL : 1078.67 USD
+
+DISCOUNT(2.1
+
+) 22.65
+
+TAX:VAT (3.93%): 42.35 USD
+
+TOTAL : 1071.08 USD
+

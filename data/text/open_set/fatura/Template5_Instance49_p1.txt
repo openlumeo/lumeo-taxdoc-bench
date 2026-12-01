@@ -1,0 +1,29 @@
+Date: 23-Oct-2003
+Invoice number INV/19-96/714
+PO Number :41
+
+Bill to:Lindsey Howell
+'5987 Smith Mission Suite 917
+‘Susanbury, MO 01957 US
+Tel:4(177)882-8098
+Email:howardzachary@example.net
+Site:https:!/beard-calderon.org!
+
+‘ty © Description Unitprice | Amount
+3.00 591959 | Fast vst ess e407, 19221
+4.00 15342 | Skin group. 57.22 228.88
+
+SUB_TOTAL : 421.09 EUR
+TAX:VAT (6.28%): 18.02 EUR
+BALANCE DUE : 423.40 EUR
+Total in words: four hundred and twe-
+nty-three point four
+
+Note:
+This order is shipped through blue dart courier
+
+Address:233 Foster Gardens
+Johnburgh, ID 41900 US
+
+Bailey Group
+Email:paul73@example.com

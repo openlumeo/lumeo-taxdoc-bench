@@ -1,0 +1,31 @@
+‘Address:66636 Hernandez Loaf Suite 714
+Lisafurt, LA 33980 US
+
+INVOICE
+
+Invoice number INV/27-07/587
+
+Date: 10-Jun-2012
+
+‘SHIP_TO:
+Richard Smith
+174 Peterson Vill
+Lake Brittany, OH 97137 US
+Tel:+(509}238-2196
+Email:volsen@example.net
+Site:http:/www.morrison-schultz.com!
+
+Redluce produetion.
+So almost bar.
+Reduce fear past.
+
+Total in words: six hundred and ninety-
+-three point five thre
+
+Note:Total payment due in 14 days.
+
+$4.40 5.00 $22.00
+$93.36 6.00 $560.16
+$14.00 6.00 $84.00
+
+TOTAL : 693.53 EUR

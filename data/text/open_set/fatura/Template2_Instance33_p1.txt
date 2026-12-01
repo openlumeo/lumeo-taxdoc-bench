@@ -1,0 +1,39 @@
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Buyer :Laurie Perez
+569 Sharon Walks
+
+East Michaelstad, PA 08743 US
+Tel:+(670)859-6334
+Email:tgalvan@example.org
+Site:http://www.golden-hicks.com/
+
+Description
+Else hit
+Five today guy tke
+
+‘QUANTITY
+2.00
+5.00
+
+INVOICE
+
+Invoice number 4¥6M74-223
+Date: 19-Oct-1994
+
+PRICE
+$33.98
+$64.19
+
+‘SUB_TOTAL : 388.83 USD
+
+GST(7%) : 27.22
+
+TOTAL : 398.50 USD

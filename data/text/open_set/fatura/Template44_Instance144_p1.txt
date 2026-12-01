@@ -1,0 +1,30 @@
+TAX INVOICE
+
+Knight, Huffman and Moore
+
+INVOICE ID INV72540957
+
+Email:andrewcowan@example.com
+
+Invoice Date: 31-May-2018
+
+Ql Ic
+‘Modern. 2.00 57.40 114.80
+Get crime. 3.00 88.64 265.92
+Group such. 6.00 6.72 40.32
+Discussion white. 6.00 33.70 202.20
+Remain manage. 4.00 97.63 390.52
+
+‘SUB_TOTAL : 1013.76 §
+TAXVAT (6.91%): 70.07 $
+TOTAL : 1041.25 §
+
+Bank Name Central Bank of England
+Branch Name Raf CAMP
+
+Bank Account Number 18213949
+
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US

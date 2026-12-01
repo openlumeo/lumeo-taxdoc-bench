@@ -1,0 +1,39 @@
+Invoice number 2392-280
+Invoice Date: 26-Dec-2003
+
+Buchanan and Sons
+
+‘Address:831 Harrison Manors Suite 420
+
+New Pamela, MO 75723 US.
+Email:lewisjames@example.com
+
+‘www.BuchananandSons.com
+
+GSTIN : 344ABCBSS76GIZX
+
+Bill to:Zachary Hunt
+
+3729 Jarvis Club
+
+‘South Gloriaburgh, GU 87253 US
+(183)558-3495
+
+layryan@example.org
+
+Site:https://chaney-black.com!
+
+Qvy Description Amount |
+11.00 Eye. 79.96__|
+4.00 __| Bank a way expert 3.44
+2.00 ___ Dog ever evening. 764 |
+4,00 _| Suddenly blue, 243,24
+4,00 __| Goal this important science. 4027 | 161.08 |
+Total in words: five hundred and fift- ‘SUB_TOTAL : 545.36 §
+
+y-two point seven four
+
+TOTAL : 552.74
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.

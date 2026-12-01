@@ -1,0 +1,21 @@
+INVOICE
+
+INVOICE ID INV/33-76/148
+Date: 12-Aug-1999
+Due Date : 04-May-2005,
+
+Crime. $32.91 5.00 $164.55
+Sure stage. $63.39 1.00 $63.39
+Effect leg our. $4.90 2.00 $9.80
+
+DISCOUNT(3.9%): (-) 9.27
+‘SUB_TOTAL : 237.74 $
+TAXVAT (5.20%): 12.35 $
+
+TOTAL : 240.44 §
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+‘Thank you for your business!
+Emailslisa97@example.org

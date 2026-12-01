@@ -1,0 +1,25 @@
+  Sindhu Federal Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+
+  PART-I (continued)
+  Sr        Section         Transaction date           Status of bookingDate of booking              Amount paid/credited      Tax deducted                TDS deposited
+
+  7         194J            25-Dec-2025                F                    09-Jan-2026                         5,63,337.25                 36,606.28                36,606.28
+
+  8         192             23-Mar-2026                F                    05-Apr-2026                         5,63,337.25                 36,606.28                36,606.28
+
+
+  PART-IV - Details of Tax Collected at Source
+  No Transactions Present
+
+  PART-V - Details of Tax Paid (other than TDS or TCS)
+  Sr      Major head        Minor head         Tax                   Surcharge           Total             BSR code           Date of deposit           Challan serial number
+
+  1       0021              300                34,924.00             0.00                28,690.00         1296801            19-Mar-2026               33071
+
+
+  Legend for status of booking: U - Unmatched, P - Provisional, F - Final, O - Overbooked, M - Matched
+
+
+
+

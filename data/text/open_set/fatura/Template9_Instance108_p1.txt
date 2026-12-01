@@ -1,0 +1,26 @@
+Navarro, Ford and Bryan Invoice number INV29563029
+
+Date: 09-Mar-2012
+GSTINIUIN: 09AABCS142961ZS.
+
+Email:rclark@example.org
+Buyer ‘Heather Mathews
+
+4831 Joshua Skyway Apt. 282
+
+Lake Amandafort, 1A 93314 US
+Tel:+(780)306-5629
+Email:johnsonterri@example.org
+Site:http:/www.lawson.com/
+
+Unit Price Amount
+72.95.
+21.78
+
+Total in words: seven hundred and thirt-
+y-two point three eight
+
+TOTAL : 732.38 EUR
+
+Note:
+This order is shipped through blue dart courier,

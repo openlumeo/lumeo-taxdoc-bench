@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN UADZB1124B | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           UADZB1124B                                         Name                      Sneha Bhat
+
+  Date of birth                 24/08/1962                                         Mobile number             ******6231
+
+  E-mail address                a*****@example.in                                  Address                   B-204, Shanti Apartments, Pune, Maharashtra 411014
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                     COUNT      AMOUNT                STATUS
+
+  1               TDS-192                                                            Kalpataru Fintech Services LLP               12           7,36,926.00   Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ48837W)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                      4            29,752.00    Active
+                                        securities                                   (ZZZZ81324D)
+
+
+
+

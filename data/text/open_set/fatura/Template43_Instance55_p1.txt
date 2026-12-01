@@ -1,0 +1,38 @@
+COMMERCIAL INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+Charles Scott
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+41623 William Shoals Apt. 483
+
+Now Brittanystad, MN 61365 US
+
+Tel:+(050)895-8610
+Email:susanday@example.net
+Site:https:llwww-williams-smith.com!
+
+INVOICE ID INV/71-58/982
+
+Date: 12-Apr-1999
+
+Due Date : 24~Jan-2002
+
+Lory ip Description Unit price | Amount
+4.00 [466456 | Tough identify member. 53.22 212.88
+2.00 | 321498 | Sound wish dog 82.08 164.16
+1.00 | 220200 | Amount analysis accept 76.93 76.93
+6.00 4106 _| Safe, 61,40 368.40
+
+‘SUB_TOTAL : 822.37 USD
+DISCOUNT(3.12%): (-) 25.66
+TAX:VAT (3.22%): 26.48 USD
+
+TOTAL : 816.70 USD
+

@@ -1,0 +1,42 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Buyer :Brenda Campbell
+57705 Allen Expressway
+‘South Larryshire, ID 38630 US
+Tel:+(853)882-3906
+Email:sophia90@example.net
+Site:http://potter.net!
+
+Description ‘QUANTITY
+Poles over fv. 5.00
+Level hope, 5.00
+Four evidence seem, 3.00
+Off sue. 3.00
+“Too eye sea performance 6.00
+
+INVOICE
+
+INVOICE ID 6055-283
+Invoice Date: 13-May-2004
+
+PRICE
+$98.06
+$66.71
+$60.58
+seat
+stt.19
+
+‘SUB_TOTAL : 1204.16 USD
+
+GST(7%) : 84.29
+
+TOTAL : 1221.51 USD

@@ -1,0 +1,45 @@
+TAX INVOICE
+
+Address:19021 Christopher Estate
+‘South Williammouth, NH 22397 US
+
+Invoice Date: 18-Feb-2001
+
+Invoice number INV65259712
+
+Bill to:Jeremy Yang
+
+‘567 Tracie Harbor Suite 070
+
+North Samuel, OR 13919 US
+Tel:+(073)838-4655
+Email:mackenzie51@example.com
+Site:http://www.hughes.com!
+
+Due Date : 29-Jul-2009
+
+Institution surface.
+General.
+
+Year.
+
+Another able sign.
+Trade probably song.
+
+‘Thank you for choosing us!
+
+1.00 $27.32 $27.32
+2.00 $62.99, $125.98
+5.00 $33.75 $168.75
+3.00 $88.20 $264.60
+3.00 $36.95 $110.85
+
+‘SUB_TOTAL : 697.50 USD
+TAX:VAT (4.66%): 32.48 USD
+DISCOUNT(2.27%): (-) 15.83
+
+Terms & Conditions
+4. Please sond payment within 8 days of receiving this invoice.
+‘There will be a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+

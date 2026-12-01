@@ -1,0 +1,45 @@
+Address:16424 Timothy Mission
+Markville, AK 58294 US
+
+Email:melvindo@example.net
+‘www.ThompsonandSons.org
+(GSTIN: 12345670 00070007
+
+INVOICE
+
+Date: 02-Jul-1994
+Due Date : 28-Jul-2002
+PO Number :17
+
+0905 Peterson Crossroad
+West Benjamin, MA 61218 US
+Tol:+(243)611-1546
+Email:wfox@example.com
+Site:http://www.collins.com!
+
+GSTIN: OG@AAMFCO376K124
+
+TEMS (QUANTITY, PRICE
+is beautiful 4.00 $69.42
+‘Number lass 500 $41.80
+Information along, 100) $80.08
+Sometimes. 4.00 $691
+Rate coach none 2.00 $19.55
+
+Total in words: seven hundred and nin-
+teen point nine three
+
+Bank Name State Bank of California
+Branch Name Raf CAMP.
+
+Bank Account Number 17750167
+
+Bank Swift Code SBININBB250
+
+Note:Total payment due in 14 days.
+
+SUB_TOTAL : 713.51 $
+DISCOUNT(2.61%): (.) 18.62
+TAX:VAT (3.76%): 26.83 $
+
+TOTAL: 719.93 §

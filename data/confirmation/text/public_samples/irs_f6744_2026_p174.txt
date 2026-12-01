@@ -1,0 +1,121 @@
+Forms W2 & 1042-S, Page 1
+
+
+                                           a Employee’s social security number           For Official Use Only
+         22222            VOID                      XXX-XX-XXXX                          OMB No. 1545-0008
+     b Employer identification number (EIN)                                                               1 Wages, tips, other compensation                       2 Federal income tax withheld
+                                         XX-XXXXXXX                                                                        8,500.00                                                     850.00
+     c Employer’s name, address, and ZIP code                                                             3 Social security wages                                 4 Social security tax withheld
+
+         State University
+                                                                                                          5 Medicare wages and tips                               6 Medicare tax withheld
+         122 Main Street
+         Your City, YS XXXXX
+                                                                                                          7 Social security tips                                  8 Allocated tips
+
+
+     d Control number                                                                                     9                                                   10 Dependent care benefits
+
+
+     e Employee’s first name and initial        Last name                                        Suff.   11 Nonqualified plans                                12a See instructions for box 12
+                                                     Lee
+                                                                                                                                                              C
+              Kim                                                                                                                                             o
+                                                                                                                                                              d
+                                                                                                                                                              e
+
+                                                                                                         13   Statutory        Retirement    Third-party      12b
+                                                                                                              employee         plan          sick pay         C
+              122 Main Street                                                                                                                                 o
+                                                                                                                                                              d
+                                                                                                                                                              e
+              International Hall                                                                         14 Other                                             12c
+                                                                                                                                                              C
+              Your City, Your State, XXXXX                                                                                                                    o
+                                                                                                                                                              d
+                                                                                                                                                              e
+
+                                                                                                                                                              12d
+                                                                                                                                                              C
+                                                                                                                                                              o
+                                                                                                                                                              d
+                                                                                                                                                              e
+
+     f Employee’s address and ZIP code
+   15 State    Employer’s state ID number              16 State wages, tips, etc. 17 State income tax              18 Local wages, tips, etc. 19 Local income tax                           20 Locality name
+     YS              XX-XXXXXXX                                8,500.00                     85.00
+
+
+
+   Form   W-2 Wage and Tax Statement                                                     2026                                          Department of the Treasury—Internal Revenue Service
+                                                                                                                                               For Privacy Act and Paperwork Reduction
+                                                                                                                                               Act Notice, see the separate instructions.
+   Copy A—For Social Security Administration. Send this entire page with
+   Form W-3 to the Social Security Administration; photocopies are not acceptable.                                                                                                         Cat. No. 10134D
+
+                                                    Do Not Cut, Fold, or Staple Forms on This Page
+
+
+
+
+  Form   1042-S                Foreign Person’s U.S. Source Income Subject to Withholding
+                                  Go to www.irs.gov/Form1042S for instructions and the latest information.
+                                                                                                                                      2026                                  OMB No. 1545-0096
+
+                                                                                                                                                                                 Copy B
+  Department of the Treasury
+  Internal Revenue Service   0 1 2 3 4 5 6 7 8 9 UNIQUE FORM IDENTIFIER        AMENDED            AMENDMENT NO.                    for Recipient
+  1 Income 2 Gross income 3 Chapter indicator. Enter “3” or “4”   3   13d City or town, state or province, country, ZIP or foreign postal code
+    code                                                                   YOUR TOWN, YS XXXXX
+                             3a Exemption code 04 4a Exemption code
+      20           2000                                               13e Recipient’s U.S. TIN, if any
+                             3b Tax rate     0 . 00 4b Tax rate     .                                             13f Ch. 3 status code      23
+  5 Withholding allowance                                                  XXX-XX-XXXX                            13g Ch. 4 status code
+  6 Net income                                                           2000                 13h Recipient’s GIIN                    13i Recipient’s foreign tax identification             13j LOB code
+                                                                                                                                          number, if any
+  7a Federal tax withheld
+
+  7b Check if federal tax withheld was not deposited with the IRS because
+     escrow procedures were applied (see instructions) . . . . . .                            13k Recipient’s account number
+
+  7c Check if withholding occurred in subsequent year with respect to a
+     partnership interest . . . . . . . . . . . . .                              .            13l Recipient’s date of birth (YYYYMMDD)
+
+                                                                                                     2        0            0          1          0             7           2        5
+  7d Check if you are a qualified intermediary, withholding foreign
+     partnership, or withholding foreign trust revising its reporting on Form
+     1042-S to report to a specific recipient . . . . . . . . .                               14a Primary withholding agent’s name (if applicable)
+  8 Tax withheld by other agents
+  9 Overwithheld tax repaid to recipient pursuant to adjustment procedures (see instructions) 14b Primary withholding agent’s EIN
+                                                                                                                                                           15 Check if pro-rata basis reporting
+     (                                                                               )
+  10 Total withholding credit (combine boxes 7a, 8, and 9)                                    15a Intermediary or flow-through entity’s EIN, if any                15b Ch. 3 status code 15c Ch. 4 status code
+
+
+  11 Tax paid by withholding agent (amounts not withheld) (see instructions)                  15d Intermediary or flow-through entity’s name
+
+
+  12a Withholding agent’s EIN                 12b Ch. 3 status code 12c Ch. 4 status code 15e Intermediary or flow-through entity’s GIIN
+      XX-XXXXXXX                                  23                                      15f Country code          15g Foreign tax identification number, if any
+  12d Withholding agent’s name
+                                                                                              15h Address (number and street)
+  12e Withholding agent’s global intermediary identification number (GIIN)
+                                                                                              15i City or town, state or province, country, ZIP or foreign postal code
+  12f Country code          12g Foreign tax identification number, if any
+                                                                                              16a Payer’s name                                                             16b Payer’s TIN
+  12h Address (number and street)
+      122 MAIN STREET                                                                         16c Payer’s GIIN                                             16d Ch. 3 status code        16e Ch. 4 status code
+  12i City or town, state or province, country, ZIP or foreign postal code
+    YOUR TOWN, YS XXXXX                                                                       17a State income tax withheld                 17b Payer’s state tax no. 17c Name of state
+  13a Recipient’s name                               13b Recipient’s country code
+          KIM LEE
+  13c Address (number and street)
+      245 2nd STREET, INTERNATIONAL
+
+ (keep for your records)                                                                                                                                                          Form 1042-S (2026)
+
+
+
+
+                                                                                                                          169
+

@@ -1,0 +1,28 @@
+TAX INVOICE
+
+INVOICE 1D INVe4321436
+Invoice Date: 23-Sep-2020
+
+SHIP_TO:
+Karen White
+
+29681 Nguyen Divide
+
+Port Michellestad, KY 56611 US
+Tol:+(409)950-4549
+Email:wilsonjohn@example.net
+Site:http:/nelson.com!
+
+Qty Desc! Unit Price Amount
+4.00 __ Himself. 14.94 59.76
+4,00 Church them. 67.15 __| __ 67.15
+4.00 Attack car. at 57.80
+
+Total in words: one hundred and
+y-seven point five one
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intorest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+‘SUB_TOTAL : 184.71 USD

@@ -1,0 +1,15 @@
+                                                                      Juniper Ridge Securities
+  2025 Consolidated Form 1099 Tax Statement                               Account 7282-3439
+  Recipient: New York Deposit          Recipient TIN: XXX-XX-5999
+
+
+  Summary of reportable income
+     Form                                Description                                             Amount
+
+     Form 1099-INT                       Interest Income                                                  2,025.00
+
+     Form 1099-DIV                       Dividends and Distributions                                       125.00
+
+
+
+

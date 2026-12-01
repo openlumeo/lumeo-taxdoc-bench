@@ -1,0 +1,301 @@
+{
+  "integrity": "318 of 365 text files present and matching the freeze hashes; 47 not present (not redistributed)",
+  "pages_frozen": 365,
+  "pages_with_gold": 308,
+  "d1_labels": {
+    "label_files": 0
+  },
+  "systems_complete": [
+    "cascade_V1",
+    "cascade_V2",
+    "jev_all_232",
+    "llm_claude-opus-5-5",
+    "llm_gpt-6-astra",
+    "pplx_decider_all_231",
+    "t1_only"
+  ],
+  "systems": {
+    "cascade_V1": {
+      "accuracy": 0.9351,
+      "ci95": [
+        0.8864,
+        0.9726
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.9364
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 0.5
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "cascade_V2": {
+      "accuracy": 0.9351,
+      "ci95": [
+        0.8842,
+        0.9719
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.9364
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 0.5
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "jev_all_232": {
+      "accuracy": 0.8182,
+      "ci95": [
+        0.7312,
+        0.8844
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.4909
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 1.0
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "llm_claude-opus-5-5": {
+      "accuracy": 0.9805,
+      "ci95": [
+        0.9636,
+        0.994
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.9455
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 1.0
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "llm_gpt-6-astra": {
+      "accuracy": 0.9805,
+      "ci95": [
+        0.9643,
+        0.9935
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.9455
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 1.0
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "pplx_decider_all_231": {
+      "accuracy": 0.8182,
+      "ci95": [
+        0.73,
+        0.8843
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.4909
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 1.0
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "t1_only": {
+      "accuracy": 0.8247,
+      "ci95": [
+        0.75,
+        0.8809
+      ],
+      "pages": 308,
+      "per_part": {
+        "conf_d2": {
+          "n": 110,
+          "accuracy": 0.6727
+        },
+        "conf_fatura": {
+          "n": 100,
+          "accuracy": 1.0
+        },
+        "conf_state_forms": {
+          "n": 26,
+          "accuracy": 0.3077
+        },
+        "conf_tcb_ty24": {
+          "n": 72,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "pairs": {
+    "V1 - Opus 5.5 (low)": {
+      "pages": 308,
+      "diff_pts": -4.55,
+      "ci95_pts": [
+        -9.74,
+        -1.0
+      ],
+      "excludes_IN_pages": false,
+      "a_wrong_b_right": 14,
+      "a_right_b_wrong": 0
+    },
+    "V2 - Opus 5.5 (low)": {
+      "pages": 308,
+      "diff_pts": -4.55,
+      "ci95_pts": [
+        -9.2,
+        -1.1
+      ],
+      "excludes_IN_pages": false,
+      "a_wrong_b_right": 14,
+      "a_right_b_wrong": 0
+    },
+    "V1 - Jev-231": {
+      "pages": 258,
+      "diff_pts": -5.04,
+      "ci95_pts": [
+        -11.2,
+        -0.99
+      ],
+      "excludes_IN_pages": true,
+      "a_wrong_b_right": 13,
+      "a_right_b_wrong": 0
+    },
+    "V2 - Jev-231": {
+      "pages": 258,
+      "diff_pts": -5.04,
+      "ci95_pts": [
+        -10.94,
+        -1.07
+      ],
+      "excludes_IN_pages": true,
+      "a_wrong_b_right": 13,
+      "a_right_b_wrong": 0
+    },
+    "V1 - T1 alone": {
+      "pages": 308,
+      "diff_pts": 11.04,
+      "ci95_pts": [
+        6.72,
+        16.6
+      ],
+      "excludes_IN_pages": false,
+      "a_wrong_b_right": 8,
+      "a_right_b_wrong": 42
+    }
+  },
+  "loss_breakdown": {
+    "V1 - Opus 5.5 (low)": {
+      "conf_d2|I2|in-form-26as": 1,
+      "conf_state_forms|state-CO|form-1040": 6,
+      "conf_state_forms|state-GA|form-w-2": 1,
+      "conf_state_forms|state-MN|form-1040": 2,
+      "conf_state_forms|state-NJ|form-w-2": 1,
+      "conf_state_forms|state-OH|form-1040": 2,
+      "conf_state_forms|state-PA|form-1040": 1
+    },
+    "V2 - Opus 5.5 (low)": {
+      "conf_d2|I2|in-form-26as": 1,
+      "conf_state_forms|state-CO|form-1040": 6,
+      "conf_state_forms|state-GA|form-w-2": 1,
+      "conf_state_forms|state-MN|form-1040": 2,
+      "conf_state_forms|state-NJ|form-w-2": 1,
+      "conf_state_forms|state-OH|form-1040": 2,
+      "conf_state_forms|state-PA|form-1040": 1
+    },
+    "V1 - Jev-231": {
+      "conf_state_forms|state-CO|form-1040": 6,
+      "conf_state_forms|state-GA|form-w-2": 1,
+      "conf_state_forms|state-MN|form-1040": 2,
+      "conf_state_forms|state-NJ|form-w-2": 1,
+      "conf_state_forms|state-OH|form-1040": 2,
+      "conf_state_forms|state-PA|form-1040": 1
+    },
+    "V2 - Jev-231": {
+      "conf_state_forms|state-CO|form-1040": 6,
+      "conf_state_forms|state-GA|form-w-2": 1,
+      "conf_state_forms|state-MN|form-1040": 2,
+      "conf_state_forms|state-NJ|form-w-2": 1,
+      "conf_state_forms|state-OH|form-1040": 2,
+      "conf_state_forms|state-PA|form-1040": 1
+    },
+    "V1 - T1 alone": {
+      "conf_d2|B1|not_in_this_list": 5,
+      "conf_state_forms|state-CO|form-1040": 1,
+      "conf_state_forms|state-MN|form-1040": 1,
+      "conf_state_forms|state-OH|form-1040": 1
+    }
+  },
+  "v1_v2_same_answer_on_gold_pages": 308
+}

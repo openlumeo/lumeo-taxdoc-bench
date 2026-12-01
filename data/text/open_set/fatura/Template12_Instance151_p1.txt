@@ -1,0 +1,47 @@
+TAX INVOICE
+
+INVOICE # INVIT3-14/315,
+Invoice Date: 06-Apr-1994
+Due Date : 26-Sep-2000
+
+Richardson-Davis
+‘Address:6479 Smith Causeway
+East Camerontown, AS 38212 US
+
+Buyer :Alexander Kramer
+338 Karon Row Apt. 066
+
+New Ryanland, OR 10773 US
+Tol:4(311)445-0876
+Email:bishopantonio@example.com
+Site:https://davis-miles.com!
+
+ay | Description Unitprice [Amount
+5.00 | 906974 | Very ich musi 2048 702.55
+600 [11501 | Reamatrrepor 65.15 306.90
+Bank Name. ‘State Bank of California ‘SUB_TOTAL : 499.05 $
+
+Branch Name Raf CAMP.
+Bank Account Number 14617719
+Bank Swift Code SBININBB250
+
+Note:
+
+This order is shipped through blue dart courier
+
+‘Terms & Conditions
+
+DISCOUNT(4.02%): (-) 20.06
+TAX:VAT (3.66%): 18.24 $
+
+TOTAL : 494.08 §
+
+Total in words: four hundred and ninet-
+y-four point zero eight
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will bo a 2.5% intrest charge per month on late invoices.
+
+2. Please include the Invo
+
+‘number in your payment notes.

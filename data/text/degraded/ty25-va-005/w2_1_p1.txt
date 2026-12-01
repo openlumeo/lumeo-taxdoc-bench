@@ -1,0 +1,76 @@
+"a Employee's social security number
+90-45-6789
+
+b Employer identification number (EIN)
+
+12-3456789
+
+Employer's name, address, and ZIP code
+
+Ten dollars
+
+1S Main
+
+City, VA 20105
+
+‘d Control number
+
+‘@ Employee's first name and initial Last name
+Married Withholdingtest
+
+1.S Main
+City, VA 20105
+
+1 Employee's address and ZIP code
+75 State Employer's state ID number
+
+10
+
+Form W 2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.
+
+e0e5
+
+Safe, accurate, 97-77
+
+OMB No. 1545-0029 FAST! Use
+
+7 Wages, tips, other compensation
+10
+
+'3 Social security wages
+
+10
+
+5 Medicare wages and tips
+
+10
+
+7 Social security tips
+
+11 Nonquallified plans
+
+7p Santon etronart ugar
+empovee plan sick pay
+14 Other
+
+Visit the IRS website at
+www.irs.gov/efile
+
+2 Federal income tax withheld
+4 Social security tax withheld
+6 Medicare tax withheld
+
+8 Allocated tips
+
+40 Dependent care benefits
+
+2a See instructions for box 12
+
+cori pacona|eee
+
+76 State wages, tips, etc.| 17 State income tax] 18 Local wages, tips, etc.] 19 Local income tax} 20 Locality name
+
+Department of the Treasury —Interal Revenue Service

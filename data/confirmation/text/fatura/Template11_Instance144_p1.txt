@@ -1,0 +1,23 @@
+TAX INVOICE
+
+INVOICE # INV79848895,
+Date: 14-Aug-1996
+Due Date : 06-Jun-2003
+
+Inside seven body. $85.00 6.00 $510.00
+Minute. $55.83 4.00 $223.32
+Voice huge. $37.48 6.00 $224.88
+
+DISCOUNT(4.21%): (-) 40.34
+‘SUB_TOTAL : 958.20 EUR
+TAXVAT (3.17%): 30.35 EUR
+
+TOTAL : 972.16 EUR
+
+Terms & Conditions
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+
+Thank you for choosing us!
+Emailslisa97@example.org

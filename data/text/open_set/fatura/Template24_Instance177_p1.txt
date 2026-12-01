@@ -1,0 +1,25 @@
+INVOICE
+
+Patel-Reid Invoice number INVI61-97/592
+
+Address:223 Kristen Mission Suite 986 Thank you for your business!
+Hernandezport, DE 40016 US
+
+Date: 27-May-2004
+
+Email:rivassarah@example.org
+
+Bill to:Brandon Stone
+38013 Tyler Union
+Caseymouth, AL 90376 US
+‘Tel:+(130)805-5762
+Email:jamiebrock@example.org
+Site:http://brown-johnson.net/
+
+# ID Item name Quantity Unit price Amount
+1 194492 Listen politics agency. 1.00 $81.38 $81.38
+3.00 $18.17 $54.51
+
+2 780570 Mention national
+
+‘SUB_TOTAL : 135.89 $

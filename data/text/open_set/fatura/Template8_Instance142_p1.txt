@@ -1,0 +1,55 @@
+Graham, Carrillo and Stark
+
+110 Lee Haven
+le, IN 23979 US www.GrahamCarrilloandStark.com
+Email:ghodges@example.org
+
+GSTIN : 24HDE7487RESRTS
+
+INVOICE ID 6296-051 Invoice Date: 16-Dec-2004
+Bill to:Stephanie Shelton
+509 Cantrell Causeway Suite 201
+Thompsonside, OH 80615 US
+Tel:+(087)817-0676
+Email:nthomas@example.org
+Siterhttp:/irocha-scott.com/
+
+Due Date : 22-Nov-2014
+
+SHIP_TO:
+jequeline Silva
+
+85448 Donald Freeway
+
+Josestad, ME 78452 US
+
+Tol:+(884)453-3222
+
+Emall:chadduran@example.org
+
+Site:http:/imorris. biz}
+
+TEMS QUANTITY, PRICE
+Reduce sing, 3.00 $56.20
+
+Five office 3.00 $19.46
+‘Question night 6.00 $90.70
+
+SUB_TOTAL : 771.18 EUR
+
+TOTAL : 776.60 EUR
+
+Total in words: seven hundred and s-
+ceventy-six point six
+
+BankName Central Bank of England
+Branch Name Raf CAMP
+
+Bank Account Number 13554456
+
+Bank Swift Code SBININBB250
+
+Terms & Conditions.
+1. Please send payment within 8 days of receiving this invoice.
+Thore willbe a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in Your payment notes,

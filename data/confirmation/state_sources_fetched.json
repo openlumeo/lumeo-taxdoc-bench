@@ -1,0 +1,140 @@
+[
+ {
+  "state": "PA",
+  "file": "pa_40_2025.pdf",
+  "form": "PA-40 Pennsylvania Income Tax Return",
+  "agency": "Pennsylvania Department of Revenue",
+  "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/pit/documents/2025/2025_pa-40.pdf",
+  "pages": "all",
+  "terms_url": "https://www.pa.gov/social-media-policy-and-disclaimer",
+  "terms": "pa.gov content is not in the public domain unless stated; no prohibition on use found. Not redistributed.",
+  "downloaded_utc": "2026-10-05T08:58:59Z",
+  "sha256": "fcd7648601f3ce5a7a258be49c54aa1c604e1c61c1fe9175351451ac6087d8b3",
+  "bytes": 590674,
+  "pdf_pages": 2,
+  "pages_used": [
+   1,
+   2
+  ]
+ },
+ {
+  "state": "NJ",
+  "file": "nj_1040_2025.pdf",
+  "form": "NJ-1040 New Jersey Resident Income Tax Return",
+  "agency": "New Jersey Division of Taxation",
+  "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040.pdf",
+  "pages": "all",
+  "terms_url": "https://nj.gov/nj/legal.shtml",
+  "terms": "anyone may view, copy or distribute State information. Rolling 'current' path: the SHA-256 identifies the 2025 file.",
+  "downloaded_utc": "2026-10-05T08:59:02Z",
+  "sha256": "3d15ad99f3ced62a38eb53c25bd53830a0b9e3927abcb75030ef06ec4c7eb6a3",
+  "bytes": 830686,
+  "pdf_pages": 4,
+  "pages_used": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "state": "GA",
+  "file": "ga_500_2025.pdf",
+  "form": "Form 500 Individual Income Tax Return",
+  "agency": "Georgia Department of Revenue",
+  "url": "https://dor.georgia.gov/document/document/2025-500-individual-income-tax-return-blank-form-printing/download",
+  "pages": "1-5",
+  "terms_url": null,
+  "terms": "no agency reuse terms found",
+  "downloaded_utc": "2026-10-05T08:59:06Z",
+  "sha256": "8933cb4fda483d2147bd252e980a4e1980c200c9dfce35638f2fb080731a975c",
+  "bytes": 9369220,
+  "pdf_pages": 27,
+  "pages_used": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "state": "OH",
+  "file": "oh_it1040_2025.pdf",
+  "form": "IT 1040 Individual Income Tax Return (bundle)",
+  "agency": "Ohio Department of Taxation",
+  "url": "https://tax.ohio.gov/static/forms/ohio_individual/individual/2025/1040-bundle-original-fi.pdf",
+  "pages": "1-2",
+  "terms_url": null,
+  "terms": "no agency reuse terms found",
+  "downloaded_utc": "2026-10-05T08:59:09Z",
+  "sha256": "4e6432e23df3bf181a8e9d7ee5d5bb7e2e96a6a21dd65fa39c625fb8a7e2f57c",
+  "bytes": 3248126,
+  "pdf_pages": 13,
+  "pages_used": [
+   1,
+   2
+  ]
+ },
+ {
+  "state": "NC",
+  "file": "nc_d400_2025.pdf",
+  "form": "D-400 Individual Income Tax Return",
+  "agency": "North Carolina Department of Revenue",
+  "url": "https://www.ncdor.gov/2025-d-400-handwritten-version/open",
+  "pages": "all",
+  "terms_url": "https://www.nc.gov/disclaimer-terms-use",
+  "terms": "permission to copy and distribute for non-commercial use, unaltered, source cited",
+  "downloaded_utc": "2026-10-05T08:59:11Z",
+  "sha256": "13baf98b51632941f80d91c6b41b9f728f43cedba309302eb65856fcc043e290",
+  "bytes": 2441226,
+  "pdf_pages": 3,
+  "pages_used": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "state": "CO",
+  "file": "co_dr0104_2025.pdf",
+  "form": "DR 0104 Individual Income Tax Return",
+  "agency": "Colorado Department of Revenue",
+  "url": "https://tax.colorado.gov/sites/tax/files/documents/DR0104_2025.pdf",
+  "pages": "all",
+  "terms_url": "https://cdor.colorado.gov/department-of-revenue-open-data-use-terms",
+  "terms": "open data terms (informational use); forms not addressed",
+  "downloaded_utc": "2026-10-05T08:59:13Z",
+  "sha256": "6deb6c181848797505c80ffc351ee973778cbb834ba18ea7007f78fa26ecb49c",
+  "bytes": 1072705,
+  "pdf_pages": 8,
+  "pages_used": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "state": "MN",
+  "file": "mn_m1_2025.pdf",
+  "form": "Form M1 Individual Income Tax",
+  "agency": "Minnesota Department of Revenue",
+  "url": "https://www.revenue.state.mn.us/sites/default/files/2026-03/m1-25.pdf",
+  "pages": "all",
+  "terms_url": null,
+  "terms": "no agency reuse terms found",
+  "downloaded_utc": "2026-10-05T08:59:16Z",
+  "sha256": "6207b7b0ecbcf5d87effd4ead8f3c6e326b6807997b9b0ffe79bb755d115f268",
+  "bytes": 309522,
+  "pdf_pages": 2,
+  "pages_used": [
+   1,
+   2
+  ]
+ }
+]

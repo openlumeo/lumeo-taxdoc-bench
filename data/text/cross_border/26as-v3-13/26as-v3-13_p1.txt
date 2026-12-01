@@ -1,0 +1,68 @@
+                         A                                             B                     C                D                     E                        F                     G              H
+
+                1        Annual Tax Statement
+
+                2        PAN                                           HBQZK2889L            Financial Year   2024-2025             Assessment Year          2025-2026             Status         Active
+
+                3        Name of Assessee                              KARAN KULKARNI
+
+
+                4        PART-I - Details of Tax Deducted at
+                         Source
+
+                5        1                                             NILGIRI CLOUDWORKS    ZZZZ44575B       Total Amount Paid / Credited
+                                                                                                                                     917004.00               Total TDS Deposited   54576.00
+                                                                       PRIVATE LIM
+                6        1.1                                           192                   25-Apr-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                7        1.2                                           192                   29-May-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                8        1.3                                           192                   30-Jun-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                9        1.4                                           192                   26-Jul-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                10       1.5                                           192                   26-Aug-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                11       1.6                                           192                   29-Sep-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                12       1.7                                           192                   29-Oct-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                13       1.8                                           192                   30-Nov-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                14       1.9                                           192                   30-Dec-2024      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                15       1.10                                          192                   27-Jan-2025      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                16       1.11                                          192                   27-Feb-2025      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                17       1.12                                          192                   29-Mar-2025      F                     Amount Paid / Credited   76417.00              Tax Deducted   4548.00
+
+                18       2                                             KRISHNA VALLEY BANK   ZZZZ23650G       Total Amount Paid / Credited
+                                                                                                                                     80728.00                Total TDS Deposited   8072.00
+
+                19       2.1                                           194A                  31-Jun-2024      F                     Amount Paid / Credited   20182.00              Tax Deducted   2018.00
+
+                20       2.2                                           194A                  31-Sep-2024      F                     Amount Paid / Credited   20182.00              Tax Deducted   2018.00
+
+                21       2.3                                           194A                  31-Dec-2024      F                     Amount Paid / Credited   20182.00              Tax Deducted   2018.00
+
+                22       2.4                                           194A                  31-Mar-2025      F                     Amount Paid / Credited   20182.00              Tax Deducted   2018.00
+
+
+                23       PART-II - Details of Tax Deducted at
+                         Source for 15G / 15H
+                24       No Transactions Present
+
+
+                25       PART-III - Details of Transactions
+                         under Proviso to section
+                26       No Transactions Present
+
+
+                27       PART-IV - Details of Tax Deducted at
+                         Source u/s 194IA/ 194IB
+                28       No Transactions Present
+
+
+
+

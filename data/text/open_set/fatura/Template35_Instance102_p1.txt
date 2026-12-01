@@ -1,0 +1,49 @@
+Address
+‘South Jessica, CT 86255 US
+GSTIN: 200X0C0C9424D1Z5
+
+Bill toJames Gentry
+
+74675 Jessica Bridge
+
+Katherinetown, MD 30856 US
+
+(261)076-1562
+khunt@example.com
+
+Site:https://www.collins.com!/
+
+Item
+
+Network finally.
+Rate involve.
+Film truth tax.
+
+Note:
+
+INVOICE
+
+INVOICE # INV/09-28/796
+
+1959 Fernando Island Apt. 694 _Invoice Date: 26-May-2004
+
+SHIP_TO:
+Raven Jackson
+
+07686 Watkins View
+Torresmouth, VT 48136 US
+Tel:+(080)591-3799
+Email:mary51@example.net
+Site:http:/vnmw.norman.info!
+
+Price Quantity Amount
+77.83 4.00 311.32
+47.21 1.00 47.21
+39.97 1.00 39.97
+
+TOTAL : 409.32 EUR
+
+Total in words: four hundred and n-
+ine point three two
+
+This order is shipped through blue dart courier

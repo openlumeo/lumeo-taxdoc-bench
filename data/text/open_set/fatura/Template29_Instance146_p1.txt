@@ -1,0 +1,37 @@
+INVOICE
+
+‘Address:03449 Andrade Hill Suite 722
+‘Campbeliville, PW 02320 US
+
+Email:
+
+joieric@example.net
+Invoice Date: 09-May-2005
+INVOICE ID INV39851707
+
+129 Russell Branch Suite 252
+South Nancy, CA 83553 US
+Tel:+(695)116-9407
+
+Email
+Site:http:/iwww.logan.com/
+
+Qh 1D Description Unit price
+4.00 | 924809 jen m. 61.62
+15.00 _| 876230 | 20.24
+11.00 _| 456978 _| Short floor you. 98.6;
+[6.00 | 138561_| Small friend star. 1.33
+6.00 | 196792 _| Tree be 14.20.
+
+Bank Name Central Bank of Europe SUB_TOTAL : 779.48 EUR
+Branch Name. Raf CAMP: GST(18%) : 140.31
+Bank Account Number 18783204
+
+Bank Swift Code SBININBB250 TAX:VAT (5.05%): 39.37 EUR
+
+TOTAL : 798.74 EUR
+
+Total in words: seven hundred and ninet-
+y-eight point seven four
+
+‘Thank you for choosing us!

@@ -1,0 +1,44 @@
+INVOICE
+
+Patel-Reid
+
+Address:223 Kristen Mission Suite 986
+Hernandezport, DE 40016 US
+
+Email:rivassarah@example.org
+
+Buyer :Alejandro Johns
+7203 Steven Ranch
+
+‘Sarahaven, OK 79326 US
+Tel:+(941)339-1761
+Email:courtneyshaffer@example.com
+Site:https://www.ali.com/
+
+# ID Item name
+1 105253. Idea popular.
+556644. Friend hard.
+279734 Although.
+
+110162. Set indicate far simple.
+
+oa se Nn
+
+272213 Across open.
+
+Invoice number INV/17-36/111
+
+Note:
+This order is shipped through blue dart courier
+
+Invoice Date: 13-Jan-1999,
+
+Quantity Unit price Amount
+
+5.00 $48.26 $241.30
+3.00 $81.07 $243.21
+5.00 $54.00 $270.00
+5.00 $74.08 $370.40
+6.00 $7.23 $43.38
+
+‘SUB_TOTAL : 1168.29 USD

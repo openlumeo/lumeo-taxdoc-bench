@@ -1,0 +1,35 @@
+TAX INVOICE
+
+Invoice Date: 07-Oct-2016
+
+Description
+Individual road
+
+[Newspaper national music.
+
+Bill to:Shelley Shaw
+0365 Angela Ports,
+
+Stoneburgh, CO 65626 US
+Tel:+(339)115-8074
+Email:dsmith@example.net
+Site:https:!/www.calderon.com/
+
+BankName Central Bank of California
+Branch Name Raf CAMP.
+
+Bank Account Number 12033516
+
+Bank Swift Code SBININBB250
+
+‘QUANTITY PRICE
+2.00 $70.14
+4.00 $52.86
+
+SUB_TOTAL : 369.72 USD
+TAXVAT (5.68%): 21.01 USD
+
+TOTAL : 380.82 USD
+
+Address:86143 Ruth Isle Apt. 608
+Ashleyshire, TN 12593 US

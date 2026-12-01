@@ -1,0 +1,47 @@
+                       Annual Information Statement : Detailed Information for FY 2023-2024
+          POOJA PILLAI | PAN VUIZP7066P | Aadhaar XXXX XXXX 2558
+
+          TDS-192 Salary received (Section 192)
+          Information source: TAMRAPARNI DIGITAL SERVICES PRIVATE LIMITED (ZZZZ10234V)                     Reported on: 10/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           04/07/2023                                     6,64,500.00            66,450.00            66,450.00   Active        6,64,500.00          6,64,500.00     -
+
+2           Q2           02/10/2023                                     6,64,500.00            66,450.00            66,450.00   Active        6,64,500.00          6,64,500.00     -
+
+3           Q3           03/01/2023                                     6,64,500.00            66,450.00            66,450.00   Active        6,64,500.00          6,64,500.00     -
+
+4           Q4           13/04/2024                                     6,64,500.00            66,450.00            66,450.00   Active        6,64,500.00          6,64,500.00     -
+
+
+          TDS-194A Interest other than 'Interest on securities' (Section 194A)
+          Information source: KRISHNA VALLEY BANK (ZZZZ23156B)            Reported on: 20/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           02/07/2023                                       19,824.00             1,982.00             1,982.00   Active          19,824.00           19,824.00      -
+
+2           Q2           13/10/2023                                       19,824.00             1,982.00             1,982.00   Active          19,824.00           19,824.00      -
+
+3           Q3           04/01/2023                                       19,824.00             1,982.00             1,982.00   Active          19,824.00           19,824.00      -
+
+4           Q4           15/04/2024                                       19,824.00             1,982.00             1,982.00   Active          19,824.00           19,824.00      -
+
+
+          SFT-016 Interest income
+          Information source: KRISHNA VALLEY BANK         Reported on: 05/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           11/07/2023                                       39,889.00                 0.00                 0.00   Active          39,889.00           39,889.00      -
+
+2           Q2           21/10/2023                                       39,889.00                 0.00                 0.00   Active          39,889.00           39,889.00      -
+
+
+          SFT-005 Purchase of time deposits
+          Information source: KRISHNA VALLEY BANK         Reported on: 22/06/2024
+SR. NO.     QUARTER      DATE OF PAYMENT/CREDIT           AMOUNT PAID/CREDITED          TDS DEDUCTED          TDS DEPOSITED     STATUS   REPORTED VALUE     PROCESSED VALUE        FEEDBACK
+
+1           Q1           08/07/2023                                     7,12,000.00                 0.00                 0.00   Active        7,12,000.00          7,12,000.00     -
+
+
+
+

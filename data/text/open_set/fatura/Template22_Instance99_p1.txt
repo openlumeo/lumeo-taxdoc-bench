@@ -1,0 +1,40 @@
+INVOICE # 2965-838
+Invoice Date: 30-Mar-2015
+Due Date : 14-Nov-2011
+
+SHIP_TO:
+Misty Benton
+
+4205 Raymond Stream Apt. 493,
+
+Port Ray, PW 24805 US.
+Tol:+(494)500-1459
+Email:amandarodgers@example.org
+Site:https:/iwww.wilkinson-ingram.com!
+
+‘QUANTITY
+
+00
+
+‘Skilimage enough.
+
+5.00
+
+High those population,
+
+6.00
+
+‘Scene occur
+
+5.00
+
+Note:
+
+DISCOUNT(3.92%)
+TAX:VAT (4.55%): 61.72 USD
+
+TOTAL : 1375.78 USD
+
+This order is shipped through blue dart courier
+
+Email:scottoconnor@example.org

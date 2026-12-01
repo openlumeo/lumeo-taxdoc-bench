@@ -1,0 +1,33 @@
+Parker, Phillips and Thomas
+‘Address:8508 Morgan Forge Suite 534
+North Michaelchester, VT 71194 US
+
+Buyer :John Roberts
+9344 Mccarty Spur
+
+Mooreshire, NM 05601 US
+Tel:+(283)894-6355
+Email:fernandezsamuel@example.net
+Site:http://www.ramirez-larson.org!
+
+Invoice number INVS7183217
+Invoice Date: 07-Dec-2012
+
+Item Price Quantity
+Call institution. 20.98 6.00
+Check when. 65.45 6.00
+Bank Name Central Bank of Texas
+
+Branch Name Raf CAMP.
+Bank Account Number 13231711
+Bank Swift Code SBININBB250
+
+TOTAL : 526.35 EUR
+
+‘SUB_TOTAL : 518.58 EUR
+
+Due Date : 18-Sep-2012
+
+Amount
+125.88
+392.70

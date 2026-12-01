@@ -1,0 +1,53 @@
+a Employee's social security number
+
+Safe,
+OMB No. 1545-0029 FAST! Use
+
+900-45-6789
+b Employer identification number (EIN) 1 Wages, tips, other compensation
+12-3456789 160,368
+© Employer's name, address, and ZIP code 3 Social security wages
+€ Name 164,772
+it hearse
+Los Angeles, CA 90210 5 Medicare wages and tips
+164,772
+7 Social ‘Security tips.
+@ Control number 9
+@ Employee's first name and initial Last name Suff. | 11 Nonqualified Plans
+Madison Gray
+1111 Grove Park Rd 3 oe oe
+
+Los Angeles, CA 90210
+
+14 Other
+
+1 Employee's address and ZIP code
+15 State“ Employer's state ID number
+CA | 123456789
+
+16 State wages, tips, etc.] 17 State income tax
+160,368
+
+Form W-2 Wage and Tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the internal Revenue Service.
+
+Visit the IRS website at
+www.irs.gov/efile.
+2 Federal income tax withheld
+28,027
+4 Social ‘security tax withheld
+10,216
+6 Medicare tax withheld
+2,389
+8 Allocated tips
+
+10 Dependent care benefits
+
+12a See instructions for box 12
+io 4,403
+
+8
+
+18 Local wages, tips, etc.] 19 Local income tax 20 Locality name

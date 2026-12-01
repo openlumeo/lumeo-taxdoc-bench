@@ -1,0 +1,1607 @@
+{
+  "bootstrap": {
+    "unit": "group_id",
+    "resamples": 2000,
+    "seed": 20261001
+  },
+  "systems": {
+    "cascade_P1": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9497,
+      "accuracy_ci95": [
+        0.9294,
+        0.9684
+      ],
+      "accuracy_excl_cross_border": 0.941,
+      "accuracy_excl_cross_border_ci95": [
+        0.9146,
+        0.9634
+      ],
+      "macro_f1": 0.938,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9497,
+      "ece": 0.0301,
+      "aurc": 0.016,
+      "accuracy_at_90pct_coverage": 0.9549,
+      "accuracy_at_95pct_coverage": 0.9556,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.8876,
+          "ci95": [
+            0.82,
+            0.9625
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.9841,
+          "ci95": [
+            0.942,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8202,
+          "ci95": [
+            0.7386,
+            0.8913
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9302,
+          "ci95": [
+            0.88,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 428,
+        "accuracy": 0.8925
+      },
+      "cost_per_page_measured": 3.931760869565218e-06,
+      "cost_per_page_steady_state": 3.931760869565218e-06,
+      "cost_total_measured": 0.0025,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 24.81,
+      "latency_ms_p95": 455.58,
+      "resolved_models": [],
+      "resolved_without_paid_call_share": 0.9379
+    },
+    "cascade_P2": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9529,
+      "accuracy_ci95": [
+        0.9321,
+        0.9721
+      ],
+      "accuracy_excl_cross_border": 0.9448,
+      "accuracy_excl_cross_border_ci95": [
+        0.9195,
+        0.967
+      ],
+      "macro_f1": 0.9405,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9529,
+      "ece": 0.027,
+      "aurc": 0.0154,
+      "accuracy_at_90pct_coverage": 0.9585,
+      "accuracy_at_95pct_coverage": 0.959,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.8989,
+          "ci95": [
+            0.8312,
+            0.9647
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.9841,
+          "ci95": [
+            0.9406,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8202,
+          "ci95": [
+            0.7326,
+            0.8958
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9535,
+          "ci95": [
+            0.9091,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 428,
+        "accuracy": 0.8925
+      },
+      "cost_per_page_measured": 0.00023974956832298143,
+      "cost_per_page_steady_state": 0.00014301168012422353,
+      "cost_total_measured": 0.1544,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 24.81,
+      "latency_ms_p95": 481.02,
+      "resolved_models": [],
+      "resolved_without_paid_call_share": 0.9379
+    },
+    "clef_all_231": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.7435,
+      "accuracy_ci95": [
+        0.6818,
+        0.7854
+      ],
+      "accuracy_excl_cross_border": 0.8724,
+      "accuracy_excl_cross_border_ci95": [
+        0.8428,
+        0.9052
+      ],
+      "macro_f1": 0.7652,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.7435,
+      "ece": 0.4105,
+      "aurc": 0.0978,
+      "accuracy_at_90pct_coverage": 0.8051,
+      "accuracy_at_95pct_coverage": 0.7812,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 0.7079,
+          "ci95": [
+            0.6216,
+            0.7692
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.7191,
+          "ci95": [
+            0.6104,
+            0.8171
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8539,
+          "ci95": [
+            0.7763,
+            0.9065
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9302,
+          "ci95": [
+            0.8776,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.3947
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.003911304968944096,
+      "cost_per_page_steady_state": 0.003911304968944096,
+      "cost_total_measured": 2.5189,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 3315,
+      "latency_ms_p95": 4033,
+      "resolved_models": [
+        "clef"
+      ]
+    },
+    "clef_flash_all_231": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.7143,
+      "accuracy_ci95": [
+        0.6585,
+        0.7561
+      ],
+      "accuracy_excl_cross_border": 0.8381,
+      "accuracy_excl_cross_border_ci95": [
+        0.8093,
+        0.8683
+      ],
+      "macro_f1": 0.7614,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.7143,
+      "ece": 0.6404,
+      "aurc": 0.0742,
+      "accuracy_at_90pct_coverage": 0.7491,
+      "accuracy_at_95pct_coverage": 0.7248,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 0.6629,
+          "ci95": [
+            0.5588,
+            0.7321
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.764,
+          "ci95": [
+            0.6905,
+            0.8356
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 0.8989,
+          "ci95": [
+            0.85,
+            0.9386
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.9365,
+          "ci95": [
+            0.875,
+            0.9776
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8539,
+          "ci95": [
+            0.8,
+            0.9057
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.907,
+          "ci95": [
+            0.8421,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.2895
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0014667301397515526,
+      "cost_per_page_steady_state": 0.0014667301397515526,
+      "cost_total_measured": 0.9446,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 1622,
+      "latency_ms_p95": 2644,
+      "resolved_models": [
+        "clef-flash"
+      ]
+    },
+    "jev_all_232": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.8182,
+      "accuracy_ci95": [
+        0.7526,
+        0.862
+      ],
+      "accuracy_excl_cross_border": 0.96,
+      "accuracy_excl_cross_border_ci95": [
+        0.9451,
+        0.975
+      ],
+      "macro_f1": 0.786,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.8182,
+      "ece": 0.1644,
+      "aurc": 0.0383,
+      "accuracy_at_90pct_coverage": 0.8881,
+      "accuracy_at_95pct_coverage": 0.8564,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9213,
+          "ci95": [
+            0.8701,
+            0.974
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8764,
+          "ci95": [
+            0.8333,
+            0.9213
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9302,
+          "ci95": [
+            0.8772,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.3947
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0007765147826086951,
+      "cost_per_page_steady_state": 0.0007765147826086951,
+      "cost_total_measured": 0.5001,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 719,
+      "latency_ms_p95": 1241,
+      "resolved_models": [
+        "jev-1.13.0"
+      ]
+    },
+    "kyotofin_published": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.6201,
+      "accuracy_ci95": [
+        0.4744,
+        0.7227
+      ],
+      "accuracy_excl_cross_border": 0.7276,
+      "accuracy_excl_cross_border_ci95": [
+        0.5896,
+        0.8209
+      ],
+      "macro_f1": 0.7274,
+      "answered_share": 0.9805,
+      "precision_on_answered": 0.6325,
+      "ece": 0.0101,
+      "aurc": 0.0915,
+      "accuracy_at_90pct_coverage": 0.6895,
+      "accuracy_at_95pct_coverage": 0.653,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9438,
+          "ci95": [
+            0.8962,
+            0.988
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8652,
+          "ci95": [
+            0.8312,
+            0.9
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.0
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0011175986086956501,
+      "cost_per_page_steady_state": 0.0011175986086956501,
+      "cost_total_measured": 0.7197,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 577,
+      "latency_ms_p95": 975,
+      "resolved_models": []
+    },
+    "kyotofin_rejection": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.8182,
+      "accuracy_ci95": [
+        0.7489,
+        0.8657
+      ],
+      "accuracy_excl_cross_border": 0.96,
+      "accuracy_excl_cross_border_ci95": [
+        0.9456,
+        0.9732
+      ],
+      "macro_f1": 0.7908,
+      "answered_share": 0.9805,
+      "precision_on_answered": 0.8344,
+      "ece": 0.1568,
+      "aurc": 0.0705,
+      "accuracy_at_90pct_coverage": 0.8394,
+      "accuracy_at_95pct_coverage": 0.8376,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9326,
+          "ci95": [
+            0.8889,
+            0.9773
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8652,
+          "ci95": [
+            0.8293,
+            0.901
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9302,
+          "ci95": [
+            0.8776,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.3947
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0011175986086956501,
+      "cost_per_page_steady_state": 0.0011175986086956501,
+      "cost_total_measured": 0.7197,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 577,
+      "latency_ms_p95": 975,
+      "resolved_models": []
+    },
+    "laya_bm25_k10": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.3588,
+      "accuracy_ci95": [
+        0.3169,
+        0.4004
+      ],
+      "accuracy_excl_cross_border": 0.379,
+      "accuracy_excl_cross_border_ci95": [
+        0.3338,
+        0.4306
+      ],
+      "macro_f1": 0.4582,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.3588,
+      "ece": 0.2637,
+      "aurc": 0.4806,
+      "accuracy_at_90pct_coverage": 0.3736,
+      "accuracy_at_95pct_coverage": 0.3624,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 0.5506,
+          "ci95": [
+            0.3971,
+            0.6509
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.2418,
+          "ci95": [
+            0.1573,
+            0.3333
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.236,
+          "ci95": [
+            0.1558,
+            0.301
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 0.0337,
+          "ci95": [
+            0.0,
+            0.0806
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.5476,
+          "ci95": [
+            0.4683,
+            0.6364
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.4494,
+          "ci95": [
+            0.3191,
+            0.5769
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.3953,
+          "ci95": [
+            0.2564,
+            0.4915
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.4211
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0,
+      "cost_per_page_steady_state": 0.0,
+      "cost_total_measured": 0.0,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 80,
+      "latency_ms_p95": 250,
+      "resolved_models": []
+    },
+    "llm_claude-fable-5-1": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9708,
+      "accuracy_ci95": [
+        0.9589,
+        0.9813
+      ],
+      "accuracy_excl_cross_border": 0.9657,
+      "accuracy_excl_cross_border_ci95": [
+        0.9505,
+        0.9778
+      ],
+      "macro_f1": 0.9631,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9708,
+      "ece": 0.0326,
+      "aurc": 0.0005,
+      "accuracy_at_90pct_coverage": 1.0,
+      "accuracy_at_95pct_coverage": 1.0,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9551,
+          "ci95": [
+            0.9136,
+            0.9884
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8764,
+          "ci95": [
+            0.8312,
+            0.9192
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9302,
+          "ci95": [
+            0.8723,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 428,
+        "accuracy": 0.8808
+      },
+      "cost_per_page_measured": 0.015062336180124243,
+      "cost_per_page_steady_state": 0.014568569875776417,
+      "cost_total_measured": 9.7001,
+      "prefix_tokens": {
+        "claude-fable-5-1|main": 12979,
+        "claude-fable-5-1|ty2024": 12979
+      },
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 4952,
+      "latency_ms_p95": 9716,
+      "resolved_models": [
+        "claude-fable-5-1"
+      ]
+    },
+    "llm_claude-opus-5-5": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9708,
+      "accuracy_ci95": [
+        0.9585,
+        0.9827
+      ],
+      "accuracy_excl_cross_border": 0.9657,
+      "accuracy_excl_cross_border_ci95": [
+        0.9503,
+        0.9792
+      ],
+      "macro_f1": 0.9594,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9708,
+      "ece": 0.0505,
+      "aurc": 0.0005,
+      "accuracy_at_90pct_coverage": 1.0,
+      "accuracy_at_95pct_coverage": 1.0,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9326,
+          "ci95": [
+            0.8846,
+            0.9773
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8764,
+          "ci95": [
+            0.8333,
+            0.9192
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9767,
+          "ci95": [
+            0.9423,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 428,
+        "accuracy": 0.8668
+      },
+      "cost_per_page_measured": 0.0072237118012422365,
+      "cost_per_page_steady_state": 0.007126973913043482,
+      "cost_total_measured": 4.6521,
+      "prefix_tokens": {
+        "claude-opus-5-5|main": 12979,
+        "claude-opus-5-5|ty2024": 12979
+      },
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 2885,
+      "latency_ms_p95": 6117,
+      "resolved_models": [
+        "claude-opus-5-5"
+      ]
+    },
+    "llm_gemini-3.1-pro-preview": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9627,
+      "accuracy_ci95": [
+        0.9488,
+        0.9775
+      ],
+      "accuracy_excl_cross_border": 0.9562,
+      "accuracy_excl_cross_border_ci95": [
+        0.9391,
+        0.9724
+      ],
+      "macro_f1": 0.9551,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9627,
+      "ece": 0.0323,
+      "aurc": 0.0095,
+      "accuracy_at_90pct_coverage": 0.9801,
+      "accuracy_at_95pct_coverage": 0.9778,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9326,
+          "ci95": [
+            0.8817,
+            0.9773
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8764,
+          "ci95": [
+            0.8315,
+            0.92
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.8605,
+          "ci95": [
+            0.8049,
+            0.9429
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 428,
+        "accuracy": 0.8271
+      },
+      "cost_per_page_measured": 0.007128248447204968,
+      "cost_per_page_steady_state": 0.005545590062111799,
+      "cost_total_measured": 4.5906,
+      "prefix_tokens": {
+        "gemini-3.1-pro-preview|main": 6292,
+        "gemini-3.1-pro-preview|ty2024": 6750
+      },
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 3870,
+      "latency_ms_p95": 7539,
+      "resolved_models": [
+        "gemini-3.1-pro-preview"
+      ]
+    },
+    "llm_gpt-6-astra": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9643,
+      "accuracy_ci95": [
+        0.9532,
+        0.976
+      ],
+      "accuracy_excl_cross_border": 0.9581,
+      "accuracy_excl_cross_border_ci95": [
+        0.9447,
+        0.9709
+      ],
+      "macro_f1": 0.9587,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9643,
+      "ece": 0.0289,
+      "aurc": 0.0059,
+      "accuracy_at_90pct_coverage": 0.9946,
+      "accuracy_at_95pct_coverage": 0.9949,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9551,
+          "ci95": [
+            0.9175,
+            0.9882
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8764,
+          "ci95": [
+            0.8312,
+            0.9205
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.8372,
+          "ci95": [
+            0.7949,
+            0.9048
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 428,
+        "accuracy": 0.7874
+      },
+      "cost_per_page_measured": 0.015487804347826093,
+      "cost_per_page_steady_state": 0.015022472049689439,
+      "cost_total_measured": 9.9741,
+      "prefix_tokens": {
+        "gpt-6-astra|main": 7692,
+        "gpt-6-astra|ty2024": 8018
+      },
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 4442,
+      "latency_ms_p95": 7694,
+      "resolved_models": [
+        "gpt-6-astra"
+      ]
+    },
+    "pplx_decider_all_231": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.8166,
+      "accuracy_ci95": [
+        0.752,
+        0.8612
+      ],
+      "accuracy_excl_cross_border": 0.9581,
+      "accuracy_excl_cross_border_ci95": [
+        0.9426,
+        0.9736
+      ],
+      "macro_f1": 0.7847,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.8166,
+      "ece": 0.1463,
+      "aurc": 0.175,
+      "accuracy_at_90pct_coverage": 0.8556,
+      "accuracy_at_95pct_coverage": 0.8444,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.9213,
+          "ci95": [
+            0.8701,
+            0.9733
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8764,
+          "ci95": [
+            0.8313,
+            0.92
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.907,
+          "ci95": [
+            0.8438,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.3947
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0006020085714285716,
+      "cost_per_page_steady_state": 0.0006020085714285716,
+      "cost_total_measured": 0.3877,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 1038,
+      "latency_ms_p95": 1138,
+      "resolved_models": [
+        "pplx-decider-v1-27b"
+      ]
+    },
+    "regex_only": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.6623,
+      "accuracy_ci95": [
+        0.6207,
+        0.7119
+      ],
+      "accuracy_excl_cross_border": 0.701,
+      "accuracy_excl_cross_border_ci95": [
+        0.6531,
+        0.769
+      ],
+      "macro_f1": 0.7204,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.6623,
+      "ece": 0.2573,
+      "aurc": 0.1579,
+      "accuracy_at_90pct_coverage": 0.6534,
+      "accuracy_at_95pct_coverage": 0.6718,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.4396,
+          "ci95": [
+            0.3402,
+            0.5455
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.5056,
+          "ci95": [
+            0.4267,
+            0.5844
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 0.0112,
+          "ci95": [
+            0.0,
+            0.033
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.7191,
+          "ci95": [
+            0.6517,
+            0.8023
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.7237
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0,
+      "cost_per_page_steady_state": 0.0,
+      "cost_total_measured": 0.0,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 2.06,
+      "latency_ms_p95": 6.49,
+      "resolved_models": []
+    },
+    "t0_only": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.3328,
+      "accuracy_ci95": [
+        0.2823,
+        0.3775
+      ],
+      "accuracy_excl_cross_border": 0.3143,
+      "accuracy_excl_cross_border_ci95": [
+        0.2546,
+        0.3667
+      ],
+      "macro_f1": 0.5696,
+      "answered_share": 0.3328,
+      "precision_on_answered": 1.0,
+      "ece": 0.0,
+      "aurc": 0.3016,
+      "accuracy_at_90pct_coverage": 0.37,
+      "accuracy_at_95pct_coverage": 0.3504,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 0.9551,
+          "ci95": [
+            0.8901,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 0.4396,
+          "ci95": [
+            0.3407,
+            0.5465
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.3596,
+          "ci95": [
+            0.2899,
+            0.4268
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.5393,
+          "ci95": [
+            0.383,
+            0.6835
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 0.3289
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0,
+      "cost_per_page_steady_state": 0.0,
+      "cost_total_measured": 0.0,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 2.08,
+      "latency_ms_p95": 6.49,
+      "resolved_models": []
+    },
+    "t1_only": {
+      "pages_scored": 616,
+      "pages_unlabelled_pending": 28,
+      "pages_not_run": 0,
+      "complete": true,
+      "errors": 0,
+      "accuracy": 0.9562,
+      "accuracy_ci95": [
+        0.9395,
+        0.9717
+      ],
+      "accuracy_excl_cross_border": 0.9486,
+      "accuracy_excl_cross_border_ci95": [
+        0.927,
+        0.9675
+      ],
+      "macro_f1": 0.924,
+      "answered_share": 1.0,
+      "precision_on_answered": 0.9562,
+      "ece": 0.0242,
+      "aurc": 0.0038,
+      "accuracy_at_90pct_coverage": 0.9946,
+      "accuracy_at_95pct_coverage": 0.9897,
+      "per_tier": {
+        "clean": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cross_border": {
+          "n": 91,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "degraded": {
+          "n": 89,
+          "accuracy": 0.8876,
+          "ci95": [
+            0.8173,
+            0.9651
+          ]
+        },
+        "id_masked": {
+          "n": 89,
+          "accuracy": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "open_set": {
+          "n": 126,
+          "accuracy": 0.9841,
+          "ci95": [
+            0.9406,
+            1.0
+          ]
+        },
+        "revision_split": {
+          "n": 89,
+          "accuracy": 0.8539,
+          "ci95": [
+            0.7922,
+            0.9011
+          ]
+        },
+        "substitute": {
+          "n": 43,
+          "accuracy": 0.9535,
+          "ci95": [
+            0.9074,
+            1.0
+          ]
+        }
+      },
+      "seen_layout_slice": {
+        "n": 76,
+        "accuracy": 1.0
+      },
+      "owner_accuracy": {
+        "n": 0,
+        "accuracy": null
+      },
+      "cost_per_page_measured": 0.0,
+      "cost_per_page_steady_state": 0.0,
+      "cost_total_measured": 0.0,
+      "prefix_tokens": {},
+      "no_cache_hit_observed": [],
+      "latency_ms_p50": 33.81,
+      "latency_ms_p95": 61.27,
+      "resolved_models": []
+    }
+  }
+}

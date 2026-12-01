@@ -1,0 +1,28 @@
+{
+  "w2_files": 56,
+  "irsw2_records": 43,
+  "matched": 39,
+  "agree": {
+    "wages": 39,
+    "fed_wh": 37,
+    "state_tax": 39
+  },
+  "agree_total": 115,
+  "checked_total": 117,
+  "misses": [
+    {
+      "case": "ty25-il-003",
+      "file": "w2_1.pdf",
+      "field": "fed_wh",
+      "xml": 0.0,
+      "page_reader": 3100.0
+    },
+    {
+      "case": "ty25-il-004",
+      "file": "w2_1.pdf",
+      "field": "fed_wh",
+      "xml": 0.0,
+      "page_reader": 3100.0
+    }
+  ]
+}

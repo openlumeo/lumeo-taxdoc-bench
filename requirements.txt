@@ -1,0 +1,10 @@
+# Scorers and statistics need only the Python standard library (3.11).
+# Running the baselines needs these clients (versions used for the published runs):
+requests==2.34.2
+httpx==0.28.1
+anthropic==1.11.0
+openai==3.22.1
+google-genai==2.26.0
+# Laya baseline (separate environment, server on 127.0.0.1:8088): laya[serve]==0.3.22
+# kyotofin baseline: Node.js with tsx (tools/node), kyotofin/tax-doc-classifier cloned at 3e95a77 into vendor/
+# Text extraction for restricted pages and finding 1: poppler (pdftotext 26.04.0), Tesseract 5.5.3

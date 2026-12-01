@@ -1,0 +1,32 @@
+COMMERCIAL INVOICE
+
+Berg, Ward and Wright
+
+Address:5776 Whitney Meadow
+West Adriennebury, ID 40049 US
+
+8149 Latoya Corer Suite 305
+West Samuel, AK 82216 US
+Tol:+(723)767-4719
+Email:troy43@example.org
+Site:http://www.yang.infol
+
+Due Date : 12-Dec-2018
+GSTIN O44ROPO98743125, GSTINO4ARCPD98743125
+Date: 17-Apr-1997
+Invoice number 0722-092
+[ Description ‘QUANTITY PRICE
+‘Mariage employee service, 3.00 $20.95
+4.09 $75.50
+2.00 $31.07
+5.00 | $40.36
+1.00 $95.38
+
+Total in words: seven hundred and fort-
+y-one point four seven
+
+‘SUB_TOTAL : 724.13 EUR
+
+TAX:VAT (6.54%): 47.32 EUR
+
+TOTAL : 741.47 EUR

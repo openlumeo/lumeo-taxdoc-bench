@@ -1,0 +1,36 @@
+TAX INVOICE
+
+Address:938 Gonzalez Key Suite 573
+New Anitaport, MN 04941 US.
+
+BILL_TO:
+Michael Ber
+61071 Ward
+
+Lake William, MT 29941 US
+Tel:+(643)816-0362
+Email:danielingram@example.com
+Site:http:/iwww.baird.info!
+
+Email:susan62@example.com
+
+\www.PaulGibsonandAnderson.com
+
+INVOICE # 3Y7M40-596
+
+Invoice Date: 12-Jan-2007
+
+Due Date : 17-Dec-2004
+Loty lip Deser Unit price | Amount
+1.00 [065798 | OK. 7.68 7.68
+1.00 | 160473 | Reality like. 21.97 21.97
+2.00 | 130935 _| Return security last, 99.39 198.78
+
+‘SUB_TOTAL : 228.43 USD
+
+DISCOUNT(2.86%): (-) 6.53
+
+TAX:VAT (6.05%): 13.82 USD
+
+TOTAL : 238.64 USD
+

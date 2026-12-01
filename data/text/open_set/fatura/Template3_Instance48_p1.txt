@@ -1,0 +1,42 @@
+TAX INVOICE
+
+Kirk, Murphy and Daniels
+
+Invoice Date: 03-Nov-2012
+
+Invoice number 0925-197
+
+PO Number :30
+
+BILL_To:
+
+Karen Smith
+
+0203 Eric Mall
+
+Port Ronnie, VT 45234 US
+
+Tel:+(764)679-1681
+
+Email:anne46@example.com
+
+Site:http/iskinner-wallace.com!
+
+Due Date : 01-May-2018
+
+Oty lip Description Unit price | Amount
+[5.00 | 230555 _| Thought soon break. 74 85,7:
+[5.00 | 895394 __| Phone style n 93.00 465.00
+{6.00 ‘48270 _| individual drive 32.01 192.06
+12.00 __| 162273 _| Station respond, 16. 32.46
+13.00 '92636 | Speech soon off. 43.38 130.14
+
+Note:
+This order is shipped through blue dart courier
+
+TAX:VAT (4.59%): 50.76 $
+TOTAL: 1141.14 $
+
+Total in words: one thousand, one hundred a-
+
+id forty-one point one four

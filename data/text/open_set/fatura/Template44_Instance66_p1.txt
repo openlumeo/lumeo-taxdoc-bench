@@ -1,0 +1,26 @@
+INVOICE
+
+Knight, Huffman and Moore
+
+Email:andrewcowan@example.com INVOICE # INV/46-28/757
+
+Date: 07-Jul-2017
+
+Do but. 1.00 21.95 21.95
+Both century near. 5.00 53.86 269.30
+Represent win ever. 3.00 77.92 233.76
+West prepare kid shake. 4.00 11.21 44.84
+
+‘SUB_TOTAL : 569.85 EUR
+TAX:VAT (4.45%): 25.34 EUR
+TOTAL : $78.78 EUR
+
+Bank Name Central Bank of England
+Branch Name Raf CAMP
+
+Bank Account Number 15395061
+
+Bank Swift Code SBININBB250
+
+‘Address:087 Michael Lodge
+Kristiborough, IN 63843 US

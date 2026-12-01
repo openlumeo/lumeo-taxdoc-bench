@@ -1,0 +1,36 @@
+Address:4894 Melanie Pass Apt. 742
+‘Tammyland, SD 42587 US
+
+Date: 18-Feb-1994
+Invoice number INV/80-29/156
+
+Mclean-Cochran
+Due Date : 01-Jul-2001
+
+Bill to:Stephanie Cross
+041 Erik Glens Suite 393
+
+‘South Mariahstad, 1A 75625 US
+Tel:+(068)612-0510
+Email:diazjessica@example.com
+Site:https://www.noble.org/
+
+rems QUANTITY PRICE TAK AMOUNT
+Hat glass. 400 $8729 $0.00 $229.16
+‘Save response. 500 $3564 $0.00 $178.20
+Protect recognize arte, 400 $2100 $0.00 $84.00
+‘Step schoo bal 100 $8771 $0.00 sor
+cup. 300 $8868 $000 $266.04
+
+DISCOUNT(1.92%): (-) 15.65
+
+TOTAL : 806.86 EUR
+
+Terms & Conditions
+4. Please sond payment within 8 days of receiving this invoice.
+There will be a 2.5% intorest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+
+Note:Total payment due in 14 days.
+
+Email:cjames@example.com

@@ -1,0 +1,49 @@
+Graham, Carrillo and Stark
+
+110 Lee Haven
+le, IN 23979 US www.GrahamCarrilloandStark.com
+Email:ghodges@example.org
+
+GSTIN : 24HDE7487RESRTS
+
+INVOICE # INVIO3-761377 Invoice Date: 12-Jun-1998
+Buyer :Katrina Barajas
+2865 Payne Expressway Apt. 271
+Lindaside, NY 28332 US
+Tel:+(564)327-7860
+Email:sanderson@example.net
+Site:https://smith.com/
+
+Due Date : 20-Feb-2017
+
+SHIP_TO:
+Nancy Mason
+
+9889 Charles Avenue
+
+Scotttown, FL 92925 US
+Tel:+(081)922-8467
+Email:davilajoanna@example.com
+Site:http:/www.hanson.biz!
+
+TEMS (QUANTITY, PRICE:
+Water administration wide respond) 3.00 3699)
+Plant despite seam. 400 397.29
+
+SUB_TOTAL : 416.13 EUR
+
+TOTAL : 422.55 EUR
+
+Total in words: four hundred and twen-
+ty-two point five five
+
+BankName _State Bank of Europe
+Branch Name Raf CAMP
+
+Bank Account Number 14011489
+Bank Swift Code  SBININBB250
+
+Terms & Conditions.
+1. Please send payment within 8 days of receiving this invoice.
+Thore willbe a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in Your payment notes,

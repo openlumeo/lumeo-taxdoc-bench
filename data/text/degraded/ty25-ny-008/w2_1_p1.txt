@@ -1,0 +1,46 @@
+a Employee's social security number Visit the IRS website at
+90-45-6789
+
+b Employer identification number (EIN)
+
+2 Federal income tax withheld
+
+12-3456789 . 2,000
+‘4 Social
+1,240
+
+290
+@ Allocated tips
+0
+
+‘@ Control number JO Dependent care benefits
+
+| Employers name, address, and ZIP code
+
+Saks Fifth Avenue
+611 Fifth Avenue
+New York, NY 10022
+
+7 Social security tips
+
+Employee's first name and initial Last name 41 Nonqualified plans
+0
+
+Sam Gardenia
+
+123 Blackberry Street
+Juneau, NY 14850
+
+£ Employee's address and ZIP code
+
+76 State wages, tips, et 20 Locality name
+000 , Yonkers
+
+75 State Employer's state ID number
+
+| Revenue Service
+
+comm W 2 Wage and Tax Statement c 0 Cc 5 Department of the Treasury —Internal
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service.

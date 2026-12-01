@@ -1,0 +1,26 @@
+Duran, Morgan and Lopez INVOICE
+
+‘Address:4901 Long Walll Apt. 620
+Joshuaville, CT 95783 US
+
+Invoice number 4173-717
+GSTIN 336SPTNO37LG120
+
+West Roger, MS 63338 US
+Tel:+(809)310-4398,
+Email:colemannicole@example.org
+Site:http:/iwww.smith.com/
+
+GSTIN 22AAAAADOO0A125,
+Date: 15-Jun-1998 Due Date : 12-Mar-2016
+TEMS QUANTITY, PRICE
+Policy American today past 2.00 $52.66
+Would. 5.00 $7304
+
+‘SUB_TOTAL : 470.52 $
+
+GST(18%) : 84.69
+
+BALANCE DUE :
+
+73.79 $

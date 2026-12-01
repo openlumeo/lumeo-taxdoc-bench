@@ -1,0 +1,56 @@
+INVOICE
+
+‘Stein-Fernandez BILL_To:
+Jesse Henderson
+Particle Date: 12-Nov-2003
+‘Address:0344 Jonathan Club Karamouth, PW 16125 US Due Date : 18-Sep-1997
+Port Patriciashire, PW 72063 US _—_—Tel:+(647)192.9783
+
+Email:porterdana@example.org
+
+Site:https:/Imartinez.biz/
+
+Item Price
+
+Common himseff. 43.77
+
+Character military wife. 39.64
+
+Law ground student 57.05
+
+East him store visit. 47.64
+
+Require subject. 11.16
+Terms & Conditions:
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There willbe a 2.5% interest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+Note:
+
+This order Is shipped through blue dart courier Tot
+
+Quantity Amount
+4.00 175.08
+2.00 79.28
+3.00 174.15
+2.00 95.28
+5.00 55.80
+
+SUB_TOTAL : 576.59 USD
+DISCOUNT(4.4%): () 25.37
+TAXVAT (3.59%): 20.67 USD
+TOTAL : 582.79 USD
+
+al in words: five hundred and eight-
+
+y-two point seven nine
+
+Bank Name —_ State Bank of USA
+Branch Name Raf CAMP.
+
+Bank Account Number 15031032
+Bank Swift Code SBININBB250
+
+Email:houstonjoyce@example.net

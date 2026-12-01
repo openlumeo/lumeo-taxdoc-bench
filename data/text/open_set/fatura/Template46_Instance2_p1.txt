@@ -1,0 +1,39 @@
+TAX INVOICE
+
+Invoice number 213-175 Date: 21-Jun-2018
+
+BILL_TO:
+Leslie Curtis
+
+2134 Kari Lodge Apt. 217
+
+Port Brandiburgh, GA 51948 US
+Tel:+(075)125-4161
+
+irems ‘quantiy
+‘Memory yeah less, 2.00
+Prepare nation. 4.00
+Bank Name State Bank of India
+
+Branch Name Raf CAMP.
+Bank Account Number 20000004512
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+Due Date : 30-Apr-2017
+
+Morton-Leach
+
+‘Address:98324 Espinoza View
+North Olivia, NY 66612 US
+
+PRICE TAK Amount
+$6367 $0.00 size
+$99.18 $0.00 $396.72
+
+‘SUB_TOTAL : 524.06 USD
+
+TAXVAT (4.19%): 21.94 USD
+
+TOTAL : 536.88 USD

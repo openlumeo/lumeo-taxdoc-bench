@@ -1,0 +1,23 @@
+INVOICE
+
+King, Richards and Roy Invoice number INV19772540
+
+Email:smithjeffrey@example.net Note:Total payment due in 14 days.
+
+Bill o:Anita Carter
+8942 Cruz Islands
+
+‘Sarahhaven, MO 70588 US
+
+Tel:4(370)716-9258 ve
+Email:paynecarmen@example.net Date: 04-Feb-2008
+Site:http:/iwww.peterson.com/
+
+Item Price Quantity Amount
+Tum imagine. 98.18 2.00 196.36
+Section main national. 85.28 4.00 341.12
+
+TOTAL : $40.26 USD
+
+Total in words: five hundred and f-
+orty point two six

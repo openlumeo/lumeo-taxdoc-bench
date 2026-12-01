@@ -1,0 +1,25 @@
+TAX INVOICE
+
+Invoice number 9065-458
+Date: 06-Jun-2007
+Due Date : 19-Apr-2001
+
+Good. $51.32 5.00 $256.60
+Financial member. $97.32 1.00 $97.32
+Environmental $84.48 5.00 $422.40
+Cost group visit. $25.73 4.00 $102.92
+
+DISCOUNT(2.57%): (-) 22.6
+‘SUB_TOTAL : 879.24 EUR
+TAXVAT (6.97%): 61.26 EUR
+
+TOTAL : 911.66 EUR
+
+Terms & Conditions
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+
+Thank you for choosing us!
+Emailslisa97@example.org

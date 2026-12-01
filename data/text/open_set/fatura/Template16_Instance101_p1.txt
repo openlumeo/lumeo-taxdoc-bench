@@ -1,0 +1,21 @@
+INVOICE
+
+‘Woods-Gibbs
+‘Address:696 Thompson Forest INVOICE # INVi2s-52/Se7,
+Ashleybury, AR 73994 US. Date: 03-Jul-2019
+
+Email:amanda25@example.org
+
+Buyer :April Green
+9675 Scott Run
+Wilkinsonhaven, MN 37155 US
+
+Site:https://www.gibson-alexander.biz/
+
+Ee oc rec oc eta
+Almost, 6.00 $59.81 $358.86
+Outside wear. 3.00 $34.41 $103.23
+
+‘SUB_TOTAL : 462.09 EUR
+
+TOTAL : 476.95 EUR

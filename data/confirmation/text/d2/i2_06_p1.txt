@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN YAIZS2842A | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           YAIZS2842A                                         Name                        Vivaan Sharma
+
+  Date of birth                 16/12/1989                                         Mobile number               ******9800
+
+  E-mail address                a*****@example.in                                  Address                     Plot 14, Sector 7, Pune, Maharashtra 411014
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                        COUNT      AMOUNT                STATUS
+
+  1               TDS-192                                                            Saptarishi Analytics Private Limited           12           11,89,626.00   Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ95928G)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                        4              66,513.00   Active
+                                        securities                                   (ZZZZ24408Z)
+
+
+
+

@@ -1,0 +1,27 @@
+Buyer :Steven Smith
+
+04082 Thomas Pike
+Longtown, MH 22557 US
+Tel:+(153)803-2931
+
+COMMERCIAL INVOICE
+
+Phillips, Thomas and Malone
+
+INVOICE ID INV64012601
+Invoice Date: 12-Mar-2021
+
+Email:cameron50@example.org PO Number :14
+Sitezhttp:/iwww.orr.com!
+‘ty 0 Description Unitprice | Amount
+2.00 1331061___| Health bucing 38.23 76.46
+6.00 704822 _| Planter. 71.83 33098
+
+‘Thank you for choosing us!
+
+‘SUB_TOTAL : 507.44 USD
+
+TAXVAT (6.12%): 31.07 USD
+
+TOTAL : $22.88 USD
+

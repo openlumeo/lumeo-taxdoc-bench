@@ -1,0 +1,31 @@
+TAX INVOICE
+
+INVOICE ID INVI48-22/177
+Invoice Date: 16-Apr-1995
+Due Date : 09-Jan-2002
+
+OO Oe
+5.00 $481.65
+
+Carry hour. $96.33
+Example. $50.92 1.00 $50.92
+Hand consumer class. $34.78 2.00 $69.56
+
+$6.36 3.00 $19.08
+
+Bag whose movie family.
+
+DISCOUNT(3.71%): (-) 23.05
+‘SUB_TOTAL : 621.21 USD
+TAX:VAT (5.45%): 33.85 USD
+
+TOTAL : 633.26 USD
+
+Terms & Conditions
+4. Please send payment within 8 days of receiving this invoice.
+
+‘There will be a 2.5% intrest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes,
+
+‘Thank you for your business!
+Emailslisa97@example.org

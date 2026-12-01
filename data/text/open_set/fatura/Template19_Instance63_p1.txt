@@ -1,0 +1,22 @@
+Yoder LLC
+GSTIN: GSTIN4321AAD22
+
+Address:010 Jotirey Glens
+iF Port Toddport, OC 16594 US
+INVOICE 1D 2aMsa-260
+
+Invoice Date: 03-Dec-2022
+Due Date : 16-Jan-1994
+
+Bill to:Alyssa Howard
+1034 Karen Gateway
+Lake Jackieview, IA 62954 US
+
+Email:markS8@example.net
+
+Site:https:/www.glass.com/
+Item Price Quantity Amount
+Care third. 35.68 5.00 178.40
+Test piece. 19.77 2.00 39.54
+
+Note:Total payment due in 14 days.

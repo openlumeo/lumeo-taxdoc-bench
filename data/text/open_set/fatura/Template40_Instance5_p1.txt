@@ -1,0 +1,37 @@
+Parker, Phillips and Thomas
+‘Address:8508 Morgan Forge Suite 534
+North Michaelchester, VT 71194 US
+
+Buyer :Kathryn Malone
+‘8836 Chavez Viaduct Apt. 357
+Alexanderberg, UT 75581 US
+Tel:+(925)873-3376
+Email:andrea83@example.com
+Sitezhttps://www.davis.com!
+
+Item
+Little near.
+Case behind ground sister.
+
+Bank Name _ State Bank of USA
+Branch Name Raf CAMP.
+
+Bank Account Number 10905028
+Bank Swift Code SBININBB250
+
+INVOICE # 6830-954
+Date: 17-Oct-2008
+
+Price Quantity
+14.56 1.00
+79.98 3.00
+
+TOTAL : 265.04 USD
+
+‘SUB_TOTAL : 254.50 USD
+
+Due Date : 07-Sep-2011
+
+Amount
+14.56
+239.94

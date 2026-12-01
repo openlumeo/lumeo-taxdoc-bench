@@ -1,0 +1,48 @@
+Instructions for Employee                                                      received a distribution in the same calendar year, and you are or will be
+                                                                               age 62 by the end of the calendar year, your employer should file Form
+(See also Notice to Employee on the back of Copy B.)                           SSA-131, Employer Report of Special Wage Payments, with the Social
+Box 1. Enter this amount on the wages line of your tax return.                 Security Administration and give you a copy.
+Box 2. Enter this amount on the federal income tax withheld line of your       Box 12. The following list explains the codes shown in box 12. You may
+tax return.                                                                    need this information to complete your tax return. Elective deferrals
+                                                                               (codes D, E, F, and S) and designated Roth contributions (codes AA,
+Box 5. You may be required to report this amount on Form 8959. See
+                                                                               BB, and EE) under all plans are generally limited to a total of $23,500
+the Form 1040 instructions to determine if you are required to complete
+                                                                               (Generally, $16,500 for SIMPLE plans; $26,500 for section 403(b) plans if
+Form 8959.
+                                                                               you qualify for the 15-year rule explained in Pub. 571). Deferrals under
+Box 6. This amount includes the 1.45% Medicare tax withheld on all             code G are limited to $23,500. Deferrals under code H are limited to
+Medicare wages and tips shown in box 5, as well as the 0.9% Additional         $7,000.
+Medicare Tax on any of those Medicare wages and tips above
+                                                                                  However, if you were at least age 50 in 2025, your employer may have
+$200,000.
+                                                                               allowed an additional elective deferral or designated Roth contribution
+Box 8. This amount is not included in box 1, 3, 5, or 7. For information       (catch-up contribution) to your plan. For information about the limits on
+on how to report tips on your tax return, see the Form 1040 instructions.      these catch-up contributions, including the higher limit if you were age
+    You must file Form 4137 with your income tax return to report at least     60 through 63 as of December 31, 2025, see Pub. 525. Contact your
+the allocated tip amount unless you can prove with adequate records            plan administrator for more information. Amounts in excess of the
+that you received a smaller amount. If you have records that show the          overall elective deferral limit must be included in income. See the Form
+actual amount of tips you received, report that amount even if it is more      1040 instructions.
+or less than the allocated tips. Use Form 4137 to figure the social            Note: If a year follows code D through H, S, Y, AA, BB, or EE, you made
+security and Medicare tax owed on tips you didn’t report to your               a make-up pension contribution for a prior year(s) when you were in
+employer. Enter this amount on the wages line of your tax return. By           military service. To figure whether you made excess deferrals, consider
+filing Form 4137, your social security tips will be credited to your social    these amounts for the year shown, not the current year. If no year is
+security record (used to figure your benefits).                                shown, the contributions are for the current year.
+Box 10. This amount includes the total dependent care benefits that            A—Uncollected social security or RRTA tax on tips. Include this tax on
+your employer paid to you or incurred on your behalf (including amounts        Form 1040 or 1040-SR. See the Form 1040 instructions.
+from a section 125 (cafeteria) plan). Any amount over your employer’s
+                                                                               B—Uncollected Medicare tax on tips. Include this tax on Form 1040 or
+plan limit is also included in box 1. See Form 2441.
+                                                                               1040-SR. See the Form 1040 instructions.
+Box 11. This amount is (a) reported in box 1 if it is a distribution made to
+                                                                               C—Taxable cost of group-term life insurance over $50,000 (included in
+you from a nonqualified deferred compensation or nongovernmental
+                                                                               boxes 1, 3 (up to the social security wage base), and 5)
+section 457(b) plan, or (b) included in box 3 and/or box 5 if it is a prior
+year deferral under a nonqualified or section 457(b) plan that became          D—Elective deferrals to a section 401(k) cash or deferred arrangement.
+taxable for social security and Medicare taxes this year because there is      Also includes deferrals under a SIMPLE retirement account that is part
+no longer a substantial risk of forfeiture of your right to the deferred       of a section 401(k) arrangement.
+amount. This box shouldn’t be used if you had a deferral and a                 E—Elective deferrals under a section 403(b) salary reduction agreement
+distribution in the same calendar year. If you made a deferral and
+                                                                                                                             (continued on back of Copy 2)
+

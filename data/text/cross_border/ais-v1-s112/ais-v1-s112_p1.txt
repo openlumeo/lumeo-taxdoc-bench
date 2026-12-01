@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              KCZZP8869G
+
+                Aadhaar Number                                              XXXX XXXX 5949
+
+                Name of Assessee                                            RIYA PATIL
+
+                Date of Birth                                               08/08/1996
+
+                Mobile Number                                               XXXXXX8862
+
+                E-mail Address                                              rXXXXXXX@example.in
+
+                Address                                                     B-204, Shanti Apartments, Hyderabad, Telangana - 500081
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     ASHOKA PRECISION COMPONENTS LIMITED             12                16,25,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ80749N)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                     6,795.00
+                                                                                                    GODAVARI URBAN BANK (ZZZZ30542D)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     GODAVARI URBAN BANK                             2                     7,332.00
+
+            2           SFT-005                 Purchase of time deposits                           GODAVARI URBAN BANK                             1                  6,31,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                     2,537.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

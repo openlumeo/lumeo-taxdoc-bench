@@ -1,0 +1,42 @@
+  Sindhu Federal Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                GSIZB1623C                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Meera Banerjee                             Address                          Plot 14, Sector 7, Ahmedabad, Gujarat 380015
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted      Total TDS deposited
+
+  1         Varunodaya Softlabs Private Limited                          ZZZZ70242V                          14,89,617.00              71,974.21              71,974.21
+
+  2         Saptarishi Analytics Private Limited                         ZZZZ74282Q                          22,53,349.00             1,46,425.10            1,46,425.10
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted            TDS deposited
+
+  1         194J            19-Jun-2025                F                   22-Jul-2025                        3,72,404.25              17,993.55              17,993.55
+
+  2         194A            18-Sep-2025                F                   16-Oct-2025                        3,72,404.25              17,993.55              17,993.55
+
+  3         194J            08-Dec-2025                F                   07-Jan-2026                        3,72,404.25              17,993.55              17,993.55
+
+  4         194J            24-Mar-2026                F                   17-Apr-2026                        3,72,404.25              17,993.55              17,993.55
+
+  5         192             07-Jun-2025                F                   15-Jul-2025                        5,63,337.25              36,606.28              36,606.28
+
+  6         194J            20-Sep-2025                F                   08-Oct-2025                        5,63,337.25              36,606.28              36,606.28
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

@@ -1,0 +1,40 @@
+                     1010                       VOID               CORRECTED
+ FILER’S name, street address, city or town, state or province, country, ZIP    FILER’S TIN                   OMB No. 1545-2205
+ or foreign postal code, and telephone no.
+                                                                                                                                       Payment Card and
+                                                                                PAYEE’S TIN                   Form   1099-K                  Third Party
+                                                                                1a Gross amount of payment
+                                                                                                               (Rev. March 2024)               Network
+                                                                                   card/third party network
+                                                                                   transactions                For calendar year           Transactions
+                                                                                $
+                                                                                1b Card Not Present           2 Merchant category code
+                                                                                   transactions                                                              Copy A
+ Check to indicate if FILER is a (an):   Check to indicate transactions         $                                                                            For
+                                         reported are:                                                                                          Internal Revenue
+  Payment settlement entity (PSE)         Payment card                          3 Number of payment           4 Federal income tax
+                                                                                  transactions                  withheld                          Service Center
+  Electronic Payment Facilitator
+  (EPF)/Other third party                 Third party network                                                 $
+ PAYEE’S name                                                                   5a January                    5b February                      File with Form 1096.
+                                                                                $                             $
+                                                                                                                                                    For Privacy Act
+                                                                                5c March                      5d April
+                                                                                                                                                    and Paperwork
+ Street address (including apt. no.)                                            $                             $                                      Reduction Act
+                                                                                5e May                        5f June                               Notice, see the
+                                                                                $                             $                                   current General
+                                                                                                                                                   Instructions for
+                                                                                5g July                       5h August
+                                                                                                                                               Certain Information
+ City or town, state or province, country, and ZIP or foreign postal code       $                             $                                           Returns.
+                                                                                5i September                  5j October
+ PSE’S name and telephone number                                                $                             $
+                                                                                5k November                   5l December
+                                                                                $                             $
+ Account number (see instructions)                                2nd TIN not. 6 State                        7 State identification no.       8 State income tax withheld
+                                                                                                                                               $
+                                                                                                                                               $
+Form 1099-K (Rev. 3-2024)                Cat. No. 54118B                       www.irs.gov/Form1099K              Department of the Treasury - Internal Revenue Service
+Do Not Cut or Separate Forms on This Page                                           —      Do Not Cut or Separate Forms on This Page
+

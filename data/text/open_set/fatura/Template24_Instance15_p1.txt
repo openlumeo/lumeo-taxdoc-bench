@@ -1,0 +1,41 @@
+Patel-Reid
+
+Address:223 Kristen Mission Suite 986
+Hernandezport, DE 40016 US
+
+Email:rivassarah@example.org
+
+Buyer :Courtney Arroyo
+2085 Derrick Corner Apt. 442
+Ericksonborough, UT 08065 US
+Tel:+(354)943-0474
+Email;john44@example.org
+Site:http://powell.com/
+
+# ID Item name
+1 955074 Director.
+063987 Best remain owner.
+
+465537 Note,
+
+soln
+
+619189 Respond if term.
+
+COMMERCIAL INVOICE
+
+INVOICE ID 8609-834
+
+Note: All payments to be made in cash.
+Contact us for queries on these quotations.
+
+Invoice Date: 16-Nov-1997
+
+Quantity Unit price Amount
+
+5.00 $6.62 $33.10
+2.00 $38.65 $77.30
+2.00 $91.12 $182.24
+5.00 $14.54 $72.70
+
+‘SUB_TOTAL : 365.34 EUR

@@ -1,0 +1,91 @@
+a Employee's social security number
+
+900-45-6789
+
+b Employer identification number (EIN)
+
+12-3456789
+
+© Employer's name, address, and ZIP code
+
+New York State
+
+11 River Rd
+
+Dept of Transportation
+New York, NY 10019
+
+d Control number
+
+© Employee's first name and initial
+ly
+
+215 Laidback Way
+Rocky Point, NY 11778
+
+1 Employee's address and ZIP code
+15 State Employer's state ID number
+| 123486780
+
+Last name
+
+16 State wages, tips, etc.]17 State income tax
+
+rom WW=2 > wage and tax Statement
+
+Copy B—To Be Filed With Employee's FEDERAL Tax Return.
+This information is being furnished to the Internal Revenue Service,
+
+e0es
+
+1) Wages, tips, other compensation
+13,018
+3 Social security wages
+lo
+5 Medicare wages and tips
+0
+7 Social security tips
+0
+9
+
+11 Nonqualified plans
+0
+
+Retirement Thi
+13 Sanaoy eee
+
+14 Other
+
+414HSUB 1,255
+IRC125S/NYC_125_TAXABLE 635
+
+Safe, accurate, Visit the IRS website at
+OMB No. 1545-0029 FAST! Use www.irs.gov/efile.
+
+2 Federal income tax withheld
+o
+
+4 Social security tax withheld
+0
+
+6 Medicare tax withheld
+
+0
+
+8 Allocated tips
+
+0
+
+10 Dependent care benefits
+
+ase
+HH
+z
+&
+3
+z
+g
+
+poses
+
+18 Local wages, tips, etc.]19 Local income tax 20 Locality name

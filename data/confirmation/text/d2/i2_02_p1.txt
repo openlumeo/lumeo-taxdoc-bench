@@ -1,0 +1,26 @@
+                                                       Annual Information Statement (AIS)
+  AIS | PAN XAIZI8250O | FY 2025-26
+
+
+  Part A - General Information
+  PAN                           XAIZI8250O                                         Name                      Tara Iyer
+
+  Date of birth                 25/07/1984                                         Mobile number             ******6638
+
+  E-mail address                a*****@example.in                                  Address                   B-204, Shanti Apartments, Pune, Maharashtra 411014
+
+
+  Part B1 - TDS/TCS Information
+  SR. NO.         INFORMATION CODE
+                                 INFORMATION DESCRIPTION                             INFORMATION SOURCE                      COUNT     AMOUNT                STATUS
+
+  1               TDS-192                                                            Brahmaputra Logistics Private Limited        12           6,89,272.00   Active
+                                        Salary received (Section 192)
+                                                                                     (ZZZZ98074T)
+
+  2               TDS-194A              Interest other than interest on              Kaveri Co-operative Bank                      4            47,620.00    Active
+                                        securities                                   (ZZZZ72251Q)
+
+
+
+

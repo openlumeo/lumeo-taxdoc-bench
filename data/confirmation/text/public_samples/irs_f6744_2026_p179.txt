@@ -1,0 +1,84 @@
+Scenario 4: Ginger Thomas
+Use the following information to prepare 2025 Form 1040-NR.
+
+• Ginger Thomas is a resident of France (Passport Number 12AA34567). She arrived in the United States in
+  F-1 immigration status on August 8, 2022 as a full-time student. Ginger is 26 years old, single, born on July
+  11, 2000. Her address in France is 24 Rue De L'Exposition, 75007 PARIS, FRANCE.
+• Ginger has not taken any steps to apply for permanent residence in the United States. Ginger did not file a
+  Form 1040-NR in 2025 as she did not work that year. She started a new job with the university bookstore
+  on January 12, 2026.
+• If she is entitled to a refund, she wants a direct deposit to her checking account. The routing number is
+  310000000 and the account number is 011233456789. She will not be taxed by the French government on
+  the income she has earned in the United States. Assume Ginger has already completed her Form 8843,
+  and prepare her federal income tax return with the following Form W-2. Corps University reports all student
+  income on Form W-2. Ginger failed to respond to the university in time for them to properly issue Form
+  1042-S for her treaty-exempt income. However, she is still entitled to take her treaty benefit on her tax
+  return instead.
+• After completing the required tax form, review the scenario and resource materials, and answer each of the
+  test questions.
+
+                                            a Employee’s social security number                               Safe, accurate,                                   Visit the IRS website at
+                                               9999999X9                         OMB No. 1545-0029          FAST! Use                                         www.irs.gov/efile.
+
+      b Employer identification number (EIN)                                                        1 Wages, tips, other compensation               2 Federal income tax withheld
+           999999999                                                                                                                           
+      c Employer’s name, address, and ZIP code                                                      3 Social security wages                         4 Social security tax withheld
+
+           $03146/*7&3*45:
+                                                                                                    5 Medicare wages and tips                       6 Medicare tax withheld
+           406/5)8&451,8:
+           :063508/ :499999
+                                                                                                    7 Social security tips                          8 Allocated tips
+
+
+      d Control number                                                                              9                                           10 Dependent care benefits
+                                                                                                   11 Nonqualified plans
+      e Employee’s first name and initial        Last name                                 Suff.                                                12a See instructions for box 12
+                                                                                                                                                C
+
+            (*/(&3                                5)0."4                                           13    Statutory
+                                                                                                         employee
+                                                                                                                     Retirement
+                                                                                                                     plan
+                                                                                                                                  Third-party
+                                                                                                                                  sick pay
+                                                                                                                                                o
+                                                                                                                                                d
+                                                                                                                                                e
+
+                                                                                                                                                12b
+                                                                                                                                                C
+                                                                                                                                                o
+                                                                                                   14a Other                                    d
+             6/*7&34*5:-/                                                                                                                 e
+
+                                                                                                                                                12c
+             :063$*5: :499999                                                                                                               C
+                                                                                                                                                o
+                                                                                                                                                d
+                                                                                                                                                e
+
+                                                                                                                                                12d
+                                                                                                                                                C
+                                                                                                                                                o
+                                                                                                   14b Treasury Tipped Occupation Code(s)       d
+                                                                                                                                                e
+
+      f Employee’s address and ZIP code
+     15 State   Employer’s state ID number              16 State wages, tips, etc. 17 State income tax        18 Local wages, tips, etc. 19 Local income tax             20 Locality name
+        :4        999999999                                                     
+
+
+
+
+           W-2 Wage and Tax Statement                                               2026
+                                                                                                                             Department of the Treasury—Internal Revenue Service
+    Form
+    Copy B—To Be Filed With Employee’s FEDERAL Tax Return.
+    This information is being furnished to the Internal Revenue Service.
+
+
+
+
+                                                                                           174
+

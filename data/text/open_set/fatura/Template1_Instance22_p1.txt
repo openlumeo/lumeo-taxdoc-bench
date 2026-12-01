@@ -1,0 +1,46 @@
+Address:16424 Timothy Mission
+Markville, AK 58294 US
+
+Email:melvindo@example.net
+‘www.ThompsonandSons.org
+(GSTIN: 12345670 00070007
+
+INVOICE
+
+Invoice Date: 14-Nov-1999
+Due Date : 07-Dec-2018
+PO Number 92
+
+Bill o:Susan Ryan
+‘5691 Myers Path Apt. 109
+Lake Nicholas, MD 31568 US
+Tol:+(189)984-0819
+Email:oevans@example.com
+Site:https://mason.infol
+
+GSTIN: OG@AAMFCO376K124
+
+TEMS QUANTITY, PRICE
+‘News fr 2.00 $4473
+‘Aenton ready radio 1.00 3453,
+‘Staff wo oficer amount 3.00 366.71
+lass future, 4.00 $86.31
+
+Say project. 5.00 $55.41
+
+Total in words: nine hundred and th
+
+ty-one point zero nine
+BankName State Bank of Texas.
+
+Branch Name Raf CAMP.
+Bank Account Number 12438592
+Bank Swift Code SBININBB250
+
+‘Thank you for choosing us!
+
+SUB_TOTAL : 916.41 USD
+DISCOUNT(1.04%): (-) 9.53
+TAX:VAT (6.03%): 55.28 USD
+
+TOTAL : 931.09 USD

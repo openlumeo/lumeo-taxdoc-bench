@@ -1,0 +1,34 @@
+Huff-Bryan
+
+Address:2180 Michael Ridges Apt. 385
+Port Lindsey, MP 98258 US
+
+COMMERCIAL INVOICE
+
+BILL_TO:
+April Carter
+
+{88339 Michael Mews Suite 824
+Lake Melissa, GU 43549 US
+Tel:+(038)023-9318
+Email:roger90@example.org
+Site:http:/iwmw.barnes.com!
+
+TOTAL : 610.44 §
+
+Due Date : 07-Oct-2013
+
+Invoice Date: 10-Nov-1996
+
+Description
+
+‘QUANTITY
+
+| Type artist.
+
+1.00
+
+‘SUB_TOTAL : 611.54 $
+DISCOUNT(3.88%): (-) 23.73
+
+‘Thank you for your business!

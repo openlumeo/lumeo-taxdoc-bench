@@ -1,0 +1,27 @@
+Buyer :Lance Franco
+02176 Tiffany Trail
+Franciscohaven, LA 71247 US
+Tel:+(496)241-2340
+Email:gsimmons@example.com
+GSTIN No, 24AADCP1453)/AZZ Site:http://keller.infol
+
+‘Address:047 Jackson Meadows Apt. 391
+Pearsonmouth, OH 83042 US
+
+TAX INVOICE INVOICE # 8465-731
+Invoice Date: 05-Feb-2004
+Item Price Quantity Amount
+Always respond. 58.80 1.00 58.80
+Miss. 20.79 3.00 62.37
+Up study film. 47.95 3.00 143.85
+
+BALANCE_DUE : 265.38 USD
+
+Total in words: two hundred and sixty--
+five point three eight
+
+‘SUB_TOTAL : 265.02 USD
+
+Note: All payments to be made in cash.
+Contact us for queries on these quotations.
+

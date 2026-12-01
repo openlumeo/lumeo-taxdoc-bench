@@ -1,0 +1,28 @@
+INVOICE
+
+Invoice number 6YOM5d-289
+‘Address:61959 Fernando Island Apt. 694 Date: 11-Feb-2017
+‘South Jessica, CT 86255 US
+GSTIN: 200X0C0C9424D1Z5
+
+Bill to:Bryan Holland SHIP_TO:
+30523 Samuel Courts Apt. 909 Jose Greene
+Curtismouth, NV 48648 US. {61642 Howard intet,
+
+(324)824-2497 Now Frederickbury, MH 88886 US
+
+nnette@example.net Tel:+(979)843-7778.
+Site:http://mata.com/ Email:christina89@example.org
+
+Item Price Quantity Amount
+
+Any. 15.22 1.00 15.22
+
+Eight owner type. 86.54 5.00 432.70
+TOTAL : 445.16 $
+
+Total in words: four hundred and for-
+ty-five point one six
+
+Note: All payments to be made in cash.
+Contact us for queries on these quotations.

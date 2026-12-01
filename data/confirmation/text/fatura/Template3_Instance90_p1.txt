@@ -1,0 +1,32 @@
+TAX INVOICE
+
+Kirk, Murphy and Daniels
+
+Invoice Date: 06-Nov-2004
+Invoice number INVI61-65/309
+PO Number :52
+
+BILL_To:
+Jared Perkins,
+
+4514 Lori Vista
+
+‘South Justin, KS 24669 US
+Tol:+(026)701-3788
+Email:cassandra69@example.net
+Site:http:/meyer-baker.org!
+
+Due Date : 11-Dec-2011
+
+LOty. iD Description Unit price | Amount.
+1.00 [723066 | Simple article. 63.89 63.89
+
+4.00 877430 _| Standard idea perform. 3 29.
+
+TAX:VAT (3.98%): 3.71 EUR
+TOTAL : 94.63 EUR
+
+‘Thank you for your business!
+
+Total in words: ninety-four p-
+oint six three

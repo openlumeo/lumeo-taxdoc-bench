@@ -1,0 +1,44 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Bill to:Diane Moore
+455 Laurie Gateway
+Lindaland, WY 12232 US
+Tel:+(477)378-4395
+Email:sruiz@example.com
+Site:https://dawson.net/
+
+Description
+Knowledge interest
+Ten animal
+
+Prayer leg without
+
+‘QUANTITY
+6.00
+6.00
+2.00
+
+INVOICE
+
+Invoice number 3806-529
+Date: 17-Aug-1994
+
+PRICE
+$52.86
+$00.37
+sot
+
+SUB_TOTAL : 913,60 USD
+
+GST(7%) : 63.95,
+
+TOTAL : 929.50 USD

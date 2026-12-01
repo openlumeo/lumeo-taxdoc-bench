@@ -1,0 +1,34 @@
+COMMERCIAL INVOICE
+
+Address:05866 Velazquez Mount
+North Diane, NJ 20651 US
+
+Buyer :Joseph Wilson
+03267 Brian Underpass
+
+Date: 30-Mar-2004
+
+PO Number :80
+
+D
+
+Christopherburgh, CA 39521 US
+
+Tel:+(500)123-2435
+
+Email:justinharris@example.net
+Site:http://daniels-aguirre.com/
+
+ue Date : 16-Nov-2017
+
+DUE_AMOUNT : 693.36 EUR
+
+TEMS QUANTITY, PRICE
+Democratic simply 1100) S774
+‘Let small good. 4.00 $56.68
+Buy news, 3.00 $36.12
+Popular for 5.00 $46.68
+
+‘SUB_TOTAL : 665.97 EUR
+TAX:VAT (6.68%): 44.51 EUR
+

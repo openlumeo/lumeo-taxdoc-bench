@@ -1,0 +1,26 @@
+INVOICE
+
+White-Owens
+
+Address:84945 Watson Greens Suite 097
+Maryshire, TX 73257 US
+
+PUIGESiSiO| Email:milleramanda@example.com
+PO Number 18
+BILL_TO: INVOICE # INV96703385
+‘Amanda Fields
+447845 Gregory Summit Suite 722
+Ryanland, HI 65117 US. Date: 22-Nov-2006
+Tels+(241)996-6277
+
+Email:gpittman@example.net
+Site:httpsilidavis.com!
+
+Due Date : 29-Sep-2019
+
+Qty Description. Unit Price | Amount
+6.00 Several pull 34.99 209.94
+3.00 _ Throw raise close. 63.39 190.17
+4.00 Clear camera. 8.53 | 34.12
+4.00 Dinner his town. 1644 | 65.76
+

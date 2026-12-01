@@ -1,0 +1,42 @@
+Instructions for Recipient (continued)                                      distribution is made to more than one person, the percentage of the
+E—Distributions under Employee Plans Compliance Resolution                  annuity contract distributed to you is also shown. You’ll need this
+     System (EPCRS).                                                        information if you use the 10-year tax option (Form 4972). If you
+F—Charitable gift annuity.                                                  previously received an annuity contract as part of a distribution (or the
+G—Direct rollover of a distribution to a qualified plan, a section 403(b)   contract was purchased through a direct rollover from a plan account)
+     plan, a governmental section 457(b) plan, or an IRA.                   and periodic payments from that annuity contract are included in box
+H—Direct rollover of a designated Roth account distribution to a Roth       1, the value of the contract as of the end of the year is shown. This
+     IRA or Roth SIMPLE IRA.                                                information may be provided to your plan administrator to determine
+J—Early distribution from a Roth IRA or Roth SIMPLE IRA, no known           any required distribution from that plan. If charges were made for
+     exception (in most cases, under age 59½).                              qualified long-term care insurance contracts under combined
+K—Distribution of traditional IRA assets not having a readily available     arrangements, the amount of the reduction in the investment (but not
+     FMV.                                                                   below zero) in the annuity or life insurance contract is reported here.
+L—Loans treated as distributions.                                           Box 9a. If a total distribution was made to more than one person, the
+M—Qualified plan loan offset.                                               percentage you received is shown.
+N—Recharacterized IRA contribution made for 2025 and                        Box 9b. For a life annuity from a qualified plan or from a section
+     recharacterized in 2025.                                               403(b) plan (with after-tax contributions), an amount may be shown for
+P—Excess contributions plus earnings/excess deferrals (and/or               the employee’s total investment in the contract. It is used to compute
+     earnings) taxable in 2024 or a previous year.                          the taxable part of the distribution. See Pub. 575.
+Q—Qualified distribution from a Roth IRA or Roth SIMPLE IRA.                Box 10. If an amount is reported in this box, see the Instructions for
+R—Recharacterized IRA contribution made for 2024 or a previous              Form 5329 and Pub. 575.
+     year and recharacterized in 2025.                                      Box 11. The first year you made a contribution to the designated Roth
+S—Early distribution from a SIMPLE IRA in first 2 years, no known           account reported on this form is shown in this box.
+     exception (under age 59½).                                             Box 12. If checked, the payer is reporting on this Form 1099 to satisfy
+T—Roth IRA or Roth SIMPLE IRA distribution, exception applies.              its Internal Revenue Code chapter 4 account reporting requirement
+U—Dividend distribution from ESOP under section 404(k).                     under FATCA. You may also have a filing requirement. See the
+                                                                            Instructions for Form 8938.
+  Note: This distribution isn’t eligible for rollover.
+                                                                            Box 13. Shows the date of payment for reportable death benefits
+W—Charges or payments for purchasing qualified long-term care
+                                                                            under section 6050Y.
+     insurance contracts under combined arrangements.
+Y—Qualified charitable distribution (QCD) claimed by taxpayer under         Boxes 14–19. If state or local income tax was withheld from the
+     section 408(d)(8).                                                     distribution, boxes 16 and 19 may show the part of the distribution
+                                                                            subject to state and/or local tax.
+  If the IRA/SEP/SIMPLE box is checked, you’ve received a traditional
+IRA, SEP, or SIMPLE distribution.
+                                                                            Additional information. You may want to see: Form W-4P,
+Box 8. If you received an annuity contract as part of a distribution, the   Form 4972, Form 5329, Form 8606, Pub. 525, Pub. 560, Pub. 571,
+value of the contract is shown. It isn’t taxable when you receive it and    Pub. 575, Pub. 590-A, Pub. 590-B, Pub. 721, Pub. 939, and Pub. 969.
+shouldn’t be included in boxes 1 and 2a. When you receive periodic
+payments from the annuity contract, they’re taxable at that time. If the
+

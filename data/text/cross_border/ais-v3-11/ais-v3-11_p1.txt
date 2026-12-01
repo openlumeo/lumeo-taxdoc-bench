@@ -1,0 +1,25 @@
+                                A                                 B                      C                                          D                                    E           F
+
+                        1       AIS                               PAN                    COAZR3835M                                 FY                                   2023-2024
+
+                        2       Name                              SNEHA REDDY
+
+                        3       Information Category              Information Code       Information Description                    Information Source                   Count       Amount
+
+                        4       TDS/TCS Information               TDS-192                Salary received (Section 192)              NILGIRI CLOUDWORKS PRIVATE LIMITED   12          1122000.00
+
+                        5       TDS/TCS Information               TDS-194A               Interest other than 'Interest on securit   GODAVARI URBAN BANK (ZZZZ33615F)     4           41816.00
+
+                        6       SFT Information                   SFT-016                Interest income                            GODAVARI URBAN BANK                  2           42346.00
+
+                        7       SFT Information                   SFT-005                Purchase of time deposits                  GODAVARI URBAN BANK                  1           139000.00
+
+                        8       Payment of Taxes                                         No Transactions Present
+
+                        9       Demand and Refund                                        No Transactions Present
+
+                        10      Other Information                                        No Transactions Present
+
+
+
+

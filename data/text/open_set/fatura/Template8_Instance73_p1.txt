@@ -1,0 +1,47 @@
+Graham, Carrillo and Stark
+
+110 Lee Haven
+le, IN 23979 US www.GrahamCarrilloandStark.com
+Email:ghodges@example.org
+
+GSTIN : 24HDE7487RESRTS
+
+INVOICE # INV/97-80/017 Date: 13-Feb-2004
+Bill to:Kathy Poole
+874 lan Junction
+East Mariafort, RI 36819 US
+Tel:+(123)394-1474
+Email:jeffreyS8@example.com
+Site:http:/iwww.hubbard.com/
+
+Due Date : 23-Jan-2018
+
+SHIP_TO:
+Megan Cochran
+
+370 Day Route
+
+Maryport, AK 84057 US
+Tel:s(646)451-9526
+Emailroberta99@example.net
+
+TEMS (QUANTITY, PRICE:
+Value example 4.00 $68.05
+Imagine. 5.00 $65.52,
+
+‘SUB_TOTAL : 599.80 USD
+
+TOTAL : 607.31 USD
+
+Total in words: six hundred and se-
+ven point three one
+
+BankName _State Bank of California
+Branch Name Raf CAMP
+
+Bank Account Number 17813625
+
+Bank Swift Code — SBININBB250
+
+Terms and Conditions
+will be charged i payment is not made within the due date.

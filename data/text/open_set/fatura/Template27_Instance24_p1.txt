@@ -1,0 +1,35 @@
+BILL_TO:
+Katherine Williams
+
+9544 Conrad Glen Suite 391
+Port Lisaton, AL 41280 US
+Tel:+(756)568-6665
+Emailsrandall11@example.org
+Site:http:liwww.reese.net!
+
+COMMERCIAL INVOICE
+
+Invoice Date: 14-Jan-1998,
+
+INVOICE # SY1M34-335
+
+SHIP_TO:
+
+Jason Vazquez
+
+91052 Jessica Club
+
+Port Sean, CA 23653 US
+
+Tel:+(758)109-5583
+bertssusan@example.net
+
+ips:/Ihutchinson.info!
+
+GSTIN Code
+‘T2ABCDEI24322E4
+
+LD Description. Unit price | Amount
+5.00 | 598269 | Stuff. 50.53 252.65
+4.00 | 496521 _| Effort line southern. 42.16 168.64
+

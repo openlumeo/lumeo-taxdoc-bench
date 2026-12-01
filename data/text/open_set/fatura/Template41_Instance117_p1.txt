@@ -1,0 +1,34 @@
+Invoice number INV/80-16/947
+Invoice Date: 14-Nov-1993,
+
+Buchanan and Sons
+
+‘Address:831 Harrison Manors Suite 420
+
+New Pamela, MO 75723 US.
+Email:lewisjames@example.com
+
+‘www.BuchananandSons.com
+
+GSTIN : 344ABCBSS76GIZX
+
+Buyer :Joshua Fletcher
+3878 Harris Radial Suite 388
+Rodriguezville, LA 41734 US
+Tel:+(915)237-5376
+Email:beverlyday@example.org
+Site:http://hill-bennett.info!
+
+oy Unit Price | Ame
+4,00 __| Worry her. 11.89 | 47.56
+4,00 __ Child only address. 26.33 | 26.33
+
+Total in words: seventy-five -
+point six nine
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+‘SUB_TOTAL : 73.89 EUR
+
+TOTAL : 75.69 EUR

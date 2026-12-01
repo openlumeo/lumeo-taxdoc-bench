@@ -1,0 +1,40 @@
+                                                                  CORRECTED (if checked)
+PAYER’S name, street address, city or town, state or province, country, ZIP      Payer’s RTN (optional)                   OMB No. 1545-0112
+or foreign postal code, and telephone no.
+
+                                                                                                                                                                    Interest
+       FIRST FEDERAL BANK                                                        1 Interest income
+                                                                                                                             20XX                                   Income
+       960 HIGH STREET                                                                   198.00
+       ANYTOWN, US 00100                                                        $                                          Form 1099-INT
+                                                                                 2 Early withdrawal penalty
+                                                                                                                                                                        Copy 2
+PAYER’S TIN                            RECIPIENT’S TIN                          $
+                                                                                 3 Interest on U.S. Savings Bonds and Treas. obligations
+       10-XXXXXXX                            XXX-XX-XXXX
+                                                                                $
+RECIPIENT’S name                                                                 4 Federal income tax withheld 5 Investment expenses
+
+   TASHA R. MILLER                                                              $                                   $
+                                                                                                                                                                 To be filed with
+                                                                                 6 Foreign tax paid                  7 Foreign country or U.S. possession
+                                                                                                                                                                recipient’s state
+Street address (including apt. no.)                                             $
+                                                                                                                                                                     income tax
+   285 LINDEN AVENUE                                                             8 Tax-exempt interest               9 Specified private activity bond
+                                                                                                                                                                   return, when
+                                                                                                                       interest
+                                                                                         500.00                                                                        required.
+City or town, state or province, country, and ZIP or foreign postal code        $                                   $
+                                                                                10 Market discount                  11 Bond premium
+     ANYTOWN, US 00100
+                                                                 FATCA filing $                                       $
+                                                                 requirement
+                                                                              12 Bond premium on Treasury obligations 13 Bond premium on tax-exempt bond
+                                                                                $                                   $
+Account number (see instructions)                                               14 Tax-exempt and tax credit        15 State 16 State identification no. 17 State tax withheld
+                                                                                   bond CUSIP no.
+                                                                                                                                                            $
+                                                                                                                                                            $
+Form 1099-INT                                                                   www.irs.gov/Form1099INT                 Department of the Treasury - Internal Revenue Service
+

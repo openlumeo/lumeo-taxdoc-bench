@@ -1,0 +1,57 @@
+                                                                 Annual Information Statement (AIS)
+            Financial Year 2024-2025          Assessment Year 2025-2026
+
+            PART A - General Information
+                Permanent Account Number (PAN)                              SVGZP7470Z
+
+                Aadhaar Number                                              XXXX XXXX 8308
+
+                Name of Assessee                                            VIVAAN PILLAI
+
+                Date of Birth                                               28/01/1972
+
+                Mobile Number                                               XXXXXX7285
+
+                E-mail Address                                              vXXXXXXX@example.in
+
+                Address                                                     House 11, 2nd Cross, Hyderabad, Telangana - 500081
+
+            PART B1 - Information relating to tax deducted or collected at source
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           TDS-192                                                                     ASHOKA PRECISION COMPONENTS LIMITED             12                25,39,000.00
+                                                Salary received (Section 192)
+                                                                                                    (ZZZZ69200N)
+
+            2           TDS-194A                Interest other than 'Interest on securities'                                                        4                   52,785.00
+                                                                                                    KAVERI CO-OPERATIVE BANK (ZZZZ35029P)
+                                                (Section 194A)
+
+            PART B2 - Information relating to specified financial transaction (SFT)
+            SR. NO.     INFORMATION CODE
+                                       INFORMATION DESCRIPTION                                      INFORMATION SOURCE                              COUNT      AMOUNT
+
+            1           SFT-016                 Interest income                                     KAVERI CO-OPERATIVE BANK                        2                   53,503.00
+
+            2           SFT-005                 Purchase of time deposits                           KAVERI CO-OPERATIVE BANK                        1                  1,40,000.00
+
+            3           SFT-015                 Dividend income                                     REGISTRAR AND TRANSFER AGENT                    3                   22,085.00
+
+
+            PART B3 - Information relating to payment of taxes
+SR. NO.   ASSESSMENT YEAR           MAJOR HEAD        MINOR HEAD       TAX (Rs)    SURCHARGE (Rs)     EDUCATION CESS (Rs)   TOTAL (Rs)   BSR CODE   DATE OF DEPOSIT    CHALLAN SERIAL NUMBER
+
+          No Transactions Present
+
+
+
+            PART B4 - Information relating to demand and refund
+            No Transactions Present
+
+            PART B5 - Other Information
+            No Transactions Present
+
+
+
+

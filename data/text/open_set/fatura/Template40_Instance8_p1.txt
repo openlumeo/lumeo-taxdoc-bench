@@ -1,0 +1,55 @@
+Parker, Phillips and Thomas
+‘Address:8508 Morgan Forge Suite 534
+North Michaelchester, VT 71194 US
+
+Buyer :Michael Stewart
+‘53442 Marsh Falls
+East Jacquelineside, KY 20462 US
+Tel:+(462)423-2057
+Email:crosbyrobert@example.org
+Site:http://richardson-weaver.org/
+
+Item
+
+Back usually.
+Likely begin new.
+Poor.
+
+Source himself.
+
+Bank Name _State Bank of England
+Branch Name Raf CAMP.
+
+Bank Account Number 10375368
+
+Bank Swift Code SBININBB250
+
+Invoice number INV61173113
+
+Invoice Date: 17-Nov-2008
+
+Price
+26.85
+8.35
+
+92.14
+30.82
+
+TOTAL : 632.58 USD
+
+‘SUB_TOTAL : 630.47 USD
+
+Due Date : 01-Aug-1998
+
+Quantity
+6.00
+
+1.00
+4.00
+3.00
+
+Amount
+161.10
+8.35
+368.56
+92.46

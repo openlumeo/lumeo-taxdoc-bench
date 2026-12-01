@@ -1,0 +1,40 @@
+Parker, Phillips and Thomas
+
+‘Address:8508 Morgan Forge Suite 534
+North Michaelchester, VT 71194 US
+
+Bill to:Michae! Tanner
+76305 Woods Ferry Apt. 519
+Morrisburgh, NH 90064 US
+Tol:+(649)977-5324
+Emaltperry@example.org
+
+Item
+Economic story just.
+Structure reason language.
+Follow front.
+
+Bank Name Central Bank of California
+
+Branch Name Raf CAMP.
+Bank Account Number 12717651
+Bank Swift Code SBININBB250
+
+INVOICE # INV/44-701651,
+Invoice Date: 29-Oct-1998
+
+Price Quantity
+5.98 5.00
+52.58 1.00
+48.78 2.00
+
+TOTAL : 185.93 USD
+
+‘SUB_TOTAL : 180.04 USD
+
+Due Date : 22-Aug-2011
+
+Amount
+29.90
+52.58
+97.56

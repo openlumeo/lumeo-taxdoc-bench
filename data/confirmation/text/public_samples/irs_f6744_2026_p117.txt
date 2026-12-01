@@ -1,0 +1,101 @@
+                                           a Employee’s social security number
+                22222                                                                    OMB No. 1545-0029
+                                                       328-00-XXXX
+     b Employer identification number (EIN)                                                                1 Wages, tips, other compensation                   2 Federal income tax withheld
+                                            34-800XXXX                                                                                     $42,000.00                                 $2,800.00
+     c Employer’s name, address, and ZIP code                                                              3 Social security wages                             4 Social security tax withheld
+
+    ROSEWOOD SCHOOL DISTRICT                                                                                                               $43,500.00                                 $2,697.00
+    1452 ROOSEVELT CIRCLE                                                                                  5 Medicare wages and tips                           6 Medicare tax withheld
+    YOUR CITY, YOUR STATE, ZIP                                                                                                             $43,500.00                                    $630.75
+                                                                                                           7 Social security tips                              8 Allocated tips
+
+
+     d Control number                                                                                      9                                               10 Dependent care benefits
+                                                                                                          11 Nonqualified plans
+     e Employee’s first name and initial          Last name                                       Suff.                                                    12a
+                                                                                                                                                           C
+                                                                                                               Statutory      Retirement     Third-party   o
+    COLE                                         GREEN                                                    13   employee       plan           sick pay
+                                                                                                                                                           d
+                                                                                                                                                           e        D                     $1,500
+                                                                                                                                                           12b
+    200 SKY WAY                                                                                                                                            C
+                                                                                                                                                           o
+    YOUR CITY, YOUR STATE, ZIP                                                                            14a Other                                        d
+                                                                                                                                                           e
+
+                                                                                                                                                           12c
+                                                                                                                                                           C
+                                                                                                                                                           o
+                                                                                                                                                           d
+                                                                                                                                                           e
+
+                                                                                                                                                           12d
+                                                                                                                                                           C
+                                                                                                                                                           o
+                                                                                                          14b Treasury Tipped Occupation Code(s)           d
+                                                                                                                                                           e
+
+     f Employee’s address and ZIP code
+    15 State   Employer’s state ID number                16 State wages, tips, etc. 17 State income tax             18 Local wages, tips, etc. 19 Local income tax                  20 Locality name
+      YS                   57-200XXXX                                 $42,000.00                            $800
+
+
+
+
+           W-2 Wage and Tax Statement                                                    2026
+                                                                                                                                      Department of the Treasury—Internal Revenue Service
+   Form
+   Copy 1—For State, City, or Local Tax Department
+
+
+
+
+                                                VOID               CORRECTED
+ PAYER’S name, street address, city or town, state or province, country, ZIP      Payer’s RTN (optional)                     OMB No. 1545-0112
+ or foreign postal code, and telephone no.
+
+ NEW BANK AND TRUST                                                                                                         Form   1099-INT                              Interest
+ 8020 YONKERS BLVD
+ YOUR CITY, YOUR STATE, ZIP
+                                                                                  1 Interest income                          (Rev. January 2024)
+                                                                                                                                                                         Income
+                                                                                                                             For calendar year
+                                                                                 $                         260.00                  2026
+                                                                                  2 Early withdrawal penalty
+                                                                                                                                                                             Copy 1
+ PAYER’S TIN                            RECIPIENT’S TIN                          $                                                                   48.00
+                                                                                  3 Interest on U.S. Savings Bonds and Treasury obligations
+                                                                                                                                                                        For State Tax
+                                                                                                                                                                         Department
+            22-700XXXX                             328-00-XXXX
+                                                                                 $
+ RECIPIENT’S name                                                                 4 Federal income tax withheld 5 Investment expenses
+
+ COLE GREEN
+                                                                                 $                                    $
+                                                                                  6 Foreign tax paid                  7 Foreign country or U.S. territory
+ Street address (including apt. no.)                                             $
+                                                                                  8 Tax-exempt interest               9 Specified private activity bond
+ 200 SKY WAY                                                                                                            interest
+
+ City or town, state or province, country, and ZIP or foreign postal code        $                                    $
+                                                                                 10 Market discount                   11 Bond premium
+ YOUR CITY, YOUR STATE, ZIP
+
+                                                                  FATCA filing $                                       $
+                                                                  requirement
+                                                                               12 Bond premium on Treasury obligations 13 Bond premium on tax-exempt bond
+                                                                                 $                                    $
+ Account number (see instructions)                                               14 Tax-exempt and tax credit         15 State 16 State identification no. 17 State tax withheld
+                                                                                    bond CUSIP no.
+                                                                                                                                                                $
+                                                                                                                                                                $
+Form 1099-INT (Rev. 1-2024)                                                      www.irs.gov/Form1099INT                   Department of the Treasury - Internal Revenue Service
+
+
+
+
+                                                                                      112
+

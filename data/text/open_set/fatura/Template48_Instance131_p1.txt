@@ -1,0 +1,35 @@
+Invoice number INV/83-48/448
+Date: 05-Dec-2007
+Due Date : 03-Feb-1993
+
+Brooks LLC
+
+Address:9950 Santos Squares
+Garzafurt, MH 31937 US
+
+Email:ospencer@example.com
+‘www.BrooksLLC.com
+
+Bill to:Ronald Garcia
+0852 Christopher Bridge Suite 156
+Port Karen, NY 64758 US
+Tel:+(869)458-3434
+Email:tiffany17@example.org
+Site:http://lopez.com/
+
+LOty lip Description Unit price | Amount.
+3.00 | 282340 _| Scene whatever commercial here. 61.45 184.35,
+1.00 1431464 __| Beat billion, 90.47 90.43
+Bank Name Central Bank of USA ‘SUB_TOTAL : 274.82 $
+BranchName —_Raf CAMP
+Bank Account Number 14453042 GST(9%) : 24.73
+
+Bank Swift Code SBININBB250
+BALANCE DUE :
+
+86.86 $
+
+Total in words: two hundred and eight-
+y-six point eight six
+
+‘Thank you for choosing us!

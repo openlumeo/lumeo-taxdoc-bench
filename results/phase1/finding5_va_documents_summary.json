@@ -1,0 +1,157 @@
+{
+  "ty25-va-004": {
+    "surname_match_found": {
+      "taxpayer": true,
+      "spouse": true
+    },
+    "expected_19a_19b": [
+      430,
+      583
+    ],
+    "document_implied_19a_19b": [
+      430,
+      583
+    ],
+    "document_unassigned_amount": 0,
+    "modal_model_19a_19b": [
+      430.0,
+      583.0
+    ],
+    "modal_share": "165/165",
+    "expected_equals_documents": true,
+    "modal_model_equals_documents": true,
+    "metadata_joint_split_19a_19b": {
+      "half_up_taxpayer": [
+        430,
+        583
+      ],
+      "half_up_spouse": [
+        430,
+        583
+      ]
+    },
+    "expected_equals_metadata_rule": {
+      "half_up_taxpayer": true,
+      "half_up_spouse": true
+    },
+    "joint_docs_with_va_withholding": []
+  },
+  "ty25-va-005": {
+    "surname_match_found": {
+      "taxpayer": true,
+      "spouse": true
+    },
+    "expected_19a_19b": [
+      62,
+      74
+    ],
+    "document_implied_19a_19b": [
+      74,
+      62
+    ],
+    "document_unassigned_amount": 0,
+    "modal_model_19a_19b": [
+      74.0,
+      62.0
+    ],
+    "modal_share": "140/167",
+    "expected_equals_documents": false,
+    "modal_model_equals_documents": true,
+    "metadata_joint_split_19a_19b": {
+      "half_up_taxpayer": [
+        62,
+        74
+      ],
+      "half_up_spouse": [
+        61,
+        75
+      ]
+    },
+    "expected_equals_metadata_rule": {
+      "half_up_taxpayer": true,
+      "half_up_spouse": false
+    },
+    "joint_docs_with_va_withholding": [
+      "1099div_3.pdf",
+      "1099int_3.pdf"
+    ]
+  },
+  "ty25-va-006": {
+    "surname_match_found": {
+      "taxpayer": true,
+      "spouse": true
+    },
+    "expected_19a_19b": [
+      593,
+      251
+    ],
+    "document_implied_19a_19b": [
+      605,
+      239
+    ],
+    "document_unassigned_amount": 0,
+    "modal_model_19a_19b": [
+      605.0,
+      239.0
+    ],
+    "modal_share": "146/165",
+    "expected_equals_documents": false,
+    "modal_model_equals_documents": true,
+    "metadata_joint_split_19a_19b": {
+      "half_up_taxpayer": [
+        593,
+        251
+      ],
+      "half_up_spouse": [
+        592,
+        252
+      ]
+    },
+    "expected_equals_metadata_rule": {
+      "half_up_taxpayer": true,
+      "half_up_spouse": false
+    },
+    "joint_docs_with_va_withholding": [
+      "1099int_1.pdf"
+    ]
+  },
+  "ty25-va-007": {
+    "surname_match_found": {
+      "taxpayer": true,
+      "spouse": true
+    },
+    "expected_19a_19b": [
+      13,
+      251
+    ],
+    "document_implied_19a_19b": [
+      25,
+      239
+    ],
+    "document_unassigned_amount": 0,
+    "modal_model_19a_19b": [
+      25.0,
+      239.0
+    ],
+    "modal_share": "147/165",
+    "expected_equals_documents": false,
+    "modal_model_equals_documents": true,
+    "metadata_joint_split_19a_19b": {
+      "half_up_taxpayer": [
+        13,
+        251
+      ],
+      "half_up_spouse": [
+        12,
+        252
+      ]
+    },
+    "expected_equals_metadata_rule": {
+      "half_up_taxpayer": true,
+      "half_up_spouse": false
+    },
+    "joint_docs_with_va_withholding": [
+      "1099int_1.pdf"
+    ]
+  }
+}

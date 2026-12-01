@@ -1,0 +1,43 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Bill to:Michael Wilkins.
+64283 Chavez Circle
+West Laura, MS 20638 US
+Tel:+(626)466-0548,
+
+Site:http://bishop.com!
+
+Description
+‘Alone spring student.
+(Oilnorth throughout family
+Specific why growth
+
+‘QUANTITY
+6.00
+4.00
+1.00
+
+INVOICE
+
+INVOICE # INV/83-58/218
+Invoice Date: 18-Jan-2002
+
+PRICE
+sr2.12
+$65.79
+$85.41
+
+‘SUB_TOTAL : 861.29 USD
+
+GST(7%) : 60.29
+
+TOTAL : 874.34 USD

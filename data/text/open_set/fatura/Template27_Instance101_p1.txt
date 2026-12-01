@@ -1,0 +1,32 @@
+BILL_TO:
+Lori Smith
+
+34035 Stacy Hollow
+Hensleyburgh, HI 69826 US
+Tol:+(122)885-4631
+Emailrachel26@example.org
+Sitechttps:/Iscott.org!
+
+INVOICE
+
+Invoice Date: 23-Apr-2014
+
+INVOICE # INV/03-50/201
+
+‘SHIP_TO:
+‘Andrew Shaffer
+
+New Michaelberg, UT 97513 US.
+
+Tol:4(701)053-0513,
+ashingtonjoy@example.com
+
+ipuiwww-king-farley.netl
+
+GSTIN Code
+‘T2ABCDEI24322E4
+
+LD Description. Unit price | Amount
+5.00 | 180735 | When probably. 42.64 213.20
+4.00 | 775322 | Write bring the believe. 28.25 113.00
+

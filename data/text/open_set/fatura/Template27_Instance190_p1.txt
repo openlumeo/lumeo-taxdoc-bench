@@ -1,0 +1,42 @@
+BILL_TO:
+Melissa B
+
+rd
+
+(0765 Todd Shore Apt. 552
+Josemouth, DC 80738 US
+Tel:+(687)886-8085
+
+Em:
+
+jorseycindy@example.org
+
+Site:httpllerickson-arnold info!
+
+INVOICE
+
+Date: 30-Apr-2022
+
+INVOICE ID 7Y2M3d-258
+
+SHIP_TO:
+Ashley Conway
+
+6699 Smith Falls Suite 037
+
+East Hannah, MA 60060 US
+
+Tel:+(972)791-1211
+
+rterjllian@example.org
+iplIwww luna-phillips.com!
+
+GSTIN Code
+
+‘T2ABCDEI24322E4
+
+LOty |p. Description Unit price _|_Amount
+3.00 | 289658 | Car organization. 71.08 213.24
+3.00 | 362924 | The short. 44.82 134.46
+5.00 | 758524 | Call draw. 29.02 145.10
+

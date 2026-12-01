@@ -1,0 +1,42 @@
+Address:61959 Fernando Island Apt. 694
+‘South Jessica, CT 86255 US
+
+GSTIN: 200X0C0C9424D1Z5
+
+Buyer :Michael Case
+
+028 Cindy Lights Apt. 185,
+
+Port Tinafort, ND 80231 US
+
+Site:https://www.mendoza.com!
+
+Item
+Interview floor expert.
+‘Shake performance watch.
+Management month.
+
+TAX INVOICE
+
+INVOICE ID INV/45-93/212
+Date: 14-Jul-2014
+
+SHIP_TO:
+Mr. Bryan Barnes ill
+
+24485 Gray Ridge Suite 693
+Floresland, Hi 10084 US
+Tel:+(224)956-6515
+Email:amycarter@example.net
+
+Price Quantity Amount
+54.22 2.00 108.44
+2.70 3.00 8.10
+33.99 6.00 203.94
+
+TOTAL : 322.08 §
+
+Total in words: three hundred and twen-
+ty-two point zero eight
+
+Note:Total payment due in 14 days.

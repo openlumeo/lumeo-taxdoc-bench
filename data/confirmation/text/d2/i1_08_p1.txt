@@ -1,0 +1,43 @@
+  Sindhu Federal Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+                                                       Annual Tax Statement (Form 26AS)
+  Permanent Account Number (PAN)                NPWZB7966R                                 Current status of PAN            Active
+
+  Financial Year                                2025-26                                    Assessment Year                  2026-27
+
+  Name of assessee                              Rohan Banerjee                             Address                          B-204, Shanti Apartments, Hyderabad,
+                                                                                                                            Telangana 500081
+
+
+  PART-I - Details of Tax Deducted at Source
+  Sr        Name of deductor                                             TAN of deductor         Total amount paid/credited Total tax deducted      Total TDS deposited
+
+  1         Nilgiri Cloudworks Private Limited                           ZZZZ69124A                          15,57,149.00             1,22,196.97           1,22,196.97
+
+  2         Kalpataru Fintech Services LLP                               ZZZZ80557V                          20,34,911.00              50,437.56              50,437.56
+
+  Sr        Section         Transaction date           Status of bookingDate of booking          Amount paid/credited       Tax deducted            TDS deposited
+
+  1         194A            21-Jun-2025                F                   04-Jul-2025                        3,89,287.25              30,549.24              30,549.24
+
+  2         192             11-Sep-2025                F                   22-Oct-2025                        3,89,287.25              30,549.24              30,549.24
+
+  3         194A            27-Dec-2025                F                   06-Jan-2026                        3,89,287.25              30,549.24              30,549.24
+
+  4         194A            19-Mar-2026                F                   13-Apr-2026                        3,89,287.25              30,549.24              30,549.24
+
+  5         192             02-Jun-2025                F                   20-Jul-2025                        5,08,727.75              12,609.39              12,609.39
+
+  6         194J            15-Sep-2025                F                   14-Oct-2025                        5,08,727.75              12,609.39              12,609.39
+
+
+  PART-II - Details of Tax Deducted at Source for 15G / 15H
+  No Transactions Present
+
+  PART-III - Details of Transactions under Proviso to section 194B/ First Proviso to sub-section (1) of section 194R/
+  Proviso to sub-section(1) of section 194S/ Sub-section (2) of section 194BA
+  No Transactions Present
+
+
+
+

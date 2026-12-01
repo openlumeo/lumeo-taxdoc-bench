@@ -1,0 +1,26 @@
+INVOICE
+
+‘Address:66636 Hernandez Loaf Suite 714
+Lisafurt, LA 33980 US INVOICE ID 3261-409
+
+Invoice Date: 11-Jun-1993,
+
+SHIP_TO:
+William
+6798 Landry Stream Suite 739
+East Kelly, DC 39054 US
+Tel:+(865}470-0797
+Email:sancheznathan@example.com
+Site:https://griffin.com!
+
+Central own. $67.08 1.00 $67.08
+Stop service type. $18.96 4.00 $75.84
+Group example marriage series $36.90 5.00 $184.50
+Out once. $36.44 3.00 $109.32
+
+TOTAL : 444,04 USD
+
+Total in words: four hundred and fort-
+y-four point zero four
+
+Note:Total payment due in 14 days.

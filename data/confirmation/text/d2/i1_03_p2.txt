@@ -1,0 +1,25 @@
+  Vindhya Commercial Bank | Net Banking | Tax Credit Statement (Form 26AS) - View
+
+
+  PART-I (continued)
+  Sr        Section         Transaction date           Status of bookingDate of booking              Amount paid/credited      Tax deducted                TDS deposited
+
+  7         192             10-Dec-2025                F                    23-Jan-2026                         5,36,696.00                 35,825.61                35,825.61
+
+  8         194A            04-Mar-2026                F                    20-Apr-2026                         5,36,696.00                 35,825.61                35,825.61
+
+
+  PART-IV - Details of Tax Collected at Source
+  No Transactions Present
+
+  PART-V - Details of Tax Paid (other than TDS or TCS)
+  Sr      Major head        Minor head         Tax                   Surcharge           Total             BSR code           Date of deposit           Challan serial number
+
+  1       0021              300                81,905.00             0.00                68,714.00         8484314            01-Mar-2026               54065
+
+
+  Legend for status of booking: U - Unmatched, P - Provisional, F - Final, O - Overbooked, M - Matched
+
+
+
+

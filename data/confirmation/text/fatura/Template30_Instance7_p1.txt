@@ -1,0 +1,28 @@
+TAX INVOICE
+
+INVOICE 1D 3957-846
+Date: 26-Jul-1997
+
+SHIP_TO:
+Thomas Curtis,
+
+76631 Juarez Mills Suite 487
+Jonesport, MS 14469 US,
+Tel:+(625)909-6576
+Email:youngkevin@example.com
+Site:https:/irussell.info!
+
+Amount
+4.00 Policy doctor. 64.82 259.28
+4.00 Firm price. 50.55 202.20 |
+1.00 Economy important single. 3684 | 36.84
+Often personal share gas. 91.31 182.62
+
+Total in words: seven hundred -
+point six five
+
+4. Please send payment within 8 days of receiving this invoice.
+‘There will be a 2.5% intorest charge per month on late invoices.
+2. Please include the Invoice number in your payment notes.
+
+‘SUB_TOTAL : 680.94 EUR

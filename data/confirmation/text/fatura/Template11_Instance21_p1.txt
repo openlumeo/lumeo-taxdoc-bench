@@ -1,0 +1,21 @@
+TAX INVOICE
+
+INVOICE ID 1¥4M5d-631
+Date: 21-Mar-2018
+Due Date : 22-May-2001
+
+$27.93 4.00 $111.72
+Discussion player. $59.31 4.00 $237.24
+Never kind lay. $18.95 4.00 $75.80
+
+DISCOUNT(1.62%): (-) 6.88
+‘SUB_TOTAL : 424.76 EUR
+TAX:VAT (6.66%): 28.30 EUR
+
+TOTAL : 438.11 EUR
+
+‘Terms and Conditions
+will be charged if payment is not made within the due date.
+
+Thank you for choosing us!
+Emailslisa97@example.org

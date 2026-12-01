@@ -1,0 +1,22 @@
+TAX INVOICE
+
+Invoice number 7711-802
+Invoice Date: 15-Feb-2001
+
+Buyer ‘Jessica Morris
+Address:785 Kaiser Circles Suite 840 8298 Anderson Harbor Suite 306
+West Johnny, KS 33272 US. ‘South Josephview, GA 49571 US
+Tel:+(564)903-5343
+Email:aforbes@example.net
+Site:http://boyle.com/
+
+Loty lip Description. Unit price | Amount
+3.00 1527510 | Congres 29.79 89.37
+
+00 __|696522__| Total commercial how. At 3)
+2.00 1906208 | Ok something 20.67 41.34
+
+‘SUB_TOTAL : 167.96 USD
+TAXVAT (3.75%): 6.29 USD
+
+TOTAL: 171.29 USD

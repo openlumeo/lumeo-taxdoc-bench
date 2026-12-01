@@ -1,0 +1,42 @@
+Ww
+
+>
+
+Barnes, Garcia and Martin
+
+Address:13868 Michael Wall
+North Cindytown, CT 45483 US
+
+GSTIN: 3312345678910221
+
+Bill to:Laura Pham
+507 Chandler Ports Apt. 006
+Port Terri, WA 20486 US
+Tel:+(947)492-3005
+Email:charris@example.com
+Site:http://www jam
+
+Description ‘QUANTITY
+‘Business listen lose 5.00
+Top. 6.00
+Lawyer ida find 5.00
+‘According perform, 6.00
+‘Sing only sit 3.00
+
+TAX INVOICE
+
+INVOICE ID 4253-390
+Invoice Date: 01-Dec-2007
+
+PRICE
+$43.43
+so1.97
+$70.18
+$63.58
+S73.57
+
+‘SUB_TOTAL : 1361.86 USD
+
+GST(7%) : 95.33,
+
+TOTAL : 1375.16 USD

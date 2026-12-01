@@ -1,0 +1,37 @@
+INVOICE 1D 2642-047
+Invoice Date: 19-Oct-2016
+Due Date : 08-Sep-2000
+
+Brooks LLC
+
+Address:9950 Santos Squares
+Garzafurt, MH 31937 US
+
+Email:ospencer@example.com
+‘www.BrooksLLC.com
+
+Buyer :Carla Miller
+15949 Tiffany Curve
+
+North Patriciamouth, CO 33809 US.
+Tel:+(238)880-1957
+Email:ralphterry@example.org
+Site:http://garcia.com/
+
+LOty lip Description Unit price | Amount.
+6.00 | 821993 | Safe page. 96.76 580.56
+4.00 _|504436 _| Collection. 35.91 143.64
+Bank Name State Bank of England ‘SUB_TOTAL : 724.20 $
+BranchName Raf CAMP
+
+Bank Account Number 11807202 GST(9%) : 65.18
+
+Bank Swift Code SBININBB250
+BALANCE DUE :
+
+45.66 $
+
+Total in words: seven hundred and for-
+ty-five point six six
+
+‘Thank you for your business!

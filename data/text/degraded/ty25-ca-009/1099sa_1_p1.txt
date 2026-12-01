@@ -1,0 +1,3 @@
+TRUSTEE S/PAYER'S name, street address, city or town, state or province,
+country, ZIP or foreign postal code, and telephone number
+
