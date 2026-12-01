@@ -3,7 +3,7 @@
 ## v1.0
 
 Accompanies the paper "Beyond the Form Number: A Cost-Aware Tiered Classifier and Benchmark for US and Indian Tax
-Documents" (Arpan Mondal, OpenLumeo; https://www.researchgate.net/publication/415460004). Repository:
+Documents" (Arpan Mondal, OpenLumeo; https://www.researchgate.net/publication/418656672_Beyond_the_Form_Number_A_Cost-Aware_Tiered_Classifier_and_Benchmark_for_US_and_Indian_Tax_Documents). Repository:
 https://github.com/openlumeo/lumeo-taxdoc-bench. Contact: arpan@openlumeo.com.
 
 - Code: Apache-2.0 (`LICENSE`). OpenLumeo-generated pages and all per-page predictions and logs: CC-BY-4.0

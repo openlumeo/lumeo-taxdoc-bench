@@ -1,7 +1,7 @@
 # LumeoTaxDoc-Bench
 
 From the paper **Beyond the Form Number: A Cost-Aware Tiered Classifier and Benchmark for US and Indian Tax
-Documents**, Arpan Mondal, OpenLumeo. Paper: https://www.researchgate.net/publication/415460004
+Documents**, Arpan Mondal, OpenLumeo. Paper: https://www.researchgate.net/publication/418656672_Beyond_the_Form_Number_A_Cost-Aware_Tiered_Classifier_and_Benchmark_for_US_and_Indian_Tax_Documents
 
 ```bibtex
 @misc{mondal2026beyond,
@@ -9,7 +9,7 @@ Documents**, Arpan Mondal, OpenLumeo. Paper: https://www.researchgate.net/public
   author       = {Mondal, Arpan},
   year         = {2026},
   organization = {OpenLumeo},
-  howpublished = {\url{https://www.researchgate.net/publication/415460004}},
+  howpublished = {\url{https://www.researchgate.net/publication/418656672_Beyond_the_Form_Number_A_Cost-Aware_Tiered_Classifier_and_Benchmark_for_US_and_Indian_Tax_Documents}},
   note         = {Benchmark and per-page predictions: \url{https://github.com/openlumeo/lumeo-taxdoc-bench}}
 }
 ```
